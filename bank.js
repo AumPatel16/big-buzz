@@ -1,0 +1,184 @@
+/* Reads questions.txt, remembers which clues have been played, and judges typed answers. */
+(function (root) {
+'use strict';
+const LEVELS = [1, 2, 3, 4, 5];
+class BankError extends Error {}
+
+/* ---------- small helpers ---------- */
+/* The usual SHA-1. Not for secrets: it just gives every clue a short name that never changes. */
+function sha1(text) {
+  const bytes = [], utf8 = unescape(encodeURIComponent(text));
+  for (let i = 0; i < utf8.length; i++) bytes.push(utf8.charCodeAt(i));
+  const bits = bytes.length * 8; bytes.push(128); while (bytes.length % 64 !== 56) bytes.push(0);
+  for (let i = 7; i >= 0; i--) bytes.push(Math.floor(bits / 2 ** (8 * i)) & 255);
+  let h = [0x67452301, 0xefcdab89, 0x98badcfe, 0x10325476, 0xc3d2e1f0]; const w = new Array(80), rot = (x, n) => x << n | x >>> 32 - n;
+  for (let at = 0; at < bytes.length; at += 64) {
+    for (let i = 0; i < 80; i++) w[i] = i < 16 ? bytes[at + 4 * i] << 24 | bytes[at + 4 * i + 1] << 16 | bytes[at + 4 * i + 2] << 8 | bytes[at + 4 * i + 3] : rot(w[i - 3] ^ w[i - 8] ^ w[i - 14] ^ w[i - 16], 1);
+    let [a, b, c, d, e] = h;
+    for (let i = 0; i < 80; i++) {
+      const f = i < 20 ? (b & c | ~b & d) + 0x5a827999 : i < 40 ? (b ^ c ^ d) + 0x6ed9eba1 : i < 60 ? (b & c | b & d | c & d) + 0x8f1bbcdc : (b ^ c ^ d) + 0xca62c1d6;
+      [a, b, c, d, e] = [rot(a, 5) + f + e + w[i] | 0, a, rot(b, 30), c, d];
+    }
+    h = [h[0] + a | 0, h[1] + b | 0, h[2] + c | 0, h[3] + d | 0, h[4] + e | 0];
+  }
+  return h.map(x => (x >>> 0).toString(16).padStart(8, '0')).join('');
+}
+
+/* ---------- the clues ---------- */
+function clue(cat, level, parts, line) {
+  if (parts.length !== 3 && parts.length !== 4) throw new BankError(`line ${line}: expected clue | answer | wrong answers, or - for none`);
+  const list = x => x.split(';').map(w => w.trim()).filter(Boolean), [q, a] = parts;
+  const wrong = list(parts[2]).filter(w => w !== '-'), accept = parts[3] === undefined ? [] : list(parts[3]);
+  if (!q || !a) throw new BankError(`line ${line}: the clue or answer is empty`);
+  if (wrong.some(w => (normalize(w) || w) === (normalize(a) || a))) throw new BankError(`line ${line}: the answer is also listed as a wrong answer`);
+  return {cat, level, q, a, wrong, accept, key: sha1(cat + '|' + q).slice(0, 12)};
+}
+function parse(text) {
+  const categories = new Map(), doubles = new Map(), finals = []; let current = null;
+  text.split(/\r\n|\n|\r/).forEach((raw, i) => {
+    const line = raw.trim(), no = i + 1;
+    if (!line || line.startsWith('//')) return;
+    if (line.startsWith('#')) { current = line.slice(1).trim(); return; }
+    const parts = line.split(' | ').map(p => p.trim());
+    if (parts[0] === 'F') { finals.push(clue(parts[1], 0, parts.slice(2), no)); return; }
+    if (!/^[1-5D]$/.test(parts[0])) throw new BankError(`line ${no}: must start with a level from 1 to 5, or D`);
+    if (current === null) throw new BankError(`line ${no}: this clue has no category above it`);
+    if (parts[0] === 'D') { if (!doubles.has(current)) doubles.set(current, []); doubles.get(current).push(clue(current, 6, parts.slice(1), no)); return; }
+    if (!categories.has(current)) categories.set(current, {1: [], 2: [], 3: [], 4: [], 5: []});
+    categories.get(current)[parts[0]].push(clue(current, +parts[0], parts.slice(1), no));
+  });
+  categories.forEach((levels, name) => {
+    const missing = LEVELS.filter(l => !levels[l].length);
+    if (missing.length) throw new BankError(`category "${name}" has no clue at level ${missing.join(', ')}`);
+  });
+  if (categories.size < 5) throw new BankError(`at least 5 categories are needed, found ${categories.size}`);
+  if (!finals.length) throw new BankError('at least one Final Round clue (a line starting with F) is needed');
+  return {categories, doubles, finals};
+}
+const answerKey = c => normalize(c.a) || c.a.toLowerCase();
+/* True when one clue's wording names the other one's answer, so a board shouldn't hold both. */
+const hints = (a, b) => names(a).some(n => padded(b).includes(` ${n} `)) || names(b).some(n => padded(a).includes(` ${n} `));
+const names = c => [c.a, ...c.accept].map(normalize).filter(n => n.length > 2 && !/^\d+$/.test(n)), padded = c => ` ${normalize(c.q)} `;
+
+class Bank {
+  /* played: {clue key: order it was played in}. save(played) is called after every new one. */
+  constructor(text, played = {}, save = () => {}) {
+    Object.assign(this, parse(text)); this.played = played; this.save = save;
+    this.last = Math.max(0, ...Object.values(played));
+    // Every answer in the bank. Typing one of these exactly is never a misspelling of another.
+    this.known = new Set(this.all().flatMap(c => [c.a, ...c.wrong].map(normalize)).filter(Boolean));
+  }
+  all() { return [...[...this.categories.values()].flatMap(l => LEVELS.flatMap(n => l[n])), ...this.finals, ...[...this.doubles.values()].flat()]; }
+  names() { return [...this.categories.keys()]; }
+  /* How many levels of this category still have a clue nobody has seen. */
+  fresh(name) { return LEVELS.filter(l => this.categories.get(name)[l].some(c => !(c.key in this.played))).length; }
+  /* A random unseen clue. Once they've all been seen, a random one from the half seen longest ago.
+   * board holds the clues already picked, so one game never asks for the same thing twice and,
+   * where it can, no clue gives another one's answer away. */
+  draw(clues, rng, board = []) {
+    const taken = new Set(board.map(answerKey)), choice = l => { const clear = l.filter(c => !board.some(b => hints(b, c))); return rng.choice(clear.length ? clear : l); };
+    let pool = clues.filter(c => !taken.has(answerKey(c))); if (!pool.length) pool = clues;
+    const unseen = pool.filter(c => !(c.key in this.played));
+    if (unseen.length) return choice(unseen);
+    pool = [...pool].sort((a, b) => this.played[a.key] - this.played[b.key]);
+    return choice(pool.slice(0, (pool.length + 1) >> 1));
+  }
+  /* Double Down gets its own, harder clue. Categories without any use their hardest level. */
+  drawDouble(name, rng, board) { return this.draw(this.doubles.get(name) || this.categories.get(name)[5], rng, board); }
+  chooseCategories(count, picks, rng) {
+    const chosen = picks.filter(p => this.categories.has(p)).slice(0, count), rest = this.names().filter(n => !chosen.includes(n));
+    rng.shuffle(rest); rest.sort((a, b) => this.fresh(b) - this.fresh(a));
+    chosen.push(...rest.slice(0, count - chosen.length)); rng.shuffle(chosen);
+    return chosen;
+  }
+  markPlayed(c) { this.played[c.key] = ++this.last; this.save(this.played); }
+}
+
+/* ---------- judging typed answers ---------- */
+const ONES = new Map('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' ').map((w, i) => [w, i]));
+'twenty thirty forty fifty sixty seventy eighty ninety'.split(' ').forEach((w, i) => ONES.set(w, 10 * (i + 2))); ONES.set('fourty', 40);
+
+function normalize(text) {
+  text = String(text).normalize('NFKD').replace(/[^\x00-\x7f]/g, '').toLowerCase().replace(/&/g, ' and ').replace(/'/g, '')
+    .replace(/(\d),(?=\d)/g, '$1').replace(/[^a-z0-9]+/g, ' ').trim().replace(/^(what|who|where)( is| are| was| were|s)\b ?/, '');
+  return numerals(text.split(/\s+/).filter(w => w && !['the', 'a', 'an'].includes(w))).join(' ');
+}
+/* Turns spelled-out numbers into digits: "fifty two" to 52, "nineteen twelve" to 1912. */
+function numerals(words) {
+  const out = []; let total = null;
+  words.forEach((w, i) => {
+    if (ONES.has(w)) {
+      const v = ONES.get(w);
+      if (total === null) total = v;
+      else if (total >= 100 || (v < 10 && total >= 20 && total % 10 === 0)) total += v;
+      else if (v >= 10) total = total * 100 + v;
+      else { out.push(String(total)); total = v; }
+    } else if (w === 'hundred' || w === 'thousand') total = (total || 1) * (w === 'hundred' ? 100 : 1000);
+    else if (!(w === 'and' && total !== null && i + 1 < words.length && ONES.has(words[i + 1]))) {
+      if (total !== null) { out.push(String(total)); total = null; }
+      out.push(w);
+    }
+  });
+  return total === null ? out : [...out, String(total)];
+}
+/* Typing slips between two words. Swapping two neighbouring letters counts as one slip. */
+function distance(a, b) {
+  let before = null, previous = Array.from({length: b.length + 1}, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const row = [i];
+    for (let j = 1; j <= b.length; j++) {
+      let best = Math.min(previous[j] + 1, row[j - 1] + 1, previous[j - 1] + (a[i - 1] !== b[j - 1] ? 1 : 0));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) best = Math.min(best, before[j - 2] + 1);
+      row.push(best);
+    }
+    before = previous; previous = row;
+  }
+  return previous[b.length];
+}
+/* Spells things roughly the way they sound, so "fobia" is as good as "phobia". */
+const sound = t => t.replace(/ph/g, 'f').replace(/ck/g, 'k').replace(/c/g, 'k').replace(/z/g, 's').replace(/y/g, 'i').replace(/(.)\1/g, '$1');
+const tight = t => t.replace(/ /g, '');
+const apart = (a, b) => { a = tight(a); b = tight(b); return Math.min(distance(a, b), distance(sound(a), sound(b))); };
+/* How many slips turn one into the other, or null if that's more than a typo.
+ * One slip is fine in a short word, two from six letters up, and three in a long answer. */
+function slips(guess, target) {
+  const a = tight(guess), b = tight(target), size = b.length;
+  if (size < 4 || Math.abs(a.length - size) > 3) return null;
+  let allowed = size < 6 ? 1 : size < 12 ? 2 : 3;
+  const sa = sound(a), sb = sound(b);
+  if (allowed > 1 && sa.slice(0, 1) !== sb.slice(0, 1)) allowed--;      // people rarely get the first letter wrong: "Panama" isn't a slip for "Canada"
+  let n = distance(a, b);
+  if (n <= allowed) return n;
+  n = distance(sa, sb);
+  return n <= (sb.length < 5 ? 0 : sb.length < 9 ? 1 : 2) ? n : null;
+}
+/* Real things only a slip or two away from another real thing. Typing one of these is a different answer, not a typo. */
+const LOOKALIKES = new Set(`austria australia iran iraq niger nigeria slovakia slovenia gambia zambia mali malta malawi chad panama canada guinea guyana
+  ghana latvia lithuania libya liberia ireland iceland sweden switzerland paraguay uruguay dominica jamaica oman jordan
+  accra ankara asmara astana andorra angola bern berlin bucharest budapest dublin lublin lima lisbon london vienna venice
+  monet manet marx mars cerebrum cerebellum neutron proton photon meiosis mitosis osmosis uranus uranium
+  synonym antonym acronym homonym inflation deflation stagflation boar bear beer goat boat latin`.split(/\s+/));
+
+function isMatch(guess, c, known = new Set()) {
+  const g = normalize(guess); if (!g) return false;
+  const raw = [c.a, ...c.accept], targets = raw.map(normalize), wrong = c.wrong.map(normalize), low = x => String(x).trim().toLowerCase();
+  if (targets.some((t, i) => t ? tight(g) === tight(t) : low(guess) === low(raw[i]))) return true;
+  if (!wrong.includes(g) && targets.some(t => t.length > 3 && (g === t + 's' || t === g + 's' || g === t + 'es' || t === g + 'es'))) return true;      // "snakes" for "snake"
+  if (wrong.includes(g) || LOOKALIKES.has(g) || known.has(g)) return false;
+  const digit = w => /^\d+$/.test(w), numbers = g.split(' ').filter(digit), words = g.split(' ').filter(w => !digit(w));
+  const units = targets.filter(t => /^\d+ [a-z]/.test(t)).map(t => t.split(' ').slice(1).join(' '));
+  for (const t of targets) {
+    if (digit(t)) {
+      // "52 cards" is fine for 52, but not "8 seconds" for 8 minutes. A different number never is.
+      if (numbers.length === 1 && numbers[0] === t && words.length <= 2 && words.every(w => /^[a-z]+$/.test(w)) && (!words.length || !units.length || units.some(u => slips(words.join(' '), u) !== null))) return true;
+      continue;
+    }
+    if (t.length === 1 && g === 'letter ' + t) return true;
+    if (!t || numbers.join(' ') !== t.split(' ').filter(digit).join(' ')) continue;
+    const a = words.join(' '), b = t.split(' ').filter(w => !digit(w)).join(' '), n = slips(a, b);
+    if (n !== null && wrong.every(w => apart(a, w) > n)) return true;
+  }
+  return false;
+}
+root.Clues = {Bank, BankError, parse, normalize, isMatch, answerKey, hints, sha1, LEVELS};
+})(typeof window === 'undefined' ? globalThis : window);

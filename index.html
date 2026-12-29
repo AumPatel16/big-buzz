@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="build" content="f4343bdf">
+<title>The Big Buzz</title>
+<meta name="description" content="A buzzer trivia game for the TV. Everyone joins from their phone by scanning a code.">
+<script>if (/iPhone|Android.+Mobile/.test(navigator.userAgent)) location.replace("play.html" + location.search + location.hash);</script>
+<script>
+/* If a file does not arrive, try again by itself instead of leaving a blank page. shared.js clears the count. */
+addEventListener("error", (e) => {
+  if (!e.target.src || !/\.js/.test(e.target.src) || window.again) return;
+  const n = +sessionStorage.getItem("bigbuzz.retry") || 0; window.again = true; sessionStorage.setItem("bigbuzz.retry", n + 1);
+  if (n < 5) setTimeout(() => location.reload(), 600 * (n + 1));
+  else { sessionStorage.removeItem("bigbuzz.retry"); document.body.innerHTML = "<p style=\"padding:2rem;font:600 20px/1.5 system-ui\">The game did not load completely. Check the internet connection, then reload this page.</p>"; }
+}, true);
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Rubik:wght@500;700;800&display=swap">
+<link rel="icon" href="icon.svg?v=f4343bdf">
+<link rel="stylesheet" href="shared.css?v=f4343bdf">
+<link rel="stylesheet" href="tv.css?v=f4343bdf">
+</head>
+<body>
+<div id="stage">
+  <div id="field"></div>
+  <div id="flood"></div>
+  <main id="screen" aria-live="polite"></main>
+  <div id="lights" hidden></div>
+  <div id="podiums"></div>
+  <canvas id="confetti" hidden></canvas>
+  <div id="paused" hidden><b>Paused</b><span>The host's phone can resume the game</span></div>
+  <div id="code" hidden><div class="qr"><img alt="QR code to join the game"></div><div><h1>Scan to get back in</h1><p>Your team and your points are still here.</p><p></p><p class="soft">The game is paused.</p></div></div>
+  <button id="unlock">Turn on sound and go full screen</button>
+  <div id="lost" hidden>No connection. Trying again…</div>
+  <div id="trouble" hidden></div>
+</div>
+<nav id="controls" aria-label="TV controls">
+  <button data-do="full">Full screen <kbd>F</kbd></button>
+  <button data-do="sound"><span>Sound on</span> <kbd>M</kbd></button>
+  <button data-do="voice"><span>Host voice on</span> <kbd>V</kbd></button>
+  <button data-do="pause" data-game>Pause <kbd>P</kbd></button>
+  <button data-do="code" data-game><span>Show QR code</span> <kbd>Q</kbd></button>
+  <button data-do="skip" data-game>Skip <kbd>N</kbd></button>
+</nav>
+<script src="shared.js?v=f4343bdf"></script>
+<script src="qr.js?v=f4343bdf"></script>
+<script src="bank.js?v=f4343bdf"></script>
+<script src="game.js?v=f4343bdf"></script>
+<script src="net.js?v=f4343bdf"></script>
+<script src="host.js?v=f4343bdf"></script>
+<script src="sound.js?v=f4343bdf"></script>
+<script src="tv.js?v=f4343bdf"></script>
+</body>
+</html>

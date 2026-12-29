@@ -1,0 +1,15 @@
+:root {
+  color-scheme: dark;
+  --ink: #0c1430; --deep: #131f4a; --tile: #2443b0; --tile-hi: #2f54d1; --cream: #fff1d2; --dim: #a9b4dc;
+  --c0: #ff5f49; --c1: #ff9730; --c2: #ffce35; --c3: #b9e24e; --c4: #35d391; --c5: #4bc6ff; --c6: #b094ff; --c7: #ff86c5;
+  --show: "Bowlby One", "Arial Black", "Arial Rounded MT Bold", Impact, sans-serif;
+  --talk: "Rubik", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+[data-color="0"] { --team: var(--c0); } [data-color="1"] { --team: var(--c1); }
+[data-color="2"] { --team: var(--c2); } [data-color="3"] { --team: var(--c3); }
+[data-color="4"] { --team: var(--c4); } [data-color="5"] { --team: var(--c5); }
+[data-color="6"] { --team: var(--c6); } [data-color="7"] { --team: var(--c7); }
+* { box-sizing: border-box; margin: 0; min-width: 0; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; border: 0; background: none; padding: 0; }
+[hidden] { display: none !important; }
