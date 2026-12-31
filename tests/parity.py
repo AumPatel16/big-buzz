@@ -133,7 +133,7 @@ def part(i, parts, games):
         with open(d + '/words', 'w') as f:
             for n, c in enumerate(clues):
                 if n % parts != i: continue
-                for said in [c['a']] + c['accept'] + c['wrong'] + [slip(rng, rng.choice([c['a']] + c['accept'])) for _ in range(12)] + ['what is ' + c['a'], rng.choice(clues)['a']]:
+                for said in [c['a']] + c['accept'] + c['wrong'] + [x for p in c['people'] for w in p.split() for x in (w, slip(rng, w), 'Dr. ' + w)] + ([rng.choice(rng.choice(clues)['a'].split()) for _ in range(4)] if c['people'] else []) + [slip(rng, rng.choice([c['a']] + c['accept'])) for _ in range(12)] + ['what is ' + c['a'], rng.choice(clues)['a']]:
                     f.write(json.dumps([c['key'], said, normalize(said), is_match(said, c)]) + '\n')
         r = subprocess.run([JSC, str(HERE / 'replay.js'), '--', str(HERE.parent), d + '/games', d + '/words'], capture_output=True, text=True)
     print('games ended in %s. JavaScript: %s' % (ends, (r.stdout + r.stderr).strip()))

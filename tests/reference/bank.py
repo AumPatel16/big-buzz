@@ -16,15 +16,16 @@ def _clue(category, level, parts, line_no, was=""):
     # was is the clue's old wording, if it has been reworded. Its key stays the same, so it still counts as played.
     if len(parts) not in (3, 4):
         raise BankError("line %d: expected clue | answer | wrong answers, or - for none" % line_no)
-    question, answer, wrong = parts[0], parts[1], [w.strip() for w in parts[2].split(";") if w.strip() not in ("", "-")]
-    accept = [a.strip() for a in parts[3].split(";") if a.strip()] if len(parts) == 4 else []
+    people = [a.strip()[1:] for a in [parts[1]] + (parts[3].split(";") if len(parts) == 4 else []) if a.strip()[:1] == "@"]
+    question, answer, wrong = parts[0], parts[1].lstrip("@"), [w.strip() for w in parts[2].split(";") if w.strip() not in ("", "-")]
+    accept = [a.strip().lstrip("@") for a in parts[3].split(";") if a.strip()] if len(parts) == 4 else []
     if not question or not answer:
         raise BankError("line %d: the clue or answer is empty" % line_no)
     if (normalize(answer) or answer) in {normalize(w) or w for w in wrong}:
         raise BankError("line %d: the answer is also listed as a wrong answer" % line_no)
     key = hashlib.sha1((category + "|" + (was or question)).encode("utf-8")).hexdigest()[:12]
     return {"cat": category, "level": level, "q": question, "a": answer,
-            "wrong": wrong, "accept": accept, "key": key}
+            "wrong": wrong, "accept": accept, "people": people, "key": key}
 
 
 def parse(text):
@@ -67,6 +68,11 @@ def parse(text):
     clues = [c for levels in categories.values() for cs in levels.values() for c in cs] + finals
     clues += [c for cs in doubles.values() for c in cs]
     known = {normalize(x) for c in clues for x in [c["a"]] + c["wrong"]} - {""}
+    # And, as "@curie", every first and last name, so another person's name isn't a misspelling either.
+    for clue in clues:
+        if clue["people"]:
+            known |= {"@" + w for p in clue["people"] + clue["wrong"] for w in _core(p)}
+    known |= {"#" + normalize(x) for c in clues for x in [c["a"]] + c["accept"]}  # and, as "#prince harry", every way to say an answer
     for clue in clues:
         clue["others"] = known
     return categories, doubles, finals
@@ -253,6 +259,87 @@ _LOOKALIKES = set("""
 """.split())
 
 
+# ---------- people: the first name, the last name or the full name all count ----------
+
+_TITLES = set("king queen prince princess lady lord sir saint st santa mother doctor dr mr mrs ms miss professor captain "
+              "colonel general president chief emperor mansa marquis".split())
+_ROMAN = {r: str(i) for i, r in enumerate("i ii iii iv v vi vii viii ix x xi xii xiii xiv xv xvi".split(), 1)}
+_AFTER = {"jr", "sr", "junior", "senior", "great"} | set(_ROMAN)
+_SMALL = set("of da de del della di van von der den al el la le bin ibn y do dos".split())
+
+
+def _untitled(words):
+    i = 0
+    while i < len(words) - 1 and words[i] in _TITLES:
+        i += 1
+    return words[i:]
+
+
+def _bare(name):
+    words = _untitled(normalize(name).split())
+    while len(words) > 1 and words[-1] in _AFTER:
+        words = words[:-1]
+    return [w for w in words if len(w) > 1]
+
+
+def _core(name):
+    """The words that make up the name itself: "Dr. Martin Luther King Jr." gives martin, luther, king."""
+    return [w for w in _bare(name) if w not in _SMALL]
+
+
+def _short_names(name):
+    """Every shorter form that counts: "Leonardo da Vinci" gives leonardo, da vinci and vinci."""
+    own, words = _core(name), _bare(name)
+    if not own:
+        return set()
+    out = {own[0], own[-1]} | ({own[0] + " " + own[-1]} if len(own) > 2 else set())
+    for i in range(1, len(words)):
+        if words[i - 1] not in _SMALL:
+            out.add(" ".join(words[:i]))
+        out.add(" ".join(words[i:]))
+    return {p for p in out if not all(w in _SMALL for w in p.split())}
+
+
+def _voiced(text):
+    text = re.sub("([bdgjkrt])h", r"\1", re.sub("ph|v", "f", text.replace(" ", "")))
+    return _sound(re.sub("e(s?)$", r"\1", re.sub("h([nm])", r"\1", text)))
+
+
+def _same_name(x, p):
+    """One name spelled two ways: Steven and Stephen, Wells and Welles, Antoine and Antonie, Catherine and Katharine."""
+    a, b = x.replace(" ", ""), p.replace(" ", "")
+    return len(p) > 3 and len(x) > 2 and (_voiced(x) == _voiced(p) or (sorted(a) == sorted(b) and _distance(a, b) == 1)
+                                          or (len(b) > 6 and _apart(x, p) < 2))
+
+
+def _numbered(words):
+    return (_ROMAN.get(words[-1]) or (words[-1] if words[-1].isdigit() else None)) if len(words) > 1 else None
+
+
+def _is_person(g, clue, wrong, known):
+    """True or False when a guess is clearly this person or clearly somebody else, or None to leave it to the usual rules."""
+    given, full = set(normalize(clue["q"]).split()), [normalize(p) for p in clue["people"]]
+    said = g.split() if "#" + g in known or g in known else _untitled(g.split())  # "President Lincoln" is fine, but "Prince Harry" is somebody in particular
+    x, no = " ".join(said), _numbered(said)
+    theirs = [n for n in (_numbered(f.split()) for f in full) if n]
+    if no and no not in theirs:
+        return False if theirs else None  # Henry VII isn't Henry VIII
+    parts = {p for name in clue["people"] for p in _short_names(name)
+             if p not in wrong and not all(w in given for w in p.split()) and not (" " in p and p in known and p not in full)}
+    if any(y.replace(" ", "") == p.replace(" ", "") for p in parts for y in (g, x)) or any(_same_name(x, p) for p in parts):
+        return True
+    if "@" + x in known and x not in full:
+        return False
+    if x in _LOOKALIKES or x in known or re.search(r"\d", x):
+        return None
+    others = [w for w in wrong + [c for w in wrong for c in _core(w)] if w not in parts]
+    for p in parts:
+        slips = _slips(x, p) if len(p.split()) == len(said) else None
+        if slips is not None and all(_apart(x, w) > slips for w in others):
+            return True
+    return None
+
+
 def is_match(guess, clue):
     g = normalize(guess)
     if not g:
@@ -265,6 +352,10 @@ def is_match(guess, clue):
         return True
     if g not in wrong and any(len(t) > 3 and (g == t + "s" or t == g + "s" or g == t + "es" or t == g + "es") for t in targets):
         return True  # "snakes" for "snake"
+    if clue.get("people") and g not in wrong:
+        person = _is_person(g, clue, wrong, clue.get("others", set()))
+        if person is not None:
+            return person
     if g in wrong or g in _LOOKALIKES or g in clue.get("others", ()):
         return False
     numbers = [w for w in g.split() if w.isdigit()]

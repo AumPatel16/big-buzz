@@ -659,6 +659,36 @@ class Judging(unittest.TestCase):
         self.assertTrue(is_match("O-", blood))
         self.assertFalse(is_match("O+", blood))
 
+    def test_first_last_or_full_name_counts_for_everyone(self):
+        import reference.bank as rules
+        bank = Bank(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "questions.txt"))
+        clues = [c for lv in bank.categories.values() for cs in lv.values() for c in cs] + bank.finals + [c for cs in bank.doubles.values() for c in cs]
+        people = [c for c in clues if c["a"] in c["people"]]
+        self.assertGreater(len(people), 600)
+        for c in people:
+            self.assertTrue(is_match(c["a"], c), c["a"])
+            own, given = rules._core(c["a"]), normalize(c["q"]).split()
+            for name in (own[0], own[-1]):
+                if name not in given:      # a name the clue already said doesn't count by itself
+                    self.assertTrue(is_match(name, c), (name, c["a"]))
+        by = {}
+        for c in people:
+            by.setdefault(c["a"], c)
+        for answer, good, bad in (
+                ("Barack Obama", ["Obamma", "barak", "President Obama"], ["Michelle Obama", "Biden"]),
+                ("Steven Spielberg", ["stephen", "speilberg", "Stephen Spielburg"], ["Stephen King"]),
+                ("Aamir Khan", ["Khan", "kahn", "amir"], ["Salman Khan"]),
+                ("Vincent van Gogh", ["van gough", "Gogh", "vincent"], ["Gauguin"]),
+                ("Henry VIII", ["Henry", "King Henry the Eighth", "henry 8"], ["Henry VII"]),
+                ("Harry Truman", ["Trueman", "Harry"], ["Prince Harry"]),
+                ("Martin Luther King Jr.", ["Martin", "King", "MLK"], ["Martin Luther"]),
+                ("Katharine Hepburn", ["Catherine", "hepburn"], ["Audrey Hepburn"]),
+                ("John F. Kennedy", ["John Kennedy", "kenedy", "JFK"], ["Robert Kennedy"])):
+            for guess in good:
+                self.assertTrue(is_match(guess, by[answer]), (guess, answer))
+            for guess in bad:
+                self.assertFalse(is_match(guess, by[answer]), (guess, answer))
+
     def test_a_reworded_clue_still_counts_as_played(self):
         import tempfile
         text = clue_file()

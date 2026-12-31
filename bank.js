@@ -28,11 +28,12 @@ function sha1(text) {
 /* was is the clue's old wording, if it has been reworded. Its key stays the same, so it still counts as played. */
 function clue(cat, level, parts, line, was) {
   if (parts.length !== 3 && parts.length !== 4) throw new BankError(`line ${line}: expected clue | answer | wrong answers, or - for none`);
-  const list = x => x.split(';').map(w => w.trim()).filter(Boolean), [q, a] = parts;
-  const wrong = list(parts[2]).filter(w => w !== '-'), accept = parts[3] === undefined ? [] : list(parts[3]);
+  const list = x => x.split(';').map(w => w.trim()).filter(Boolean), q = parts[0], people = [];
+  const plain = x => { if (x[0] !== '@') return x; people.push(x.slice(1)); return x.slice(1); };      // @ marks a person's name
+  const a = plain(parts[1]), wrong = list(parts[2]).filter(w => w !== '-'), accept = parts[3] === undefined ? [] : list(parts[3]).map(plain);
   if (!q || !a) throw new BankError(`line ${line}: the clue or answer is empty`);
   if (wrong.some(w => (normalize(w) || w) === (normalize(a) || a))) throw new BankError(`line ${line}: the answer is also listed as a wrong answer`);
-  return {cat, level, q, a, wrong, accept, key: sha1(cat + '|' + (was || q)).slice(0, 12)};
+  return {cat, level, q, a, wrong, accept, people, key: sha1(cat + '|' + (was || q)).slice(0, 12)};
 }
 function parse(text) {
   const categories = new Map(), doubles = new Map(), finals = []; let current = null, was = '';
@@ -69,6 +70,9 @@ class Bank {
     this.last = Math.max(0, ...Object.values(played));
     // Every answer in the bank. Typing one of these exactly is never a misspelling of another.
     this.known = new Set(this.all().flatMap(c => [c.a, ...c.wrong].map(normalize)).filter(Boolean));
+    // And, as "@curie", every first and last name, so another person's name isn't a misspelling either.
+    this.all().forEach(c => { if (c.people.length) [...c.people, ...c.wrong].forEach(p => core(p).forEach(w => this.known.add('@' + w))); });
+    this.all().forEach(c => [c.a, ...c.accept].forEach(x => this.known.add('#' + normalize(x))));      // and, as "#prince harry", every way to say an answer
   }
   all() { return [...[...this.categories.values()].flatMap(l => LEVELS.flatMap(n => l[n])), ...this.finals, ...[...this.doubles.values()].flat()]; }
   names() { return [...this.categories.keys()]; }
@@ -165,11 +169,49 @@ const LOOKALIKES = new Set(`austria australia iran iraq niger nigeria slovakia s
   monet manet marx mars cerebrum cerebellum neutron proton photon meiosis mitosis osmosis uranus uranium
   synonym antonym acronym homonym inflation deflation stagflation boar bear beer goat boat latin`.split(/\s+/));
 
+/* ---------- people: the first name, the last name or the full name all count ---------- */
+const TITLES = new Set('king queen prince princess lady lord sir saint st santa mother doctor dr mr mrs ms miss professor captain colonel general president chief emperor mansa marquis'.split(' '));
+const AFTER = new Set('jr sr junior senior great i ii iii iv v vi vii viii ix x xi xii xiii xiv xv xvi'.split(' '));
+const SMALL = new Set('of da de del della di van von der den al el la le bin ibn y do dos'.split(' '));
+const ROMAN = new Map('i ii iii iv v vi vii viii ix x xi xii xiii xiv xv xvi'.split(' ').map((r, i) => [r, String(i + 1)]));
+const untitled = words => { let i = 0; while (i < words.length - 1 && TITLES.has(words[i])) i++; return words.slice(i); };
+/* The words that make up the name itself: "Dr. Martin Luther King Jr." gives martin, luther, king. */
+function core(name) {
+  let words = untitled(normalize(name).split(' ')); while (words.length > 1 && AFTER.has(words[words.length - 1])) words = words.slice(0, -1);
+  return words.filter(w => w.length > 1 && !SMALL.has(w));
+}
+/* Every shorter form that counts: "Leonardo da Vinci" gives leonardo, da vinci and vinci. */
+function shortNames(name) {
+  const own = core(name), out = new Set(); if (!own.length) return [];
+  let words = untitled(normalize(name).split(' ')).filter(w => w.length > 1); while (words.length > 1 && AFTER.has(words[words.length - 1])) words = words.slice(0, -1);
+  out.add(own[0]).add(own[own.length - 1]); if (own.length > 2) out.add(own[0] + ' ' + own[own.length - 1]);
+  for (let i = 1; i < words.length; i++) {
+    if (!SMALL.has(words[i - 1])) out.add(words.slice(0, i).join(' '));
+    out.add(words.slice(i).join(' '));
+  }
+  return [...out].filter(p => !p.split(' ').every(w => SMALL.has(w)));
+}
+const number = w => /^\d+$/.test(w), voiced = w => sound(tight(w).replace(/ph|v/g, 'f').replace(/([bdgjkrt])h/g, '$1').replace(/h([nm])/g, '$1').replace(/e(s?)$/, '$1')), letters = w => [...tight(w)].sort().join(''), numbered = words => words.length > 1 && (ROMAN.get(words[words.length - 1]) || (number(words[words.length - 1]) ? words[words.length - 1] : null));
+/* One name spelled two ways: Steven and Stephen, Wells and Welles, Antoine and Antonie, Catherine and Katharine. */
+const sameName = (x, p) => p.length > 3 && x.length > 2 && (voiced(x) === voiced(p) || (letters(x) === letters(p) && distance(tight(x), tight(p)) === 1) || (tight(p).length > 6 && apart(x, p) < 2));
+/* True or false when a guess is clearly this person or clearly somebody else, or null to leave it to the usual rules. */
+function isPerson(g, c, wrong, known) {
+  const given = new Set(normalize(c.q).split(' ')), full = c.people.map(normalize), said = known.has('#' + g) || known.has(g) ? g.split(' ') : untitled(g.split(' ')), x = said.join(' '), no = numbered(said);      // "President Lincoln" is fine, but "Prince Harry" is somebody in particular
+  if (no) { const theirs = full.map(f => numbered(f.split(' '))).filter(Boolean); if (!theirs.includes(no)) return theirs.length ? false : null; }      // Henry VII isn't Henry VIII
+  const parts = [...new Set(c.people.flatMap(shortNames))].filter(p => !wrong.includes(p) && !p.split(' ').every(w => given.has(w)) && !(p.includes(' ') && known.has(p) && !full.includes(p)));
+  if (parts.some(p => tight(g) === tight(p) || tight(x) === tight(p) || sameName(x, p))) return true;
+  if (known.has('@' + x) && !full.includes(x)) return false;
+  if (LOOKALIKES.has(x) || known.has(x) || /\d/.test(x)) return null;
+  const others = [...wrong, ...wrong.flatMap(core)].filter(w => !parts.includes(w));
+  return parts.some(p => { const n = p.split(' ').length === said.length ? slips(x, p) : null; return n !== null && others.every(w => apart(x, w) > n); }) ? true : null;
+}
+
 function isMatch(guess, c, known = new Set()) {
   const g = normalize(guess); if (!g) return false;
   const raw = [c.a, ...c.accept], targets = raw.map(normalize), wrong = c.wrong.map(normalize), low = x => String(x).trim().toLowerCase();
   if (targets.some((t, i) => t ? tight(g) === tight(t) : low(guess) === low(raw[i]))) return true;
   if (!wrong.includes(g) && targets.some(t => t.length > 3 && (g === t + 's' || t === g + 's' || g === t + 'es' || t === g + 'es'))) return true;      // "snakes" for "snake"
+  if (c.people && c.people.length && !wrong.includes(g)) { const person = isPerson(g, c, wrong, known); if (person !== null) return person; }
   if (wrong.includes(g) || LOOKALIKES.has(g) || known.has(g)) return false;
   const digit = w => /^\d+$/.test(w), numbers = g.split(' ').filter(digit), words = g.split(' ').filter(w => !digit(w));
   const units = targets.filter(t => /^\d+ [a-z]/.test(t)).map(t => t.split(' ').slice(1).join(' '));
