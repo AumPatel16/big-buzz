@@ -645,6 +645,41 @@ class Judging(unittest.TestCase):
             for guess in guesses:
                 self.assertFalse(is_match(guess, clues[answer]), (guess, answer))
 
+    def test_words_from_the_clue_do_not_count_against_an_answer(self):
+        clue = lambda q, a, wrong=(), accept=(): {"q": q, "a": a, "wrong": list(wrong), "accept": list(accept)}
+        sahara = clue("It's the largest hot desert in the world", "Sahara", ["Gobi", "Antarctica"])
+        for good in ("Sahara Desert", "the saharra desert", "sahara"):
+            self.assertTrue(is_match(good, sahara), good)
+        for bad in ("Gobi Desert", "desert", "hot desert", "Mojave Desert"):
+            self.assertFalse(is_match(bad, sahara), bad)
+        qing = clue("China's last imperial dynasty, it fell after the revolution of 1911", "Qing", ["Ming", "Ming dynasty"])
+        self.assertTrue(is_match("Qing dynasty", qing))
+        self.assertFalse(is_match("Ming dynasty", qing))
+        blood = clue("This blood type can be given to almost anyone", "O negative", ["O positive"], ["O minus"])
+        self.assertTrue(is_match("O-", blood))
+        self.assertFalse(is_match("O+", blood))
+
+    def test_a_reworded_clue_still_counts_as_played(self):
+        import tempfile
+        text = clue_file()
+        old, new = "// was: Mars has two of them. Name either one\n", "3 | Mars has two small moons. Name either one | Phobos"
+        self.assertIn(old + new, text)
+        with tempfile.TemporaryDirectory() as d:
+            keys = []
+            for i, t in enumerate((text, text.replace(old + new, "3 | Mars has two of them. Name either one | Phobos"), text.replace(old, ""))):
+                path = os.path.join(d, "q%d.txt" % i)
+                with open(path, "w", encoding="utf-8") as f:
+                    f.write(t)
+                b = Bank(path)
+                keys.append(next(c["key"] for lv in b.categories.values() for cs in lv.values() for c in cs if c["a"] == "Phobos"))
+        self.assertEqual(keys[0], keys[1])
+        self.assertNotEqual(keys[0], keys[2])
+
+
+def clue_file():
+    with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "questions.txt"), encoding="utf-8") as f:
+        return f.read()
+
 
 if __name__ == "__main__":
     unittest.main()

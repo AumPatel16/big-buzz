@@ -25,27 +25,29 @@ function sha1(text) {
 }
 
 /* ---------- the clues ---------- */
-function clue(cat, level, parts, line) {
+/* was is the clue's old wording, if it has been reworded. Its key stays the same, so it still counts as played. */
+function clue(cat, level, parts, line, was) {
   if (parts.length !== 3 && parts.length !== 4) throw new BankError(`line ${line}: expected clue | answer | wrong answers, or - for none`);
   const list = x => x.split(';').map(w => w.trim()).filter(Boolean), [q, a] = parts;
   const wrong = list(parts[2]).filter(w => w !== '-'), accept = parts[3] === undefined ? [] : list(parts[3]);
   if (!q || !a) throw new BankError(`line ${line}: the clue or answer is empty`);
   if (wrong.some(w => (normalize(w) || w) === (normalize(a) || a))) throw new BankError(`line ${line}: the answer is also listed as a wrong answer`);
-  return {cat, level, q, a, wrong, accept, key: sha1(cat + '|' + q).slice(0, 12)};
+  return {cat, level, q, a, wrong, accept, key: sha1(cat + '|' + (was || q)).slice(0, 12)};
 }
 function parse(text) {
-  const categories = new Map(), doubles = new Map(), finals = []; let current = null;
+  const categories = new Map(), doubles = new Map(), finals = []; let current = null, was = '';
   text.split(/\r\n|\n|\r/).forEach((raw, i) => {
     const line = raw.trim(), no = i + 1;
+    if (line.startsWith('// was: ')) { was = line.slice(8).trim(); return; }
     if (!line || line.startsWith('//')) return;
     if (line.startsWith('#')) { current = line.slice(1).trim(); return; }
-    const parts = line.split(' | ').map(p => p.trim());
-    if (parts[0] === 'F') { finals.push(clue(parts[1], 0, parts.slice(2), no)); return; }
+    const parts = line.split(' | ').map(p => p.trim()), old = was; was = '';
+    if (parts[0] === 'F') { finals.push(clue(parts[1], 0, parts.slice(2), no, old)); return; }
     if (!/^[1-5D]$/.test(parts[0])) throw new BankError(`line ${no}: must start with a level from 1 to 5, or D`);
     if (current === null) throw new BankError(`line ${no}: this clue has no category above it`);
-    if (parts[0] === 'D') { if (!doubles.has(current)) doubles.set(current, []); doubles.get(current).push(clue(current, 6, parts.slice(1), no)); return; }
+    if (parts[0] === 'D') { if (!doubles.has(current)) doubles.set(current, []); doubles.get(current).push(clue(current, 6, parts.slice(1), no, old)); return; }
     if (!categories.has(current)) categories.set(current, {1: [], 2: [], 3: [], 4: [], 5: []});
-    categories.get(current)[parts[0]].push(clue(current, +parts[0], parts.slice(1), no));
+    categories.get(current)[parts[0]].push(clue(current, +parts[0], parts.slice(1), no, old));
   });
   categories.forEach((levels, name) => {
     const missing = LEVELS.filter(l => !levels[l].length);
@@ -101,6 +103,7 @@ const ORDINALS = new Map('first second third fourth fifth sixth seventh eighth n
 
 function normalize(text) {
   text = String(text).normalize('NFKD').replace(/[^\x00-\x7f]/g, '').toLowerCase().replace(/&/g, ' and ').replace(/'/g, '')
+    .replace(/\b(ab|a|b|o) ?([-+])\s*$/, (_, type, sign) => type + (sign === '-' ? ' minus' : ' plus'))      // blood types
     .replace(/(\d),(?=\d)/g, '$1').replace(/[^a-z0-9]+/g, ' ').trim().replace(/^(what|who|where)( is| are| was| were|s)\b ?/, '')
     .replace(/\b(\d+)(st|nd|rd|th)\b/g, '$1');      // "25th" is a number, so "24th" isn't a typo for it
   return numerals(text.split(/\s+/).filter(w => w && !['the', 'a', 'an'].includes(w))).join(' ');
@@ -181,7 +184,16 @@ function isMatch(guess, c, known = new Set()) {
     const a = words.join(' '), b = t.split(' ').filter(w => !digit(w)).join(' '), n = slips(a, b);
     if (n !== null && wrong.every(w => apart(a, w) > n)) return true;
   }
-  return false;
+  // "Sahara Desert" is fine for Sahara when the clue already said "desert": words taken from the clue don't count against anyone.
+  const stem = w => w.length > 3 ? w.replace(/s$/, '') : w, given = new Set([...normalize(c.q).split(' ').map(stem), 'of', 'in']);
+  return targets.some(t => {
+    if (t.length < 2 || digit(t)) return false;
+    const own = new Set(t.split(' ')), rest = g.split(' ').filter(w => own.has(w) || !given.has(stem(w))).join(' ');
+    if (!rest || rest === g) return false;
+    if (tight(rest) === tight(t)) return true;
+    if (wrong.includes(rest) || LOOKALIKES.has(rest) || known.has(rest) || /\d/.test(rest + t)) return false;
+    const n = slips(rest, t); return n !== null && wrong.every(w => apart(rest, w) > n);
+  });
 }
 root.Clues = {Bank, BankError, parse, normalize, isMatch, answerKey, hints, sha1, LEVELS};
 })(typeof window === 'undefined' ? globalThis : window);

@@ -9,6 +9,8 @@
 // every level from 1 to 5. The more it has, the longer it takes to see a repeat.
 // Lines starting with "D" are the extra hard clues hidden behind Double Down.
 // Lines starting with "F" at the bottom are Final Round clues.
+// If you reword a clue, put the old wording on the line above it as "// was: old wording". The game
+// then still knows who has already seen it.
 
 # Science Lab
 1 | This gas makes up about 78 percent of the air you're breathing | Nitrogen | Oxygen; Carbon dioxide; Argon | N2
@@ -36,7 +38,7 @@
 1 | Lightning is a giant spark of this | Electricity | - | Static electricity
 1 | These invisible rays from the Sun give you a sunburn, two letters for short | UV | - | Ultraviolet; Ultraviolet rays
 1 | Sound can't travel through this kind of completely empty space | Vacuum | -
-2 | Running from 0 to 14, this scale tells you whether something is acidic or alkaline | pH scale | Richter scale; Mohs scale; Kelvin scale | pH
+2 | Running from 0 to 14, this scale tells you whether something is acidic or alkaline | pH scale | Richter scale; Mohs scale; Kelvin scale; EF scale; Fujita scale | pH
 2 | Rocks come in three main types: igneous, sedimentary and this one, formed by heat and pressure | Metamorphic | Volcanic; Magnetic; Crystalline
 2 | An object at rest tends to stay at rest, thanks to this seven-letter property | Inertia | Gravity; Entropy; Tension
 2 | Table salt is a compound of chlorine and this metal | Sodium | -
@@ -50,7 +52,7 @@
 2 | This element's symbol is Ag | Silver | -
 2 | An object's mass divided by its volume | Density | -
 2 | A triangular piece of glass that splits white light into a rainbow | Prism | -
-2 | Absolute zero is 0 on this temperature scale | Kelvin | -
+2 | Absolute zero is 0 on this temperature scale | Kelvin | - | Kelvin scale
 2 | An acid turns blue litmus paper this color | Red | -
 2 | It's the green pigment in leaves | Chlorophyll | -
 2 | This unit of power is named after a Scottish steam engine pioneer | Watt | -
@@ -126,7 +128,7 @@
 5 | One of these units equals one radioactive decay per second | Becquerel | Curie; Sievert; Gray
 5 | It's a fluid's resistance to flowing, high in honey and low in water | Viscosity | Density
 5 | This Italian's team set off the first controlled nuclear chain reaction, under a Chicago football stadium | Enrico Fermi | - | Fermi
-5 | Cells use this cycle, named after a German-born biochemist, to turn food into energy | Krebs cycle | - | Krebs; Citric acid cycle
+5 | Cells use this cycle, named after a German-born biochemist, to turn food into energy | Krebs cycle | - | Krebs; Citric acid cycle; TCA cycle; TCA
 5 | This English physicist's 1928 equation predicted antimatter | Paul Dirac | - | Dirac
 5 | She found "jumping genes" by studying corn | Barbara McClintock | - | McClintock
 5 | This radioactive form of hydrogen has two neutrons | Tritium | Deuterium
@@ -156,7 +158,7 @@ D | These misfolded proteins cause mad cow disease | Prions | - | Prion
 1 | An insect has this many legs | 6 | -
 1 | These animals have hair and feed their babies milk | Mammals | - | Mammal
 1 | Snakes, lizards and turtles belong to this group | Reptiles | - | Reptile
-1 | It's the slow change in living things over many generations | Evolution | Revolution
+1 | It's the slow change in living things over many generations | Evolution | Revolution | Theory of evolution
 1 | When the last member of a species dies, the species is this | Extinct | - | Extinction
 1 | Groundhogs do this to get through the winter | Hibernate | - | Hibernation; Hibernating
 1 | These colorful parts of a flower help it attract bees | Petals | - | Petal
@@ -164,7 +166,7 @@ D | These misfolded proteins cause mad cow disease | Prions | - | Prion
 1 | It's how an animal blends in with what's around it | Camouflage | - | Camoflage
 1 | Trees that keep their leaves all year are called this | Evergreen | - | Evergreens
 1 | An animal that hunts other animals is called this | Predator | Prey | Predators
-1 | Count these inside a trunk to find out how old a tree was | Rings | - | Tree rings; Ring; Growth rings
+1 | Count these inside a trunk to find out how old a tree was | Rings | - | Tree rings; Ring; Growth rings; Annual rings
 1 | Bees make honey from this sweet liquid found in flowers | Nectar | -
 1 | The natural home of a plant or an animal is called this | Habitat | Habit
 1 | Oaks grow from these nuts | Acorns | - | Acorn
@@ -203,7 +205,7 @@ D | These misfolded proteins cause mad cow disease | Prions | - | Prion
 3 | Snails, clams and octopuses belong to this group | Mollusks | - | Mollusk; Molluscs; Mollusc; Mollusca
 3 | A change in an organism's DNA is called this | Mutation | - | Mutations
 3 | Monkeys, apes, lemurs and humans belong to this order | Primates | - | Primate
-3 | These cells can turn into many other kinds of cells | Stem cells | Sex cells | Stem cell
+3 | These cells can turn into many other kinds of cells | Stem cells | Sex cells | Stem cell; Stem
 3 | Pregnant for around 22 months, this land animal has the longest gestation of any mammal | Elephant | - | Elephants; African elephant
 3 | These tiny shrimplike animals are the main food of many whales | Krill | -
 3 | Pines, firs and spruces belong to this group, named for the way they carry their seeds | Conifers | - | Conifer; Coniferous
@@ -243,7 +245,8 @@ D | These misfolded proteins cause mad cow disease | Prions | - | Prion
 5 | Plants with flowers belong to this group | Angiosperms | Gymnosperms; Gymnosperm | Angiosperm; Angiospermae
 5 | A sea otter is this kind of species, one its whole ecosystem depends on | Keystone species | - | Keystone
 5 | Sperm and egg cells are both this | Gametes | Zygote | Gamete; Sex cells; Germ cells; Haploid
-5 | The word describes animals that are active during the day | Diurnal | Nocturnal | Diurnality
+// was: The word describes animals that are active during the day
+5 | This word describes animals that are active during the day | Diurnal | Nocturnal | Diurnality
 5 | These parts of a cell use enzymes to break down waste | Lysosomes | Ribosomes; Ribosome | Lysosome
 5 | It's the relationship in which one species benefits and the other isn't helped or harmed | Commensalism | Mutualism; Parasitism
 5 | This English scientist's 1665 book "Micrographia" showed a flea in giant detail | Robert Hooke | - | Hooke
@@ -313,7 +316,7 @@ D | This giant flower of Sumatra and Borneo smells like rotting meat and is the 
 5 | Angel Falls, the tallest waterfall in the world, is in this South American country | Venezuela | -
 5 | The legendary city of Timbuktu is in this West African country | Mali | -
 5 | This country has the most time zones, thanks to its overseas territories | France | Russia; United States
-5 | This mountain, the highest in the Americas, stands in Argentina | Aconcagua | -
+5 | This mountain, the highest in the Americas, stands in Argentina | Aconcagua | - | Mount Aconcagua; Mt Aconcagua
 5 | These islands, home to unusual turtles and finches, belong to Ecuador | Galápagos | - | Galapagos Islands
 5 | This is Canada's smallest province | Prince Edward Island | Nova Scotia | PEI
 5 | The Mekong River reaches the sea in this country | Vietnam | Cambodia; Thailand
@@ -322,7 +325,8 @@ D | The Okavango Delta, a huge inland wetland full of wildlife, is in this south
 D | Victoria Falls thunders along this river on the border of Zambia and Zimbabwe | Zambezi | - | zambezi river
 D | Once one of the world's largest lakes, this Central Asian "sea" mostly dried up after Soviet irrigation projects | Aral Sea | - | aral
 D | This is the only country in Southeast Asia that was never colonized by Europeans | Thailand | Vietnam
-D | These two countries share the island of Hispaniola. Name the one that speaks French and Creole | Haiti | Dominican Republic
+// was: These two countries share the island of Hispaniola. Name the one that speaks French and Creole
+D | Two countries share the island of Hispaniola. This is the one where people speak French and Creole | Haiti | Dominican Republic
 D | This is the smallest country on mainland Africa | Gambia | Eswatini; Djibouti
 D | This lake between Bolivia and Peru is often called the highest navigable lake in the world | Titicaca | - | Lake Titicaca
 
@@ -343,11 +347,12 @@ D | This lake between Bolivia and Peru is often called the highest navigable lak
 1 | Its gravity is so strong that not even light can get out | Black hole | -
 1 | You use this instrument to get a closer look at the planets from your backyard | Telescope | -
 1 | About how many days does the Earth take to go around the Sun? | 365 | - | 365 and a quarter
-1 | This theory says the universe began about 13.8 billion years ago | Big Bang | -
+1 | This theory says the universe began about 13.8 billion years ago | Big Bang | - | The Big Bang Theory
 1 | The curved path a planet follows around the Sun | Orbit | -
 1 | It blasts off to carry astronauts into space | Rocket | -
 1 | In legend, werewolves change on this kind of night, when the Moon's whole face is lit | Full moon | New moon
-1 | These seven stars form the shape of a ladle in the sky | Big Dipper | Little Dipper | The Plough
+// was: These seven stars form the shape of a ladle in the sky
+1 | Seven bright stars in Ursa Major form this ladle shape | Big Dipper | Little Dipper | The Plough
 2 | In July 1969, he became the first person to walk on the Moon | Neil Armstrong | Buzz Aldrin; John Glenn; Yuri Gagarin | Armstrong
 2 | Our home galaxy, it shares its name with a candy bar | Milky Way | Andromeda; Starburst; Sombrero | the milky way
 2 | Nearly the same size as Earth, this planet is the hottest in the solar system | Venus | -
@@ -362,7 +367,8 @@ D | This lake between Bolivia and Peru is often called the highest navigable lak
 2 | The dark spots on the Moon are called this, Latin for "seas" | Maria | - | Mare
 2 | It's the North Star | Polaris | -
 2 | This mission landed the first people on the Moon in July 1969 | Apollo 11 | Apollo 13; Apollo 12 | 11
-2 | This rover named for a quality killed the cat, and landed on Mars in 2012 | Curiosity | Perseverance; Opportunity
+// was: This rover named for a quality killed the cat, and landed on Mars in 2012
+2 | Named for what killed the cat, this rover landed on Mars in 2012 | Curiosity | Perseverance; Opportunity
 2 | The Moon's pull causes these on Earth's shores twice a day | Tides | - | Tide
 2 | It's how far light travels in twelve months | Light-year | Parsec | Lightyear
 2 | It's the Russian version of an astronaut | Cosmonaut | -
@@ -380,7 +386,8 @@ D | This lake between Bolivia and Peru is often called the highest navigable lak
 3 | It's the largest volcano in the solar system, and it's on Mars | Olympus Mons | -
 3 | This Italian spotted four moons of Jupiter in 1610 | Galileo Galilei | Copernicus | Galileo
 3 | This Polish astronomer put the Sun, not the Earth, at the center | Nicolaus Copernicus | - | Copernicus
-3 | Mars has two of them. Name either one | Phobos | - | Deimos
+// was: Mars has two of them. Name either one
+3 | Mars has two small moons. Name either one | Phobos | - | Deimos
 3 | It's the brightest star in the night sky | Sirius | Polaris | The Dog Star; Dog Star
 3 | This word for a group of stars that forms a picture applies to Ursa Major and Cassiopeia | Constellation | Galaxy
 3 | This stray dog from Moscow was the first animal to orbit the Earth | Laika | - | Dog
@@ -399,7 +406,7 @@ D | This lake between Bolivia and Peru is often called the highest navigable lak
 4 | The closest large galaxy to ours, it shares its name with a chained princess in Greek myth | Andromeda | - | andromeda galaxy
 4 | Three astronauts got home safely after an oxygen tank exploded on this 1970 mission | Apollo 13 | - | 13
 4 | In 1983, she became the first American woman in space | Sally Ride | - | Ride
-4 | This belt of icy bodies beyond Neptune includes Pluto | Kuiper Belt | Asteroid Belt; Oort Cloud
+4 | This belt of icy bodies beyond Neptune includes Pluto | Kuiper Belt | Asteroid Belt; Oort Cloud | Kuiper
 4 | In 1986 this Space Shuttle broke apart 73 seconds after liftoff | Challenger | Columbia; Discovery
 4 | This woman became the first African American woman in space in 1992 | Mae Jemison | Sally Ride | Jemison
 4 | He showed that galaxies are rushing away from us, and a space telescope carries his name | Edwin Hubble | - | Hubble
@@ -468,7 +475,7 @@ D | Her measurements of spinning galaxies gave strong evidence for dark matter |
 1 | This fan-made word describes Taylor Swift's fans | Swifties | - | Swiftie
 1 | This video site's first upload, in 2005, was a trip to the zoo | YouTube | -
 1 | This word means a picture you take of yourself with your phone | Selfie | -
-1 | He's the British boy wizard star Daniel Radcliffe played on screen | Harry Potter | -
+1 | He's the British boy wizard star Daniel Radcliffe played on screen | Harry Potter | - | Potter; Harry
 2 | The lip-sync app Musical.ly was merged into this short-video app in 2018 | TikTok | Vine; Snapchat; Instagram
 2 | Celebrities climb the museum steps in wild outfits for this New York fundraiser, held on the first Monday in May | Met Gala | Fashion Week; Tony Awards; Costume Ball | the met gala; the met
 2 | In 2023, Elon Musk renamed Twitter with this single letter | X | -
@@ -489,14 +496,14 @@ D | Her measurements of spinning galaxies gave strong evidence for dark matter |
 3 | Harry Styles got famous in this boy band formed on "The X Factor" | One Direction | - | 1D
 3 | This 2020 Netflix documentary series introduced the world to Joe Exotic | Tiger King | -
 3 | In the summer of 2016, people wandered the streets catching creatures in this phone game | Pokémon Go | - | pokemon
-3 | In 2014, people dumped buckets of this over their heads to raise money for ALS | Ice water | - | ice; iced water; water and ice; ice cold water; cold water
+3 | In 2014, people dumped buckets of this over their heads to raise money for ALS | Ice water | - | ice; iced water; water and ice; ice cold water; cold water; water
 3 | This Kansas City Chiefs tight end started dating Taylor Swift in 2023 | Travis Kelce | Jason Kelce | Kelce
 3 | This actress called her 2014 split from Chris Martin a "conscious uncoupling" | Gwyneth Paltrow | - | Paltrow
 3 | Janet Jackson's 2004 Super Bowl mishap gave us this two-word phrase | Wardrobe malfunction | -
 3 | These rubber clogs with holes are decorated with Jibbitz | Crocs | -
 3 | This 1990s dance craze came from the Spanish duo Los del Río | Macarena | -
 3 | This band from the Bahamas asked, "Who Let the Dogs Out?" | Baha Men | -
-3 | This talk show host surprised her whole audience with cars in 2004 | Oprah Winfrey | Ellen DeGeneres | Winfrey
+3 | In 2020, this Pinkfong song for kids became the most-watched video on YouTube | Baby Shark | Despacito; Gangnam Style | Baby Shark Dance
 3 | This "Wrecking Ball" singer was once Hannah Montana | Miley Cyrus | - | Cyrus
 3 | This rapper married Beyoncé in 2008 | Jay-Z | - | Shawn Carter
 4 | An EGOT winner has an Emmy, a Grammy, an Oscar and this award | Tony | Obie; Golden Globe; Olivier | tony award
@@ -507,7 +514,8 @@ D | Her measurements of spinning galaxies gave strong evidence for dark matter |
 4 | In 2015, the internet argued over whether this item of clothing was blue and black or white and gold | Dress | - | the dress
 4 | He grabbed the microphone from Taylor Swift at the 2009 VMAs | Kanye West | - | West; Ye
 4 | Lady Gaga wore a dress made of raw meat to this network's 2010 video awards | MTV | -
-4 | This "Doge" meme shows this Japanese breed of dog | Shiba Inu | Akita | Shiba
+// was: This "Doge" meme shows this Japanese breed of dog
+4 | The "Doge" meme shows this Japanese breed of dog | Shiba Inu | Akita | Shiba
 4 | This disastrous 2017 music festival in the Bahamas served guests cheese sandwiches | Fyre Festival | - | Fyre
 4 | In 2009 a Colorado family claimed their son had floated away in one of these | Balloon | -
 4 | This long-running sketch show opens with the words "Live from New York" | Saturday Night Live | - | SNL
@@ -545,7 +553,7 @@ D | This supermodel said that she and her fellow models "don't wake up for less 
 D | "Video Killed the Radio Star" opened MTV. The second video ever shown there was by this singer | Pat Benatar | - | Benatar
 
 # Famous People
-1 | She told a cheering studio audience, "You get a car! You get a car!" | Oprah Winfrey | Ellen DeGeneres; Martha Stewart; Tyra Banks | oprah
+1 | She told a cheering studio audience, "You get a car! You get a car!" | Oprah Winfrey | Ellen DeGeneres; Martha Stewart; Tyra Banks | oprah; Winfrey
 1 | He co-founded Microsoft with Paul Allen in 1975 | Bill Gates | Steve Jobs; Jeff Bezos; Larry Ellison | gates
 1 | In 2008, he was elected the first Black president of the United States | Barack Obama | - | Obama
 1 | He co-founded Apple and was famous for his black turtlenecks | Steve Jobs | Steve Wozniak | Jobs
@@ -558,7 +566,7 @@ D | "Video Killed the Radio Star" opened MTV. The second video ever shown there 
 1 | This Barbadian singer founded Fenty Beauty | Rihanna | -
 2 | At 17, this Pakistani activist became the youngest Nobel Peace Prize winner | Malala Yousafzai | Benazir Bhutto; Greta Thunberg; Rigoberta Menchú | malala
 2 | Bodybuilder, movie cyborg, governor of California: he's been all three | Arnold Schwarzenegger | Sylvester Stallone; Ronald Reagan; Jean-Claude Van Damme | arnold; schwarzenegger
-2 | She was queen of the United Kingdom for 70 years | Elizabeth II | - | queen elizabeth; elizabeth; queen elizabeth ii; elizabeth the second; queen elizabeth the second; queen elizabeth 2; elizabeth 2
+2 | She was queen of the United Kingdom for 70 years | Elizabeth II | Elizabeth I; Queen Elizabeth I | queen elizabeth; elizabeth; queen elizabeth ii; elizabeth the second; queen elizabeth the second; queen elizabeth 2; elizabeth 2
 2 | He launched Facebook from his Harvard dorm room in 2004 | Mark Zuckerberg | - | Zuckerberg
 2 | This Argentine soccer star finally lifted the World Cup in 2022 | Lionel Messi | - | Messi; leo messi
 2 | This British chef is famous for yelling at cooks on "Hell's Kitchen" | Gordon Ramsay | - | Ramsay; ramsey
@@ -624,7 +632,7 @@ D | She was the first African American to win an Oscar, for "Gone with the Wind"
 1 | This Greek philosopher was made to drink hemlock | Socrates | Plato; Aristotle
 1 | This Native American woman helped guide Lewis and Clark | Sacagawea | Pocahontas | Sacajawea
 1 | He was the U.S. president shot in Dallas in 1963 | John F. Kennedy | Abraham Lincoln | Kennedy; JFK
-1 | She was the "Virgin Queen" of England | Elizabeth I | Elizabeth II; Victoria | Queen Elizabeth I; Elizabeth the First; Elizabeth; Queen Elizabeth
+1 | She was the "Virgin Queen" of England | Elizabeth I | Elizabeth II; Victoria; Queen Elizabeth II | Queen Elizabeth I; Elizabeth the First; Elizabeth; Queen Elizabeth
 2 | This French emperor met his final defeat at Waterloo in 1815 | Napoleon Bonaparte | Louis XIV; Charles de Gaulle; Robespierre | napoleon; bonaparte; napoleon i
 2 | The last pharaoh of Egypt, she was linked with both Julius Caesar and Mark Antony | Cleopatra | Nefertiti; Hatshepsut; Nefertari | cleopatra vii
 2 | He crossed the Atlantic in 1492 with the Niña, the Pinta and the Santa María | Christopher Columbus | - | Columbus
@@ -690,7 +698,8 @@ D | This woman ruled Egypt as pharaoh and was often shown with a false beard | H
 D | This Chinese admiral led seven huge voyages as far as East Africa in the early 1400s | Zheng He | -
 D | This Indian emperor gave up war after the bloody conquest of Kalinga and spread Buddhism | Ashoka | Akbar | Asoka
 D | This warrior queen of what is now Angola fought the Portuguese for decades | Nzinga | - | Njinga; Queen Nzinga
-D | This Tokugawa shogun won the Battle of Sekigahara in 1600 | Tokugawa Ieyasu | Oda Nobunaga | Ieyasu; Tokugawa
+// was: This Tokugawa shogun won the Battle of Sekigahara in 1600
+D | He won the Battle of Sekigahara in 1600 and founded the shogunate that ruled Japan until the 1860s | Tokugawa Ieyasu | Oda Nobunaga | Ieyasu; Tokugawa
 
 # Movie Night
 1 | Jack and Rose fall in love aboard a doomed ship in this 1997 blockbuster | Titanic | The Notebook; Poseidon; Pearl Harbor
@@ -764,7 +773,7 @@ D | This Mexican director won an Oscar for "The Shape of Water" | Guillermo del 
 1 | Known as Big B, this star of "Sholay" hosts "Kaun Banega Crorepati" | Amitabh Bachchan | Abhishek Bachchan; Abhishek | Amitabh; Bachchan; Amitabh Bachan; Bachan
 1 | She was Miss World 1994 and stars in "Devdas" and "Jodhaa Akbar" | Aishwarya Rai Bachchan | - | Aishwarya; Aishwarya Rai; Ash
 1 | This star of "Fashion" and "Mary Kom" married Nick Jonas | Priyanka Chopra | - | Priyanka; Priyanka Chopra Jonas; PC
-1 | She plays the title role in "Padmaavat" and married Ranveer Singh | Deepika Padukone | Devika Rani; Devika | Deepika
+1 | She plays the title role in "Padmaavat" and married Ranveer Singh | Deepika Padukone | Devika Rani; Devika | Deepika; Padukone
 1 | He plays the cruel Sultan Alauddin Khalji in "Padmaavat" | Ranveer Singh | Ranbir Kapoor; Ranbir | Ranveer
 1 | He stars in "Barfi!" and "Animal" and married Alia Bhatt | Ranbir Kapoor | Ranveer Singh; Ranveer | Ranbir
 1 | Raj and Simran fall in love on a trip around Europe in this 1995 film | Dilwale Dulhania Le Jayenge | - | DDLJ; Dilwale Dulhaniya Le Jayenge; Dilwale Dulhania
@@ -853,7 +862,7 @@ D | This Mexican director won an Oscar for "The Shape of Water" | Guillermo del 
 5 | This lyricist and director shared the Oscar for "Jai Ho" | Gulzar | - | Sampooran Singh Kalra
 5 | Mira Nair's 1988 film about Mumbai street children was nominated for an Oscar | Salaam Bombay! | - | Salam Bombay
 5 | Naseeruddin Shah plays a mystery caller who threatens to set off bombs in this 2008 thriller | A Wednesday! | -
-5 | Saroj Khan, who created the steps for "Ek Do Teen," had this job | Choreographer | - | Choreography; Dance director; Choreographing
+5 | Saroj Khan, who created the steps for "Ek Do Teen," had this job | Choreographer | - | Choreography; Dance director; Choreographing; Dance choreographer; Dance teacher
 5 | He's known as the father of Indian cinema, and India's top film award is named after him | Dadasaheb Phalke | - | Phalke; Dhundiraj Govind Phalke
 5 | Amol Palekar invents a twin brother without a mustache to fool his boss in this 1979 comedy | Gol Maal | - | Golmaal; Golmal
 5 | A botany professor pretends to be a driver in this 1975 comedy with Dharmendra | Chupke Chupke | -
@@ -889,9 +898,9 @@ D | This director took more than ten years to finish "Mughal-e-Azam" | K. Asif |
 1 | He plays Komaram Bheem in "RRR" | Jr. NTR | Senior NTR; Sr NTR | NTR; Junior NTR; NTR Jr; N. T. Rama Rao Jr.; Tarak; Nandamuri Taraka Rama Rao Jr
 1 | This brother of Chiranjeevi, known as Power Star, went into politics | Pawan Kalyan | - | Pavan Kalyan; PSPK
 1 | He stars in "Pokiri," "Dookudu" and "Srimanthudu" | Mahesh Babu | -
-1 | She plays Srivalli in the "Pushpa" films | Rashmika Mandanna | - | Rashmika
+1 | She plays Srivalli in the "Pushpa" films | Rashmika Mandanna | - | Rashmika; Mandanna
 1 | She plays Devasena in the "Baahubali" films | Anushka Shetty | Anushka Sharma | Anushka; Sweety
-1 | He plays the villain Bhallaladeva in the "Baahubali" films | Rana Daggubati | - | Rana
+1 | He plays the villain Bhallaladeva in the "Baahubali" films | Rana Daggubati | - | Rana; Daggubati; Rana Dagubati
 1 | Pushpa Raj makes his fortune smuggling this precious wood | Red sandalwood | - | Sandalwood; Red sanders; Red sandal; Sandal
 1 | Every January, big Telugu films race to come out for this harvest festival | Sankranti | - | Sankranthi; Makar Sankranti; Pongal; Makara Sankranti
 2 | A murdered man comes back as a housefly to get revenge in this 2012 film | Eega | - | Naan Ee; Makkhi
@@ -900,8 +909,8 @@ D | This director took more than ten years to finish "Mughal-e-Azam" | K. Asif |
 2 | He composed the music for "RRR" and the "Baahubali" films | M. M. Keeravani | - | Keeravani; Keeravaani; M. M. Keeravaani; M. M. Kreem; Maragathamani
 2 | Baahubali and Bhallaladeva fight for the throne of this kingdom | Mahishmati | - | Mahishmathi; Maahishmati
 2 | Shahid Kapoor stars in this Hindi remake of "Arjun Reddy" | Kabir Singh | -
-2 | She plays the warrior Avantika in "Baahubali" | Tamannaah Bhatia | - | Tamannaah; Tamanna; Tamannah
-2 | She plays the queen mother Sivagami in the "Baahubali" films | Ramya Krishnan | - | Ramya Krishna
+2 | She plays the warrior Avantika in "Baahubali" | Tamannaah Bhatia | - | Tamannaah; Tamanna; Tamannah; Bhatia
+2 | She plays the queen mother Sivagami in the "Baahubali" films | Ramya Krishnan | - | Ramya Krishna; Ramya
 2 | Prabhas, Amitabh Bachchan and Deepika Padukone star in this 2024 film set in a ruined future | Kalki 2898 AD | - | Kalki; Kalki 2898
 2 | Teja Sajja plays a small-time thief who gains the powers of a Hindu god in this 2024 film | Hanu-Man | - | Hanuman
 2 | Known as Natural Star, he's in "Jersey," "Dasara" and "Hi Nanna" | Nani | - | Natural Star Nani; Naveen Babu
@@ -911,23 +920,23 @@ D | This director took more than ten years to finish "Mughal-e-Azam" | K. Asif |
 2 | The first "Pushpa" film is "The Rise." The second has this subtitle | The Rule | The Rise | Pushpa 2: The Rule
 2 | The second "Baahubali" film has this subtitle | The Conclusion | The Beginning
 2 | This father of Naga Chaitanya is a longtime host of "Bigg Boss" in Telugu | Nagarjuna | - | Akkineni Nagarjuna; Nagarjuna Akkineni
-2 | This Bollywood star plays Sita in "RRR" | Alia Bhatt | -
+2 | This Bollywood star plays Sita in "RRR" | Alia Bhatt | - | Alia; Bhatt
 2 | In English, the title "RRR" stands for "Rise," this word and "Revolt" | Roar | -
 2 | Pawan Kalyan plays a gangster named Ojas Gambheera in this 2025 film | They Call Him OG | - | OG; Call Him OG
 2 | Jr. NTR plays both a father and his son in this 2024 film set along the coast | Devara: Part 1 | Devadasu; Devadas | Devara; Devara 1
 3 | Before he was chief minister of Andhra Pradesh, he was famous for playing Krishna on screen | N. T. Rama Rao | Jr. NTR; Junior NTR; S. V. Ranga Rao; Ranga Rao; N. T. Rama Rao Jr. | NTR; Rama Rao; Senior NTR; Sr NTR; Nandamuri Taraka Rama Rao
 3 | This comedian holds a Guinness World Record for his number of screen credits | Brahmanandam | -
 3 | Nagarjuna plays a college student who takes on a gang in this 1989 film | Siva | - | Shiva
-3 | He made his directing debut with "Siva" and later made "Satya" | Ram Gopal Varma | - | RGV
+3 | He made his directing debut with "Siva" and later made "Satya" | Ram Gopal Varma | - | RGV; Varma; Ram Gopal
 3 | Keerthy Suresh won a National Film Award for playing Savitri in this 2018 film | Mahanati | -
 3 | Mahesh Babu adopts a village in this 2015 film | Srimanthudu | - | Srimantudu
-3 | Ram Charan's character in "Rangasthalam" has trouble with this sense | Hearing | - | Sound; Hear
+3 | Ram Charan's character in "Rangasthalam" has trouble with this sense | Hearing | - | Sound; Hear; Deafness; Hearing impairment; Hearing loss
 3 | He directed "Arya," "Rangasthalam" and the "Pushpa" films | Sukumar | -
 3 | Known for his dialogue, he directed "Athadu" and "Ala Vaikunthapurramuloo" | Trivikram Srinivas | - | Trivikram
 3 | This composer of "Pushpa" goes by three initials | Devi Sri Prasad | - | DSP
 3 | Three generations of the Akkineni family act together in this 2014 film | Manam | -
 3 | This 2007 Sekhar Kammula film follows eight friends through engineering college | Happy Days | -
-3 | She plays the outspoken Bhanumathi in "Fidaa" | Sai Pallavi | -
+3 | She plays the outspoken Bhanumathi in "Fidaa" | Sai Pallavi | - | Pallavi
 3 | Dulquer Salmaan plays an orphaned soldier who gets love letters from a stranger in this 2022 film | Sita Ramam | - | Seeta Ramam; Seetha Ramam; Sitaramam
 3 | Dulquer Salmaan plays a cash-strapped bank cashier in this 2024 film | Lucky Baskhar | - | Lucky Bhaskar; Lucky Baskar
 3 | Known as Mass Maharaja, he stars in "Kick" and "Vikramarkudu" | Ravi Teja | -
@@ -1045,7 +1054,8 @@ D | He played Ghatotkacha in "Mayabazar" and won an acting award in Jakarta for 
 5 | This HBO series starts each episode with a death at a family funeral home | Six Feet Under | -
 5 | The Dowager Countess in "Downton Abbey" was played by this actress | Maggie Smith | Judi Dench | Smith
 5 | This 1977 miniseries follows Kunta Kinte and his descendants | Roots | -
-5 | This Danish series, remade in the U.S. and set in Seattle, begins with a murdered teen | The Killing | - | Forbrydelsen
+// was: This Danish series, remade in the U.S. and set in Seattle, begins with a murdered teen
+5 | This Danish series about a murdered teen was remade in the U.S. and moved to Seattle | The Killing | - | Forbrydelsen
 D | Rod Serling created and hosted this eerie anthology series, which began in 1959 | The Twilight Zone | - | twilight zone
 D | The once-rich Bluth family falls apart in this sitcom narrated by Ron Howard | Arrested Development | -
 D | This Danish drama follows Birgitte Nyborg, the country's first female prime minister | Borgen | -
@@ -1098,7 +1108,7 @@ D | He created "The Wire" | David Simon | David Chase | Simon
 4 | This guitarist set his guitar on fire at Monterey in 1967 | Jimi Hendrix | - | Hendrix
 4 | This four-stringed Hawaiian instrument looks like a small guitar | Ukulele | -
 4 | This Polish composer wrote mostly for solo piano and is buried in Paris, but his heart is in Warsaw | Frédéric Chopin | Franz Liszt | Chopin
-4 | She wrote and sang "Jolene" | Dolly Parton | - | Parton
+4 | This "Piano Man" singer played Madison Square Garden once a month for years | Billy Joel | Elton John; Billy Idol | Joel
 5 | This trumpeter's 1959 album "Kind of Blue" is a jazz landmark | Miles Davis | John Coltrane; Dizzy Gillespie; Louis Armstrong | davis
 5 | When sheet music says "pp," it's telling you to play this way, meaning very softly | Pianissimo | Fortissimo; Mezzo piano; Legato
 5 | In 2016, this singer-songwriter won the Nobel Prize in Literature | Bob Dylan | - | Dylan
@@ -1143,7 +1153,7 @@ D | This word tells musicians to pluck the strings instead of bowing them | Pizz
 2 | It's the largest bear in the world | Polar bear | Grizzly bear; Grizzly
 2 | A female deer is called this | Doe | Stag; Fawn
 3 | An octopus has this many hearts | 3 | 1; 2; 8 | three; three hearts
-3 | Giant pandas spend most of the day eating this plant | Bamboo | Eucalyptus; Acacia; Sugarcane
+3 | Giant pandas spend most of the day eating this plant | Bamboo | Eucalyptus; Acacia; Sugarcane | Bamboo shoots
 3 | This lizard can change color and move each eye on its own | Chameleon | -
 3 | In this fish family, it's the male who carries the babies in a pouch | Seahorse | - | seahorses; sea horse
 3 | The biggest of the big cats, it has striped skin as well as striped fur | Tiger | - | tigers; siberian tiger
@@ -1298,10 +1308,11 @@ D | This "holy trinity" of Cajun cooking is onion, bell pepper and this | Celery
 3 | In 1947, he broke Major League Baseball's color barrier with the Brooklyn Dodgers | Jackie Robinson | - | Robinson
 3 | This American gymnast won Olympic all-around gold in both 2016 and 2024 | Simone Biles | - | Biles
 3 | A three-goal game by one player in hockey or soccer is called this | Hat trick | -
-3 | This martial art from Japan is the heaviest, with huge wrestlers in a ring | Sumo | - | Sumo wrestling
+// was: This martial art from Japan is the heaviest, with huge wrestlers in a ring
+3 | In this Japanese sport, huge wrestlers try to push each other out of a ring | Sumo | - | Sumo wrestling
 3 | In this Olympic sport, stones slide toward a target while players sweep the ice | Curling | -
 3 | This country has won the most men's soccer World Cups | Brazil | Germany; Italy
-3 | Wimbledon is played on this surface | Grass | Clay
+3 | Wimbledon is played on this surface | Grass | Clay | Grass court; Grass courts; Lawn
 4 | The overall leader of this bike race wears a yellow jersey | Tour de France | Giro d'Italia; Vuelta a España; Paris-Roubaix | tour de france race
 4 | In 1930, this country hosted and won the very first men's World Cup | Uruguay | Brazil; Argentina; Italy
 4 | The first modern Olympics were held in this city in 1896 | Athens | -
@@ -1338,13 +1349,13 @@ D | This indoor racket sport uses a small rubber ball that barely bounces until 
 1 | World War II ended in this year | 1945 | -
 1 | In 1776, the American colonies declared independence from this country | Great Britain | - | england; britain; uk; united kingdom; the british
 1 | Gladiators fought for the crowds in this giant arena in Rome | Colosseum | - | coliseum
-1 | These Scandinavian raiders sailed longships, though their horned helmets are a myth | Vikings | - | viking; norsemen
+1 | These Scandinavian raiders sailed longships, though their horned helmets are a myth | Vikings | - | viking; norsemen; Norse; Norsemen
 1 | The Titanic sank after hitting one of these | Iceberg | -
-1 | This wall came down in November 1989 | Berlin Wall | - | Berlin
+1 | Ancient Egyptians wrapped their dead in linen to make these | Mummies | - | Mummy
 1 | The first people to walk on the Moon came from this country | United States | - | USA; US; America
 1 | Ancient Egyptian kings were known by this title | Pharaoh | - | Pharaohs
 1 | This ancient empire was ruled from a city said to be built on seven hills | Roman Empire | - | Rome; Roman
-1 | The American Civil War was fought between the North and this | The South | - | Confederacy; Confederate States
+1 | The American Civil War was fought between the North and this | The South | - | Confederacy; Confederate States; Confederates
 1 | World War I began in this year | 1914 | -
 1 | Fighters who entertained crowds in the arenas of ancient Rome | Gladiators | - | Gladiator
 1 | Knights lived in these large stone buildings, often with a moat | Castles | - | Castle
@@ -1354,8 +1365,10 @@ D | This indoor racket sport uses a small rubber ball that barely bounces until 
 2 | Japan's surprise attack on this Hawaiian naval base brought the U.S. into World War II | Pearl Harbor | - | pearl harbour
 2 | The Cold War was a long standoff between the United States and this country | Soviet Union | - | ussr; russia
 2 | In the year 79, this volcano buried the city of Pompeii | Mount Vesuvius | - | Vesuvius; mt vesuvius
-2 | The Boston Tea Party was a protest against a tax on this drink | Tea | -
-2 | This 1939 invasion by Germany started World War II in Europe | Poland | France; Austria
+// was: The Boston Tea Party was a protest against a tax on this drink
+2 | Angry colonists dumped chests of this into Boston Harbor in 1773 | Tea | -
+// was: This 1939 invasion by Germany started World War II in Europe
+2 | Germany's 1939 invasion of this country started World War II in Europe | Poland | France; Austria
 2 | Dropped on August 6, 1945, the first atomic bomb used in war hit this Japanese city | Hiroshima | Nagasaki; Tokyo
 2 | The rush to California in 1849 was for this | Gold | -
 2 | This long standoff between the United States and the Soviet Union never turned into direct battle | Cold War | -
@@ -1373,7 +1386,8 @@ D | This indoor racket sport uses a small rubber ball that barely bounces until 
 3 | This ancient network of trade routes linked China with the Mediterranean | Silk Road | - | silk route; silk roads
 3 | It was South Africa's system of racial segregation, which ended in the early 1990s | Apartheid | -
 3 | The island city of Tenochtitlan was the capital of this empire | Aztec | Inca; Maya | aztecs; aztec empire; mexica
-3 | This French ruler met his final defeat at this 1815 battle in modern Belgium | Waterloo | -
+// was: This French ruler met his final defeat at this 1815 battle in modern Belgium
+3 | Napoleon met his final defeat at this 1815 battle in modern Belgium | Waterloo | -
 3 | This empire, with its capital at Cusco, built roads across the Andes | Inca | Aztec; Maya | Incan; Inca Empire
 3 | In 1962 the world held its breath over Soviet missiles on this island | Cuba | -
 3 | In the 1840s this potato disease caused Ireland's Great Famine | Blight | - | Potato blight; Late blight
@@ -1385,7 +1399,7 @@ D | This indoor racket sport uses a small rubber ball that barely bounces until 
 3 | This word means the killing of a whole people. It was coined in 1944 by the lawyer Raphael Lemkin | Genocide | -
 3 | The 1918 flu pandemic was wrongly named after this country | Spain | -
 3 | This plan rebuilt Western Europe with American money after World War II | Marshall Plan | - | Marshall
-3 | This Chinese dynasty built most of the Great Wall that tourists see today | Ming | Qin; Han; Tang | Ming dynasty
+3 | This Chinese dynasty built most of the Great Wall that tourists see today | Ming | Qin; Han; Tang; Qing; Qing dynasty | Ming dynasty
 4 | It killed at least a third of Europe's population in the mid-1300s | The Black Death | Spanish flu; Smallpox; Cholera | black death; bubonic plague; the plague; plague; black plague
 4 | King John of England put his seal on this document in 1215 | Magna Carta | Bill of Rights; Domesday Book; Act of Supremacy | the magna carta
 4 | The assassination of Archduke Franz Ferdinand in this city set off World War I | Sarajevo | -
@@ -1414,7 +1428,8 @@ D | This indoor racket sport uses a small rubber ball that barely bounces until 
 5 | This Carolingian king was crowned emperor in Rome on Christmas Day in the year 800 | Charlemagne | - | Charles the Great
 5 | This 1648 peace ended the Thirty Years' War | Peace of Westphalia | - | Westphalia; Treaty of Westphalia
 5 | Athens and Sparta fought each other in this 27-year war | Peloponnesian War | Trojan War; Persian Wars | Peloponnesian
-5 | The Ottoman sultans' elite soldiers, many of them were taken from Christian families as boys | Janissaries | - | Janissary
+// was: The Ottoman sultans' elite soldiers, many of them were taken from Christian families as boys
+5 | They were the Ottoman sultans' elite soldiers, and many were taken from Christian families as boys | Janissaries | - | Janissary
 5 | This medieval trading league linked port cities along the North Sea and the Baltic | Hanseatic League | - | Hansa; Hanseatic
 5 | In 1204 the soldiers of this numbered crusade looted Constantinople instead of reaching Jerusalem | Fourth | - | 4; 4th; Fourth Crusade
 5 | This 1916 secret deal between Britain and France carved up the Middle East | Sykes-Picot | - | Sykes Picot Agreement
@@ -1425,7 +1440,7 @@ D | This indoor racket sport uses a small rubber ball that barely bounces until 
 5 | These people's Bronze Age palaces stood at Knossos on Crete | Minoans | Mycenaeans | Minoan
 D | The Peace of Westphalia ended this devastating European war in 1648 | Thirty Years' War | Hundred Years' War | 30 years war
 D | Using the Rosetta Stone, this Frenchman cracked the code of Egyptian hieroglyphs in 1822 | Jean-François Champollion | - | Champollion
-D | China's last imperial dynasty, it fell after the revolution of 1911 | Qing | Ming; Qin | qing dynasty; ching; manchu; ch'ing
+D | China's last imperial dynasty, it fell after the revolution of 1911 | Qing | Ming; Qin; Ming dynasty | qing dynasty; ching; manchu; ch'ing
 D | From 1914 to 1924, St. Petersburg went by this name | Petrograd | Leningrad
 D | This 1814 and 1815 conference redrew Europe's map after Napoleon | Congress of Vienna | - | Vienna
 D | This tribune and his brother Gaius tried to share out Roman land, and both were killed for it | Tiberius Gracchus | - | Gracchus; Gracchi
@@ -1443,7 +1458,7 @@ D | The Peace of Augsburg, the Diet of Worms and Martin Luther all belong to thi
 1 | The Declaration of Independence was adopted on this date in 1776 | July 4 | - | July Fourth; 4th of July; Fourth of July; 4 July; July 4 1776
 1 | The American flag has this many stars | 50 | -
 1 | After Rosa Parks was arrested, Black residents of Montgomery stopped riding these | Buses | - | Bus; City buses
-1 | Eleven southern states left the Union and formed this | Confederacy | - | Confederates; Confederate States; Confederate; The Confederate States of America
+1 | Eleven southern states left the Union and formed this | Confederacy | - | Confederates; Confederate States; Confederate; The Confederate States of America; CSA
 1 | The September 11 attacks brought down the twin towers of this New York complex | World Trade Center | - | WTC; Trade Center
 1 | The United States bought Alaska from this country | Russia | - | Russian Empire
 1 | Banks failed and millions lost their jobs in this slump of the 1930s | Great Depression | - | Depression
@@ -1466,7 +1481,7 @@ D | The Peace of Augsburg, the Diet of Worms and Martin Luther all belong to thi
 2 | He was the Confederacy's most famous general | Robert E. Lee | - | Lee; Robert Lee; General Lee
 2 | This actor shot Abraham Lincoln | John Wilkes Booth | - | Booth; John Booth; Wilkes Booth
 2 | "Four score and seven years ago" are the first words of this speech | Gettysburg Address | - | Gettysburg
-2 | Nineteen people were hanged after trials for this in Salem in the 1690s | Witchcraft | - | Witches; Being witches; Being a witch; Witch
+2 | Nineteen people were hanged after trials for this in Salem in the 1690s | Witchcraft | - | Witches; Being witches; Being a witch; Witch; Witchcraft trials; Practicing witchcraft
 2 | His signature is the biggest on the Declaration of Independence | John Hancock | - | Hancock
 2 | He was the first secretary of the treasury, and a hit musical tells his story | Alexander Hamilton | - | Hamilton
 2 | He killed Alexander Hamilton in a duel | Aaron Burr | - | Burr
@@ -1597,7 +1612,7 @@ D | This pirate helped Andrew Jackson defend New Orleans in 1815 | Jean Lafitte 
 2 | He was Barack Obama's vice president | Joe Biden | - | Biden
 2 | She won the popular vote in 2016 but lost the election | Hillary Clinton | Bill Clinton | Hillary; Clinton; Hillary Rodham Clinton; Hilary Clinton
 2 | Candidates spend the most time in these states, which could go to either party | Swing states | - | Swing; Battleground states; Battleground; Purple states; Swing state; Purple
-2 | He was president on September 11, 2001 | George W. Bush | George H. W. Bush; George Bush Sr; Bush Sr | Bush; George Bush; W; Dubya
+2 | He was president on September 11, 2001 | George W. Bush | George H. W. Bush; George Bush Sr; Bush Sr | Bush; George Bush; W; Dubya; Bush Jr; George Bush Jr
 2 | He lost the 2000 election and later made "An Inconvenient Truth" | Al Gore | - | Gore
 2 | A break-in at this Washington office complex brought down Richard Nixon | Watergate | -
 2 | This Georgia peanut farmer became president in 1977 | Jimmy Carter | - | Carter
@@ -1662,7 +1677,7 @@ D | This pirate helped Andrew Jackson defend New Orleans in 1815 | Jean Lafitte 
 5 | This Hawaii senator lost his right arm fighting in Italy in World War II | Daniel Inouye | - | Inouye; Inoue
 5 | It's the minimum number of members who must be present for a chamber to do business | Quorum | -
 5 | After the vice president and the speaker, this senator is next in line for the presidency | President pro tempore | - | President pro tem; Pro tem; Pro tempore; President pro tempore of the Senate
-5 | The 1920s Teapot Dome scandal was about secret leases for this resource | Oil | - | Petroleum; Oil reserves
+5 | The 1920s Teapot Dome scandal was about secret leases for this resource | Oil | - | Petroleum; Oil reserves; Crude oil
 5 | This segregationist governor of Alabama won five states as a third-party candidate in 1968 | George Wallace | - | Wallace
 5 | In 2005, he became the 17th chief justice of the United States | John Roberts | - | Roberts
 5 | This was Barack Obama's opponent in his 2004 race for the U.S. Senate | Alan Keyes | - | Keyes
@@ -1683,7 +1698,7 @@ D | This word for a trade of votes between lawmakers sounds like a lumberjack sp
 D | This South Carolina senator spoke against a civil rights bill for more than 24 hours in 1957 | Strom Thurmond | - | Thurmond
 
 # Bookworms
-1 | He's "the boy who lived" and the hero of seven novels set around Hogwarts | Harry Potter | Percy Jackson; Frodo Baggins; Charlie Bucket | harry
+1 | He's "the boy who lived" and the hero of seven novels set around Hogwarts | Harry Potter | Percy Jackson; Frodo Baggins; Charlie Bucket | harry; Potter
 1 | On a cold, wet day, this Dr. Seuss character shows up in a striped stovepipe hat | The Cat in the Hat | The Grinch; The Lorax; Horton
 1 | A hobbit named Frodo sets out to destroy a ring in this J. R. R. Tolkien epic | The Lord of the Rings | - | lotr; lord of the rings; fellowship of the ring
 1 | Katniss Everdeen volunteers to take her sister's place in this novel | The Hunger Games | - | hunger games
@@ -1754,7 +1769,7 @@ D | She wrote "Their Eyes Were Watching God" | Zora Neale Hurston | - | Hurston
 1 | Say this name to wake up the voice assistant on an Amazon Echo | Alexa | -
 1 | Google, Bing and DuckDuckGo are all this kind of tool for finding things online | Search engine | - | search engines
 1 | This company makes Windows | Microsoft | -
-1 | You use this small device to move the pointer on a computer screen | Mouse | -
+1 | You use this small device to move the pointer on a computer screen | Mouse | - | Computer mouse
 1 | This website's free encyclopedia can be edited by anyone | Wikipedia | -
 1 | The brothers who made the first powered flight had this last name | Wright | -
 1 | This network of computers is what you connect to with Wi-Fi | Internet | -
@@ -1764,13 +1779,13 @@ D | She wrote "Their Eyes Were Watching God" | Zora Neale Hurston | - | Hurston
 2 | Johannes Gutenberg brought this machine to Europe around 1440 | Printing press | Steam engine; Telescope; Spinning wheel | the printing press; press; printing machine
 2 | The Wright brothers made history with this invention in December 1903 | Airplane | Helicopter; Hot air balloon; Parachute | plane; aeroplane; aircraft; the airplane; flying machine; airplanes
 2 | In 1873, Levi Strauss and a tailor patented these pants with copper rivets | Jeans | - | blue jeans; denim jeans; denims; levis
-2 | The P in GPS stands for this | Positioning | - | position
+2 | The P in GPS stands for this | Positioning | - | position; Positioning system; Position
 2 | Nikola Tesla championed this type of electric current, AC for short | Alternating current | Direct current | alternating
 2 | James Watt's improved version of this engine powered the Industrial Revolution | Steam engine | - | steam
 2 | This inventor from Sweden left his fortune for a set of yearly prizes | Alfred Nobel | - | Nobel
 2 | USB is short for Universal Serial this | Bus | -
 2 | The Model T was made by this company | Ford | -
-2 | These letters name the machine that dispenses cash | ATM | -
+2 | These letters name the machine that dispenses cash | ATM | - | Automated teller machine
 2 | It duplicates paper documents, and Xerox made it famous | Photocopier | - | Copier; Copy machine; Copying machine
 2 | You use this to see a baby before it's born | Ultrasound | X-ray | Sonogram
 2 | This Chinese invention lit up the sky before it was used in guns | Gunpowder | - | Black powder
@@ -1782,7 +1797,8 @@ D | She wrote "Their Eyes Were Watching God" | Zora Neale Hurston | - | Hurston
 3 | In the 1950s, Jonas Salk developed a vaccine for this disease | Polio | - | poliomyelitis
 3 | One byte is made up of this many bits | 8 | -
 3 | Burrs stuck to a dog's fur inspired this hook-and-loop fastener | Velcro | -
-3 | He built the first successful airship, with a rigid metal frame | Ferdinand von Zeppelin | - | Zeppelin
+// was: He built the first successful airship, with a rigid metal frame
+3 | This German count built the first successful rigid airships, and they were named after him | Ferdinand von Zeppelin | - | Zeppelin
 3 | This 1846 machine by Elias Howe made clothes much faster | Sewing machine | -
 3 | The letters HT in HTTP and HTML stand for this word | Hypertext | -
 3 | This Scottish engineer showed the first working television in 1926 | John Logie Baird | Philo Farnsworth | Baird
@@ -1805,8 +1821,9 @@ D | She wrote "Their Eyes Were Watching God" | Zora Neale Hurston | - | Hurston
 4 | This 1993 web browser was the first to make the web popular | Mosaic | Netscape | NCSA Mosaic
 4 | Alessandro Volta invented the first of these in 1800 | Battery | - | Electric battery; Voltaic pile
 4 | This Hungarian's ballpoint pen was such a hit that people in Britain still call a pen by his name | László Bíró | - | Bíró; Biro
-4 | This early network linked four American universities in 1969 | ARPANET | -
-4 | This type of tiny circuit has a name that's also a snack | Chip | - | Microchip
+// was: This early network linked four American universities in 1969
+4 | This early network, an ancestor of the internet, linked four sites in California and Utah in 1969 | ARPANET | -
+4 | This type of tiny circuit has a name that's also a snack | Chip | - | Microchip; Computer chip; Silicon chip
 5 | Often called the first computer programmer, she wrote notes on Babbage's Analytical Engine | Ada Lovelace | Grace Hopper; Mary Somerville; Katherine Johnson | lovelace
 5 | In 1947, engineers taped a literal computer "bug" into a logbook. It was one of these insects | Moth | Cockroach; Beetle; Ant | a moth
 5 | Eli Whitney's 1790s gin quickly pulled the seeds out of this crop | Cotton | -
@@ -1817,7 +1834,7 @@ D | She wrote "Their Eyes Were Watching God" | Zora Neale Hurston | - | Hurston
 5 | This American invented the elevator safety brake | Elisha Otis | - | Otis
 5 | This American farmer invented the mechanical reaper | Cyrus McCormick | John Deere | McCormick
 5 | The first photograph that still exists was taken by this Frenchman | Nicéphore Niépce | Louis Daguerre | Niépce
-5 | The transistor was invented at this famous New Jersey lab in 1947 | Bell Labs | - | Bell Laboratories; Bell Telephone Laboratories
+5 | The transistor was invented at this famous New Jersey lab in 1947 | Bell Labs | - | Bell Laboratories; Bell Telephone Laboratories; Bell
 5 | This DuPont chemist invented Kevlar | Stephanie Kwolek | - | Kwolek
 5 | This mathematician and "father of information theory" worked at Bell Labs | Claude Shannon | - | Shannon
 5 | Designed by Douglas Engelbart in the 1960s, the first one of these was made of wood | Computer mouse | - | Mouse
@@ -1980,7 +1997,7 @@ D | This trickster spider appears in the folktales of Ghana | Anansi | - | Anans
 2 | This is Mario's taller brother in green | Luigi | -
 2 | This company makes the Xbox | Microsoft | Sony
 2 | Pikachu's trainer in the TV show has this name | Ash | - | Ash Ketchum
-2 | In 2016, players walked around parks catching creatures in this phone game | Pokémon Go | -
+2 | Nintendo sold this gray handheld of 1989 with "Tetris" in the box | Game Boy | Game Boy Color; Game Boy Advance; Nintendo DS | Gameboy; Nintendo Game Boy
 2 | This soccer video game series was made by EA and named after the sport's ruling body | FIFA | -
 3 | Blinky, Pinky and Inky chase Pac-Man along with this fourth ghost | Clyde | Casper; Slinky; Dinky
 3 | Link is the hero, but the games are named for this princess of Hyrule | Zelda | Peach; Daisy; Rosalina | princess zelda
@@ -1991,7 +2008,7 @@ D | This trickster spider appears in the folktales of Ghana | Anansi | - | Anans
 3 | This hero in a green tunic saves the kingdom of Hyrule | Link | Zelda
 3 | This giant spiky turtle keeps kidnapping Princess Peach | Bowser | - | King Koopa
 3 | This Nintendo party game puts Mario, Link and Pikachu in the same fight | Super Smash Bros. | - | Smash Bros; Smash; Super Smash Brothers
-3 | "Finish him!" says the announcer in this bloody fighting game | Mortal Kombat | Street Fighter
+3 | "Finish him!" says the announcer in this bloody fighting game | Mortal Kombat | Street Fighter | MK
 3 | This 1978 arcade game has rows of aliens marching down the screen | Space Invaders | Galaga; Asteroids
 4 | Master Chief is the armored hero of this Xbox series | Halo | Gears of War; Destiny; Doom
 4 | "The cake is a lie" is a running joke from this 2007 puzzle game | Portal | Half-Life; BioShock; Braid
@@ -2009,12 +2026,12 @@ D | This trickster spider appears in the folktales of Ghana | Anansi | - | Anans
 5 | This mustached mad scientist is Sonic's archenemy | Doctor Eggman | - | Eggman; robotnik; dr eggman; dr robotnik; doctor robotnik; ivo robotnik
 5 | Cloud Strife and Sephiroth are rivals in the seventh game of this series | Final Fantasy | - | final fantasy 7; final fantasy vii; ff7; ffvii
 5 | "BioShock" takes place in this ruined city under the sea | Rapture | -
-5 | The famous Konami Code starts by pressing this direction twice | Up | -
+5 | The famous Konami Code starts by pressing this direction twice | Up | - | Upward; Upwards
 5 | This Hideo Kojima series stars Solid Snake | Metal Gear | - | Metal Gear Solid
 5 | This studio made "Dark Souls" and "Elden Ring" | FromSoftware | - | From Software
 5 | This 2017 indie game about a lonely bug knight is set in Hallownest | Hollow Knight | -
 5 | This 1993 game by id Software sent a space marine to fight demons | Doom | Quake
-5 | This farming game was made by one person, Eric Barone | Stardew Valley | -
+5 | This farming game was made by one person, Eric Barone | Stardew Valley | - | Stardew
 D | In 1983, Atari buried unsold copies of this movie game in the New Mexico desert | E.T. | - | et; et the extra terrestrial
 D | Mario first appeared in an arcade game under this name | Jumpman | - | jump man
 D | He's the Nintendo designer who created Mario and Zelda | Shigeru Miyamoto | - | Miyamoto
@@ -2052,11 +2069,11 @@ D | This 1972 console by Magnavox was the first for the home | Odyssey | - | Mag
 3 | Picasso helped start this style, which breaks objects into geometric shapes | Cubism | - | cubist
 3 | He painted the water lilies in his garden at Giverny about 250 times | Claude Monet | Édouard Manet | Monet
 3 | Johannes Vermeer painted a famous girl wearing this kind of earring | Pearl | - | pearls; pearl earring
-3 | "The Birth of Venus" shows the goddess standing on one of these | Shell | - | Scallop shell; Seashell; Scallop
+3 | "The Birth of Venus" shows the goddess standing on one of these | Shell | - | Scallop shell; Seashell; Scallop; Clam shell; Clamshell
 3 | This Austrian painted "The Kiss" with gold leaf | Gustav Klimt | Egon Schiele | Klimt
 3 | This American splattered and dripped paint onto canvases on the floor | Jackson Pollock | - | Pollock
 3 | This technique paints on wet plaster | Fresco | -
-3 | This New York museum is known as MoMA. The M's stand for "museum" and this | Modern | -
+3 | This New York museum is known as MoMA. The M's stand for "museum" and this | Modern | - | Modern art
 4 | Clocks melt across a desert landscape in "The Persistence of Memory" by this Spaniard | Salvador Dalí | Pablo Picasso; Joan Miró; Francisco Goya | dali
 4 | Claude Monet was a founder of this art movement | Impressionism | Cubism; Surrealism; Baroque | impressionist
 4 | She painted giant close-ups of flowers and desert skulls in New Mexico | Georgia O'Keeffe | - | O'Keeffe; okeefe; georgia okeefe
@@ -2070,7 +2087,7 @@ D | This 1972 console by Magnavox was the first for the home | Odyssey | - | Mag
 4 | This Spanish painter showed himself at work in "Las Meninas" | Diego Velázquez | Francisco Goya | Velázquez
 5 | "The Scream" is the work of this Norwegian artist | Edvard Munch | Gustav Klimt; Egon Schiele; Wassily Kandinsky | munch
 5 | This architect's Sagrada Família has been under construction in Barcelona since the 1880s | Antoni Gaudí | Santiago Calatrava; Rafael Moneo; Ricardo Bofill | gaudi
-5 | Japanese artist Hokusai's most famous print shows a huge one of these looming over Mount Fuji | Wave | - | waves; great wave; the great wave
+5 | Japanese artist Hokusai's most famous print shows a huge one of these looming over Mount Fuji | Wave | - | waves; great wave; the great wave; Tsunami; Great Wave
 5 | This American architect built Fallingwater, a house on top of a waterfall | Frank Lloyd Wright | - | Wright; frank wright
 5 | Edward Hopper painted lonely late-night customers at a diner in this 1942 work | Nighthawks | - | night hawks
 5 | Georges Seurat made pictures out of tiny dots, a technique known by this name | Pointillism | - | pointilism; divisionism
@@ -2256,7 +2273,7 @@ D | The study of the origin of names | Onomastics | Etymology
 1 | Cinderella Castle stands in Walt Disney World, in this state | Florida | California
 1 | In front of the Louvre, visitors enter through a glass one of these | Pyramid | -
 1 | These two New York skyscrapers were destroyed on September 11, 2001 | Twin Towers | - | World Trade Center
-1 | The British Crown Jewels are kept in this old fortress beside the Thames | Tower of London | Buckingham Palace
+1 | The British Crown Jewels are kept in this old fortress beside the Thames | Tower of London | Buckingham Palace | London Tower
 1 | This tall white obelisk on the National Mall honors the first U.S. president | Washington Monument | Lincoln Memorial
 2 | Shah Jahan built this white marble tomb in Agra for his wife | Taj Mahal | Red Fort; Hawa Mahal; Lotus Temple
 2 | The clock tower at Britain's Houses of Parliament goes by this nickname | Big Ben | The Shard; Old Tom; The Gherkin | elizabeth tower
@@ -2292,7 +2309,7 @@ D | The study of the origin of names | Onomastics | Etymology
 3 | This Barcelona church has been under construction since 1882 | Sagrada Família | - | La Sagrada Familia
 3 | This king's palace near Paris has a Hall of Mirrors | Versailles | - | Palace of Versailles
 3 | The Gateway of India stands by the sea in this city | Mumbai | New Delhi; Kolkata | Bombay
-3 | This stepped Maya pyramid city is in Mexico's Yucatán | Chichén Itzá | Tikal; Teotihuacan
+3 | This stepped Maya pyramid city is in Mexico's Yucatán | Chichén Itzá | Tikal; Teotihuacan | Chichen
 3 | About a thousand giant stone heads called moai stand on this island | Easter Island | - | Rapa Nui
 3 | This Virginia house was designed by Thomas Jefferson, who lived there | Monticello | Mount Vernon
 3 | This Memphis mansion was Elvis Presley's home | Graceland | -
@@ -2321,7 +2338,7 @@ D | The study of the origin of names | Onomastics | Etymology
 4 | This Dubai hotel is shaped like a sail | Burj Al Arab | Burj Khalifa
 4 | This palace in Istanbul was the home of the Ottoman sultans | Topkapi | Dolmabahçe | Topkapi Palace
 4 | Red sandstone buttes rise from this valley on the border of Utah and Arizona | Monument Valley | -
-4 | These giant statues of Ramses II were moved uphill in the 1960s to save them from a new lake | Abu Simbel | -
+4 | These giant statues of Ramses II were moved uphill in the 1960s to save them from a new lake | Abu Simbel | - | Abu Simbel temples
 4 | This cathedral on Red Square has colorful onion domes | Saint Basil's | - | St Basil's Cathedral; Saint Basil's Cathedral; St Basils
 5 | Easter Island, home of the giant moai statues, belongs to this country | Chile | Peru; Ecuador; New Zealand
 5 | This domed building in Istanbul has served as a cathedral, a mosque and a museum | Hagia Sophia | Blue Mosque; Topkapi Palace; Galata Tower | ayasofya; haghia sophia
@@ -2364,10 +2381,11 @@ D | Vienna's giant Ferris wheel from "The Third Man" has this name | Riesenrad |
 1 | Everyone wears green on March 17 for this holiday | St. Patrick's Day | - | saint patricks day; st paddys day; st pattys day; saint pattys day; paddys day; st patricks; saint patricks; patricks day
 1 | A bunny hides colored eggs for this spring holiday | Easter | - | easter sunday
 1 | He comes down the chimney on Christmas Eve | Santa Claus | - | Santa; Saint Nicholas; St Nick
-1 | Fireworks light up the American sky on the 4th of this month | July | -
+1 | Fireworks light up the American sky on the 4th of this month | July | - | July 4; 4th of July
 1 | People kiss when they stand under this plant at Christmas | Mistletoe | Holly
 1 | This day honors moms in May | Mother's Day | -
-1 | It's the last day of the year, spelled out | New Year's Eve | New Year's Day | December 31
+// was: It's the last day of the year, spelled out
+1 | December 31 goes by this name | New Year's Eve | New Year's Day | New Years; NYE
 1 | The red-nosed member of Santa's team | Rudolph | -
 2 | Families light rows of oil lamps for this Hindu festival of lights | Diwali | Holi; Navaratri; Raksha Bandhan | deepavali; divali
 2 | Muslims around the world fast from dawn to sunset during this holy month | Ramadan | Muharram; Rajab; Sha'ban | ramadhan; ramzan
@@ -2384,7 +2402,7 @@ D | Vienna's giant Ferris wheel from "The Third Man" has this name | Riesenrad |
 3 | Counting the helper, a Hanukkah menorah holds this many candles | 9 | 7; 8; 10 | nine
 3 | New Orleans throws a huge party for this day, French for "Fat Tuesday" | Mardi Gras | -
 3 | Hanukkah lasts for this many nights | 8 | -
-3 | Red envelopes filled with money are given out for this Asian holiday | Lunar New Year | - | chinese new year; new year; new years
+3 | Red envelopes filled with money are given out for this Asian holiday | Lunar New Year | - | chinese new year; new year; new years; Tet; Spring Festival
 3 | Punxsutawney Phil looks for his shadow on this holiday | Groundhog Day | - | ground hog day
 3 | This Mexican holiday remembers the 1862 Battle of Puebla | Cinco de Mayo | Mexican Independence Day | May 5; 5th of May
 3 | The Oktoberfest beer festival is held in this German city | Munich | Berlin
@@ -2400,7 +2418,7 @@ D | Vienna's giant Ferris wheel from "The Third Man" has this name | Riesenrad |
 4 | This Brazilian city throws the world's most famous Carnival | Rio de Janeiro | - | Rio
 4 | Australians celebrate this national day on January 26 | Australia Day | Anzac Day
 4 | This Scottish New Year's Eve celebration has its own name | Hogmanay | -
-4 | This Chinese festival in the fall is celebrated with round cakes and a full moon | Mid-Autumn Festival | Lantern Festival; Chinese New Year | Mid Autumn; Moon Festival; Mooncake Festival
+4 | This Chinese festival in the fall is celebrated with round cakes and a full moon | Mid-Autumn Festival | Lantern Festival; Chinese New Year; Obon; Obon Festival; Bon Festival | Mid Autumn; Moon Festival; Mooncake Festival
 4 | The Feast of the Epiphany, or Three Kings' Day, falls on this day in January | 6 | - | 6th; January 6
 5 | Thailand's New Year festival, Songkran, turns the streets into a giant fight with this | Water | Colored powder; Flour; Flowers
 5 | On January 25, Scots eat haggis and recite verses in honor of this poet | Robert Burns | Walter Scott; Robert Louis Stevenson; William Wordsworth | burns; rabbie burns
@@ -2409,11 +2427,12 @@ D | Vienna's giant Ferris wheel from "The Third Man" has this name | Riesenrad |
 5 | This celebration marks the end of Ramadan | Eid al-Fitr | Eid al-Adha | eid; eid ul fitr
 5 | A quinceañera celebrates a girl reaching this age | 15 | -
 5 | This Jewish holiday celebrates Queen Esther with costumes and noisemakers | Purim | Passover; Hanukkah
-5 | This pagan festival at Stonehenge marks this time of year in June | Summer solstice | Winter solstice; Equinox | Solstice; Midsummer
+// was: This pagan festival at Stonehenge marks this time of year in June
+5 | Crowds gather at Stonehenge at sunrise each June for this longest day of the year | Summer solstice | Winter solstice; Equinox | Solstice; Midsummer
 5 | Muslims remember Abraham's willingness to sacrifice his son on this feast | Eid al-Adha | Eid al-Fitr
 5 | The Dutch Saint Nicholas brings gifts on December 5 and is known by this name | Sinterklaas | -
 D | On December 13, Swedish girls wear crowns of candles in honor of this saint | Saint Lucia | - | Lucia; st lucia; lucy; saint lucy; st lucy; santa lucia
-D | Japanese families welcome the spirits of their ancestors during this summer festival | Obon | - | bon; o bon; bon festival; obon festival
+D | Japanese families welcome the spirits of their ancestors during this summer festival | Obon | Moon Festival; Mid-Autumn Festival | bon; o bon; bon festival; obon festival
 D | This new year festival, celebrated in Iran for over 3,000 years, falls on the spring equinox | Nowruz | - | norooz; nowrooz; noruz; navroz; norouz; newroz; navruz; persian new year
 D | This hairy, horned companion of St. Nicholas scares naughty children in Austria | Krampus | -
 D | This Sikh and Punjabi harvest festival falls in mid-April | Vaisakhi | - | Baisakhi
@@ -2449,7 +2468,8 @@ D | This Peruvian festival of the sun is celebrated each June in Cusco | Inti Ra
 3 | This cartoon sailor gets super strong when he eats spinach | Popeye | -
 3 | Boy genius Dexter hides a secret one of these from his parents | Laboratory | - | lab
 3 | On the PBS show "Arthur," Arthur is this kind of animal | Aardvark | - | ardvark
-3 | This cheerful orange clownfish's dad has this name | Marlin | Nemo
+// was: This cheerful orange clownfish's dad has this name
+3 | In "Finding Nemo," Nemo's worried dad has this name | Marlin | Dory; Nemo
 3 | This Japanese robot cat comes from the future with a magic pocket | Doraemon | -
 3 | This stretchy hero with a straw hat wants to be king of the pirates | Luffy | - | Monkey D. Luffy
 3 | This 2009 Pixar movie lifts a house with balloons | Up | -
@@ -2597,7 +2617,8 @@ D | He wrote and drew "The Dark Knight Returns" | Frank Miller | Alan Moore | Mi
 5 | A dodecagon has this many sides | 12 | -
 5 | Add up all the whole numbers from 1 to 100 and you get this | 5,050 | -
 5 | A squared plus B squared equals C squared, according to this Greek's theorem | Pythagoras | - | pythagorean; pythagorean theorem
-5 | A number equal to the sum of its divisors, such as 6 or 28, is described by this word | Perfect | - | Perfect number
+// was: A number equal to the sum of its divisors, such as 6 or 28, is described by this word
+5 | 6 and 28 each equal the sum of their smaller divisors, which makes them this kind of number | Perfect | - | Perfect number
 5 | This branch of math deals with rates of change, and Newton and Leibniz fought over who invented it | Calculus | -
 5 | This letter stands for the base of natural logarithms, about 2.718 | E | -
 5 | Binary 1111 equals this in ordinary numbers | 15 | -
@@ -2655,7 +2676,7 @@ D | The sum of the angles inside a hexagon, in degrees | 720 | -
 2 | This laundry detergent comes in a bright orange bottle | Tide | -
 2 | This motorcycle maker comes from Milwaukee | Harley-Davidson | - | Harley
 2 | This music streaming company comes from Sweden | Spotify | Pandora
-2 | This candy bar shares its name with our galaxy | Milky Way | Mars
+2 | "Betcha can't eat just one" was this potato chip brand's slogan | Lay's | Pringles; Ruffles; Doritos | Lays; Lay
 2 | This tire company is known for its blimp | Goodyear | Michelin; Firestone
 2 | These little candy bricks pop out of a cartoon character's neck | Pez | -
 3 | When Amazon opened for business in 1995, it sold only these | Books | CDs; Toys; Clothes | book
@@ -2667,7 +2688,8 @@ D | The sum of the angles inside a hexagon, in degrees | 720 | -
 3 | This company makes the Galaxy phone | Samsung | -
 3 | This luxury brand's handbags carry the letters LV | Louis Vuitton | -
 3 | This cereal's mascot, Tony, says "They're gr-r-reat!" | Frosted Flakes | Corn Flakes | Frosties
-3 | This ride-hailing company was first called UberCab | Uber | Lyft
+// was: This ride-hailing company was first called UberCab
+3 | Travis Kalanick helped start this ride-hailing company in San Francisco in 2009 | Uber | Lyft
 3 | This Swiss watch brand has a crown as its logo | Rolex | Omega
 3 | This German company first sold aspirin | Bayer | -
 3 | This Italian sports car's logo is a charging bull | Lamborghini | Ferrari
@@ -2766,10 +2788,10 @@ D | This maker of guitars built the Stratocaster | Fender | Gibson | Fender Musi
 2 | This scale rates tornadoes from 0 to 5 | Fujita scale | Richter; Beaufort | Fujita; Enhanced Fujita; EF scale
 2 | Pollution from burning coal can cause this, which harms forests, lakes and statues | Acid rain | -
 2 | A piece of land surrounded by water on three sides, like Florida | Peninsula | Island
-2 | This gas makes up most of the air | Nitrogen | Oxygen
+2 | This line of longitude, zero degrees, runs through Greenwich, England | Prime meridian | Equator; International Date Line | Greenwich meridian; Meridian
 2 | A long period with little or no rain | Drought | -
 2 | The Earth's outermost, rocky layer | Crust | Mantle; Core
-2 | The still center of a hurricane | Eye | -
+2 | The still center of a hurricane | Eye | - | Eye of the storm
 2 | This lake is the largest of the Great Lakes | Lake Superior | Michigan; Huron | Superior
 2 | Seasonal winds that bring heavy summer rain to India | Monsoon | -
 3 | Australia is home to this coral system, the largest in the world | Great Barrier Reef | Ningaloo Reef; Coral Triangle; Belize Barrier Reef | the great barrier reef; barrier reef
@@ -2788,7 +2810,7 @@ D | This maker of guitars built the Stratocaster | Fender | Gibson | Fender Musi
 3 | A treeless Arctic plain with frozen soil | Tundra | Taiga; Steppe
 3 | This warm Atlantic current helps keep western Europe mild | Gulf Stream | -
 3 | The Himalayas rose when this country crashed into Asia | India | -
-3 | This California park is home to the lowest point in North America | Death Valley | -
+3 | This California park is home to the lowest point in North America | Death Valley | - | Death Valley National Park
 3 | This gemstone is the red form of the mineral corundum | Ruby | Sapphire; Garnet
 4 | The deepest spot in the ocean lies in this Pacific trench | Mariana Trench | Tonga Trench; Java Trench; Philippine Trench | mariana; marianas trench; marianas
 4 | About 300 million years ago, most of Earth's land was joined in this supercontinent | Pangaea | Gondwana; Laurasia; Rodinia | pangea
@@ -2811,19 +2833,19 @@ D | This maker of guitars built the Stratocaster | Fender | Gibson | Fender Musi
 5 | The southern lights are officially known as the aurora this | Australis | Borealis; Polaris; Antarctica | aurora australis
 5 | Fair-weather clouds that look like cotton balls go by this name, Latin for "heap" | Cumulus | Cirrus; Stratus; Nimbus | cumulus clouds
 5 | These high, wispy clouds are made of ice crystals | Cirrus | Stratus | cirrus clouds
-5 | A giant volcano sleeps beneath this U.S. national park | Yellowstone | -
+5 | A giant volcano sleeps beneath this U.S. national park | Yellowstone | - | Yellowstone National Park
 5 | Ground that stays frozen all year round goes by this name | Permafrost | -
 5 | Some weather stations in this Chilean desert have recorded almost no rain, ever | Atacama | - | atacama desert
 5 | This boundary between the crust and the mantle is named after a Croatian scientist | Moho | - | Mohorovicic; Mohorovicic discontinuity
 5 | The geological period when Tyrannosaurus rex lived | Cretaceous | Jurassic; Triassic
-5 | This light volcanic rock can float on water | Pumice | -
+5 | This light volcanic rock can float on water | Pumice | - | Pumice stone
 5 | This scale of wind strength from 0 to 12 is named after an Irish-born admiral | Beaufort scale | Fujita; Saffir-Simpson | Beaufort
 5 | This hot, dry wind blows from the Sahara across the Mediterranean into southern Europe | Sirocco | Mistral | Scirocco
 5 | It's the largest island in the Arctic Ocean's Svalbard group | Spitsbergen | -
 5 | It's the world's highest waterfall | Angel Falls | Niagara Falls; Victoria Falls
 5 | This layer of the atmosphere contains the ozone layer | Stratosphere | Troposphere; Mesosphere
 5 | The iron ore whose name comes from the Greek for "blood" | Hematite | Magnetite | Haematite
-5 | It's the largest ocean current, flowing nonstop around Antarctica | Antarctic Circumpolar Current | - | West Wind Drift; Circumpolar current
+5 | It's the largest ocean current, flowing nonstop around Antarctica | Antarctic Circumpolar Current | - | West Wind Drift; Circumpolar current; Antarctic Circumpolar; Antarctic current
 5 | A clear, wide valley carved by a glacier has the shape of this letter | U | V
 5 | In 1991 this Philippine volcano erupted and cooled the whole planet by about half a degree Celsius | Mount Pinatubo | Mayon | Pinatubo
 D | This sea in the Atlantic has no coastline and is named for its floating seaweed | Sargasso Sea | - | sargasso
@@ -2880,9 +2902,11 @@ D | An iridium layer in rock helped this father and son show that an asteroid do
 4 | In Clue, there are this many rooms | 9 | -
 4 | In poker, a hand with three of a kind and a pair | Full house | Flush; Straight
 4 | In the original Trivial Pursuit, green stands for science and this | Nature | - | Science & Nature; Science and Nature
-4 | This G.I. figure of 1964 was called an "action figure" instead of a doll | G.I. Joe | Action Man | GI Joe
+// was: This G.I. figure of 1964 was called an "action figure" instead of a doll
+4 | Hasbro called this 1964 military toy an "action figure" instead of a doll | G.I. Joe | Action Man | GI Joe
 5 | This egg-shaped digital pet from Japan needed constant feeding | Tamagotchi | - | tamagochi; tamogotchi; tomagotchi
-5 | Computer program AlphaGo mastered this ancient game of black and white stones | Go | Othello; Mancala; Mahjong | baduk; weiqi
+// was: Computer program AlphaGo mastered this ancient game of black and white stones
+5 | In 2016, a computer program beat champion Lee Sedol at this ancient game of black and white stones | Go | Othello; Mancala; Mahjong | baduk; weiqi
 5 | In Catan, the robber moves when a player rolls this number | 7 | 2; 6; 12 | seven
 5 | In backgammon, each player starts with this many pieces | 15 | -
 5 | A standard double-six domino set has this many tiles | 28 | -
@@ -2965,7 +2989,7 @@ D | This Celtic language, still spoken by some in northwestern France | Breton |
 # Mind Games: Psychology
 1 | Ivan Pavlov famously got these animals to drool on cue | Dogs | Cats; Rats; Pigeons | dog
 1 | It's the word for an intense, irrational fear of something | Phobia | Mania; Compulsion; Delusion | phobias
-1 | The Q in IQ stands for this | Quotient | -
+1 | The Q in IQ stands for this | Quotient | - | Intelligence quotient
 1 | Extroverts get energy from people. These people recharge by being alone | Introverts | Extroverts; Extrovert; Ambiverts | introvert
 1 | In "Inside Out," the small blue character is this emotion | Sadness | - | sad
 1 | It happens during REM sleep, and sometimes it's a nightmare | Dreaming | - | dream; dreams
@@ -2976,12 +3000,12 @@ D | This Celtic language, still spoken by some in northwestern France | Breton |
 1 | A bad, scary dream | Nightmare | -
 1 | Someone who loves parties and meeting people is this, the opposite of an introvert | Extrovert | Introvert; Ambivert | Extravert
 1 | Seeing or hearing something that isn't there | Hallucination | -
-1 | The five senses are sight, hearing, touch, taste and this | Smell | -
+1 | The five senses are sight, hearing, touch, taste and this | Smell | - | Smelling
 1 | A person who can't stop using a drug has this | Addiction | -
 1 | This is a trance-like state brought on by a swinging watch in the movies | Hypnosis | -
 2 | This Austrian founded psychoanalysis and wrote "The Interpretation of Dreams" | Sigmund Freud | Carl Jung; Alfred Adler; Wilhelm Wundt | freud
 2 | A sugar pill makes you feel better because you expect it to. That's this effect | Placebo effect | Halo effect; Bystander effect; Butterfly effect | placebo; the placebo effect
-2 | People with acrophobia are afraid of these | Heights | - | height; high places
+2 | People with acrophobia are afraid of these | Heights | - | height; high places; Fear of heights; High places
 2 | People with this condition have trouble falling or staying asleep | Insomnia | - | insomniac
 2 | This test asks people what they see in inkblots | Rorschach test | - | rorschach; rorshach; rorschack; inkblot test; ink blot; inkblot; ink blot test
 2 | When friends push you to do what they're doing, it's this kind of pressure | Peer pressure | - | peer
@@ -3008,12 +3032,12 @@ D | This Celtic language, still spoken by some in northwestern France | Breton |
 3 | In Freud's model, this part of the mind wants everything right now | Id | Ego; Superego
 3 | This eating disorder makes people starve themselves | Anorexia | Bulimia | Anorexia nervosa
 3 | This hormone, released by hugs, is nicknamed the love hormone | Oxytocin | Dopamine; Serotonin
-3 | In the face of danger, your body gets ready for fight or this | Flight | - | Fight or flight
+3 | In the face of danger, your body gets ready for fight or this | Flight | - | Fight or flight; Flee; Fleeing
 3 | Manipulating people into doubting their own sanity gets its name from a 1944 movie | Gaslighting | - | Gaslight
 3 | This kind of bias makes you say "I knew it all along" | Hindsight bias | Confirmation bias | Hindsight
 3 | This hormone made by the adrenal glands is linked with stress | Cortisol | Adrenaline; Insulin
 4 | In a famous Stanford test of self-control, kids got two of these treats if they could wait | Marshmallows | Lollipops; Jelly beans; Chocolate bars | marshmallow
-4 | It's our tendency to notice only the evidence that supports what we already believe | Confirmation bias | Hindsight bias; Anchoring bias; Survivorship bias
+4 | It's our tendency to notice only the evidence that supports what we already believe | Confirmation bias | Hindsight bias; Anchoring bias; Survivorship bias | Confirmation
 4 | People are less likely to help in an emergency when others are around, thanks to this effect | Bystander effect | - | bystander; bystander apathy; bystanders
 4 | This Swiss psychiatrist came up with the collective unconscious | Carl Jung | - | Jung
 4 | Feeling like a fraud even though you're successful is called this syndrome | Impostor syndrome | - | imposter syndrome; imposter; impostor; imposters syndrome
@@ -3024,9 +3048,9 @@ D | This Celtic language, still spoken by some in northwestern France | Breton |
 4 | The Oedipus complex gets its name from the myths of this country | Greece | -
 4 | In 1961, Albert Bandura had children watch adults beat up this inflatable doll | Bobo | - | Bobo doll
 4 | This mental shortcut makes the first number you hear pull your guess toward it | Anchoring | - | Anchoring effect; Anchoring bias
-4 | This term means losing yourself completely in a task, being "in the zone" | Flow | -
+4 | This term means losing yourself completely in a task, being "in the zone" | Flow | - | Flow state; State of flow
 4 | This brain chemical is boosted by antidepressants called SSRIs | Serotonin | Dopamine; Oxytocin
-4 | A stage of sleep gets its name from eyes doing this | Rapid eye movement | - | REM; REM sleep; Moving rapidly
+4 | A stage of sleep gets its name from eyes doing this | Rapid eye movement | - | REM; REM sleep; Moving rapidly; Moving; Moving fast; Moving quickly; Rapid movement
 4 | This effect makes one good trait, like beauty, color your whole opinion of a person | Halo effect | - | Halo
 4 | This seahorse-shaped part of the brain is key to forming new memories | Hippocampus | Amygdala
 4 | This condition lets some people see sounds as colors | Synesthesia | - | Synaesthesia
@@ -3053,7 +3077,7 @@ D | It's the tendency to see faces in clouds, toast and electrical outlets | Par
 D | In 1848, this railroad worker survived an iron rod through his head, but his personality changed | Phineas Gage | - | Gage
 D | This school of psychology, German for "shape" or "form," says the whole is different from the sum of its parts | Gestalt | - | Gestalt psychology
 D | This philosopher's 1890 "The Principles of Psychology" made him the father of American psychology | William James | - | James
-D | People who believe a loved one has been replaced by an identical impostor have this French doctor's delusion | Capgras | Cotard | Capgras delusion
+D | People who believe a loved one has been replaced by an identical impostor have this French doctor's delusion | Capgras | Cotard | Capgras delusion; Capgras syndrome
 D | Workers at this Illinois factory seemed to improve just because they were being watched | Hawthorne | - | Hawthorne Works; Hawthorne effect
 D | This German used himself as the subject to chart how quickly people forget nonsense syllables | Hermann Ebbinghaus | - | Ebbinghaus
 D | This region of the brain, named after a German, lets us understand speech | Wernicke's area | Broca's area | Wernicke
@@ -3074,13 +3098,13 @@ D | This region of the brain, named after a German, lets us understand speech | 
 2 | When stock prices keep falling, it's called this animal's market | Bear | Bull; Wolf; Sloth | bear market; bears
 2 | France, Germany and Spain all use this currency | Euro | - | euros
 2 | When stock prices keep climbing, it's called this animal's market | Bull | -
-2 | The D in GDP stands for this | Domestic | -
+2 | The D in GDP stands for this | Domestic | - | Domestic product; Gross domestic
 2 | The New York Stock Exchange is on this famous street | Wall Street | - | wall st
 2 | This currency is used in the United Kingdom | Pound | Euro | Pound sterling; Sterling
 2 | A loan used to buy a house | Mortgage | -
 2 | When a company can't pay its debts, it may declare this | Bankruptcy | - | Bankrupt
 2 | A share of a company's profit paid to its stockholders | Dividend | -
-2 | If supply goes up and demand stays the same, the price does this | Falls | Rises; Goes up | Fall; Goes down; Down; Drops; Decreases
+2 | If supply goes up and demand stays the same, the price does this | Falls | Rises; Goes up | Fall; Goes down; Down; Drops; Decreases; Lowers; Declines; Gets lower
 3 | This Scot wrote "The Wealth of Nations" and described an "invisible hand" | Adam Smith | David Hume; Karl Marx; John Maynard Keynes | smith
 3 | In the 1630s, the Dutch went wild speculating on the bulbs of this flower | Tulip | Daffodil; Lily; Orchid | tulips; tulip bulbs
 3 | It's a tax on goods brought in from other countries | Tariff | - | tariffs; duty; customs duty; import tax; import duty; customs
@@ -3090,7 +3114,7 @@ D | This region of the brain, named after a German, lets us understand speech | 
 3 | An IPO is a company's first public sale of this | Stock | - | Shares; Stocks
 3 | This currency's symbol is ₹ | Rupee | Yen; Ruble | Indian rupee
 3 | This 2008 bank failure was the largest bankruptcy in American history | Lehman Brothers | Bear Stearns | Lehman
-3 | This word means earning interest on your interest | Compound | - | Compound interest
+3 | This word means earning interest on your interest | Compound | - | Compound interest; Compounding
 3 | These goods are bought together, like hot dogs and buns | Complements | Substitutes | Complementary; Complementary goods; Complement
 4 | It's the value of the next best thing you gave up when you made a choice | Opportunity cost | Sunk cost; Marginal cost; Fixed cost | opportunity costs
 4 | This central bank sets monetary policy for the United States | Federal Reserve | Treasury Department; World Bank; FDIC | the fed; fed; the federal reserve
@@ -3100,7 +3124,7 @@ D | This region of the brain, named after a German, lets us understand speech | 
 4 | He wrote "Das Kapital" and co-wrote "The Communist Manifesto" | Karl Marx | Friedrich Engels | Marx
 4 | He won a Nobel Prize for economics, championed free markets, and taught at the University of Chicago | Milton Friedman | John Maynard Keynes | Friedman
 4 | It's money a government gives an industry to help it out or keep prices down | Subsidy | Tariff | Subsidies
-4 | This group of oil-exporting countries sets production limits | OPEC | -
+4 | This group of oil-exporting countries sets production limits | OPEC | - | Organization of the Petroleum Exporting Countries
 4 | A falling price level across the economy, the opposite of inflation | Deflation | Disinflation; Recession
 4 | This agency gives countries emergency loans and has its headquarters near the World Bank | IMF | - | International Monetary Fund
 4 | This country's currency is the won | South Korea | Japan; China | Korea
@@ -3125,7 +3149,7 @@ D | The only woman to win the economics Nobel before 2019, she studied how commu
 
 # FINAL ROUND
 
-F | World Leaders | He spent 27 years in prison before he was elected president of his country in 1994 | Nelson Mandela | Desmond Tutu; Lech Wałęsa; Robert Mugabe | mandela
+F | World Leaders | In 2005, she became the first woman to be chancellor of Germany | Angela Merkel | Margaret Thatcher; Ursula von der Leyen | Merkel
 F | Countries of the World | It's the only country whose English name begins with the letter O | Oman | Osaka; Orkney; Ossetia
 F | Space Firsts | In 1963, this Soviet cosmonaut became the first woman in space | Valentina Tereshkova | Svetlana Savitskaya; Sally Ride; Yelena Kondakova | tereshkova
 F | The Elements | Its symbol is W because it's also known as wolfram | Tungsten | Vanadium; Zirconium; Palladium
@@ -3159,22 +3183,22 @@ F | Fictional Places | Under the White Witch, it's always winter but never Chris
 F | Famous Firsts | In 1953, Edmund Hillary and this Sherpa became the first people to reach the top of Everest | Tenzing Norgay | - | Norgay; tenzing
 F | Extinct Animals | This flightless bird from Mauritius was last seen in the 1600s | Dodo | -
 F | Classic Novels | Captain Ahab's ship, the Pequod, sets sail from this Massachusetts island | Nantucket | Martha's Vineyard
-F | Queens | She ruled Britain for 70 years, longer than any other British monarch | Elizabeth II | Victoria | Queen Elizabeth II; Elizabeth; Queen Elizabeth
+F | Queens | She was queen of England for just nine days in 1553 and was later beheaded | Lady Jane Grey | Anne Boleyn; Jane Seymour; Mary I; Catherine Howard | Jane Grey
 F | Deserts | This Asian desert spreads across Mongolia and China | Gobi | -
 F | Art Heists | This painting was stolen from the Louvre in 1911 by a man who hid it under his coat | Mona Lisa | -
-F | Composers | This composer was nearly deaf when he finished his Ninth Symphony | Ludwig van Beethoven | - | Beethoven
-F | World Languages | This language has the most native speakers in the world | Mandarin Chinese | English; Spanish | Mandarin; Chinese
-F | Chemistry | This woman is the only person to win Nobel Prizes in two different sciences | Marie Curie | - | Curie
+F | Composers | This Austrian wrote the "Surprise" Symphony and gave lessons to Beethoven | Joseph Haydn | Wolfgang Amadeus Mozart; Antonio Salieri; Franz Schubert | Haydn; Franz Joseph Haydn
+F | World Languages | About 840 languages are spoken in this Pacific country, more than in any other | Papua New Guinea | Indonesia; New Zealand; Fiji; Guinea | PNG
+F | Chemistry | This element was found in sunlight before anyone found it on Earth, and it is named after the Greek word for "sun" | Helium | Hydrogen; Selenium
 F | Lakes | By surface area, this salty body of water between Europe and Asia is the world's largest lake | Caspian Sea | - | Caspian
 F | Presidents | He's the only U.S. president to have resigned | Richard Nixon | - | Nixon
 F | Bridges | This San Francisco landmark is painted a color called International Orange | Golden Gate Bridge | - | Golden Gate
 F | Ancient Wonders | This Greek statue at the entrance to a harbor fell in an earthquake in 226 BC | Colossus of Rhodes | - | Colossus
 F | Inventors | This Serbian American lit up the 1893 World's Fair with alternating current | Nikola Tesla | Thomas Edison | Tesla
 F | Islands | It's the world's most populous island, with more than 150 million people | Java | Honshu; Great Britain; Sumatra
-F | Movie Quotes | "I'm going to make him an offer he can't refuse" comes from this movie | The Godfather | -
+F | Movie Quotes | "Frankly, my dear, I don't give a damn" is a famous line from this 1939 film | Gone with the Wind | Casablanca; The Wizard of Oz
 F | Borders | This country borders both Portugal and France | Spain | -
 F | Dinosaurs | This dinosaur's name means "three-horned face" | Triceratops | -
-F | Olympic Cities | This city hosted the first modern Olympics in 1896 | Athens | Paris
+F | Olympic Cities | In 1956, this became the first city in the Southern Hemisphere to host the Olympics | Melbourne | Sydney; Rio de Janeiro; Buenos Aires
 F | Philosophers | He wrote "I think, therefore I am" | René Descartes | - | Descartes
 F | Volcanoes | This volcano on Sicily is one of the most active in the world | Mount Etna | Vesuvius; Stromboli | Etna
 F | Poets | He wrote "The Road Not Taken" | Robert Frost | - | Frost

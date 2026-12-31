@@ -12,7 +12,8 @@ class BankError(Exception):
     pass
 
 
-def _clue(category, level, parts, line_no):
+def _clue(category, level, parts, line_no, was=""):
+    # was is the clue's old wording, if it has been reworded. Its key stays the same, so it still counts as played.
     if len(parts) not in (3, 4):
         raise BankError("line %d: expected clue | answer | wrong answers, or - for none" % line_no)
     question, answer, wrong = parts[0], parts[1], [w.strip() for w in parts[2].split(";") if w.strip() not in ("", "-")]
@@ -21,34 +22,38 @@ def _clue(category, level, parts, line_no):
         raise BankError("line %d: the clue or answer is empty" % line_no)
     if (normalize(answer) or answer) in {normalize(w) or w for w in wrong}:
         raise BankError("line %d: the answer is also listed as a wrong answer" % line_no)
-    key = hashlib.sha1((category + "|" + question).encode("utf-8")).hexdigest()[:12]
+    key = hashlib.sha1((category + "|" + (was or question)).encode("utf-8")).hexdigest()[:12]
     return {"cat": category, "level": level, "q": question, "a": answer,
             "wrong": wrong, "accept": accept, "key": key}
 
 
 def parse(text):
     """Returns ({category: {level: [clue]}}, {category: [Double Down clue]}, [final clue])."""
-    categories, doubles, finals, current = {}, {}, [], None
+    categories, doubles, finals, current, was = {}, {}, [], None, ""
     for line_no, raw in enumerate(text.splitlines(), 1):
         line = raw.strip()
+        if line.startswith("// was: "):
+            was = line[8:].strip()
+            continue
         if not line or line.startswith("//"):
             continue
         if line.startswith("#"):
             current = line[1:].strip()
             continue
         parts = [p.strip() for p in line.split(" | ")]
+        old, was = was, ""
         if parts[0] == "F":
-            finals.append(_clue(parts[1], 0, parts[2:], line_no))
+            finals.append(_clue(parts[1], 0, parts[2:], line_no, old))
             continue
         if parts[0] not in ("1", "2", "3", "4", "5", "D"):
             raise BankError("line %d: must start with a level from 1 to 5, or D" % line_no)
         if current is None:
             raise BankError("line %d: this clue has no category above it" % line_no)
         if parts[0] == "D":
-            doubles.setdefault(current, []).append(_clue(current, 6, parts[1:], line_no))
+            doubles.setdefault(current, []).append(_clue(current, 6, parts[1:], line_no, old))
             continue
         level = int(parts[0])
-        clue = _clue(current, level, parts[1:], line_no)
+        clue = _clue(current, level, parts[1:], line_no, old)
         categories.setdefault(current, {lv: [] for lv in LEVELS})[level].append(clue)
     for name, levels in categories.items():
         missing = [str(lv) for lv in LEVELS if not levels[lv]]
@@ -157,6 +162,7 @@ _ORDINALS = {w: i for i, w in enumerate("first second third fourth fifth sixth s
 def normalize(text):
     text = unicodedata.normalize("NFKD", str(text)).encode("ascii", "ignore").decode().lower()
     text = text.replace("&", " and ").replace("'", "")
+    text = re.sub(r"\b(ab|a|b|o) ?([-+])\s*$", lambda m: m[1] + (" minus" if m[2] == "-" else " plus"), text)  # blood types
     text = re.sub(r"(?<=\d),(?=\d)", "", text)
     text = re.sub(r"[^a-z0-9]+", " ", text).strip()
     text = _FILLER.sub("", text)
@@ -279,4 +285,23 @@ def is_match(guess, clue):
         slips = _slips(a, b)
         if slips is not None and all(_apart(a, w) > slips for w in wrong):
             return True
+    # "Sahara Desert" is fine for Sahara when the clue already said "desert": words taken from the clue don't count against anyone.
+    given = {_stem(w) for w in normalize(clue["q"]).split()} | {"of", "in"}
+    for t in targets:
+        if len(t) < 2 or t.isdigit():
+            continue
+        rest = " ".join(w for w in g.split() if w in t.split() or _stem(w) not in given)
+        if not rest or rest == g:
+            continue
+        if rest.replace(" ", "") == t.replace(" ", ""):
+            return True
+        if rest in wrong or rest in _LOOKALIKES or rest in clue.get("others", ()) or re.search(r"\d", rest + t):
+            continue
+        slips = _slips(rest, t)
+        if slips is not None and all(_apart(rest, w) > slips for w in wrong):
+            return True
     return False
+
+
+def _stem(word):
+    return word[:-1] if len(word) > 3 and word.endswith("s") else word
