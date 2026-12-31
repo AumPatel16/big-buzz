@@ -452,7 +452,7 @@ class Rules(unittest.TestCase):
         game, clock = table(3)
         start = lambda: game.from_phone(game.host, {"t": "host", "cmd": "start"})
         start()
-        self.assertEqual((game.phase, game.view()["choosing"], len(game.view()["wall"])), ("lobby", True, 32))
+        self.assertEqual((game.phase, game.view()["choosing"], len(game.view()["wall"])), ("lobby", True, 36))
         names = game.bank.names()
         for n in range(1, 5):
             game.host_command({"cmd": "set", "key": "picks", "value": names[:n]})
@@ -629,7 +629,8 @@ class Judging(unittest.TestCase):
             "Cleopatra": ["cleopatera", "cleapatra"], "Dunning-Kruger effect": ["dunning krueger"], "Pyramids": ["pyrimids", "piramids"],
             "52": ["fifty two", "52 cards", "fifty-two"], "144": ["one hundred and forty four"], "1912": ["in 1912", "nineteen twelve"],
             "8 minutes": ["eight mintues", "8", "8 min 0"][:2], "Voyager 1": ["voyger 1", "voyager one"], "Q": ["the letter Q", "q"],
-            "Valentina Tereshkova": ["tereskova"], "Tungsten": ["tungston"], "Edvard Munch": ["edward munch"],
+            "Valentina Tereshkova": ["tereskova"], "25th Amendment": ["25th", "twenty-fifth amendment", "25 amendment", "the 25th amendmint"],
+            "January 20": ["jan 20th", "the 20th", "January 20th"], "Jr. NTR": ["ntr", "junior ntr"], "Baahubali: The Beginning": ["bahubali", "bahubhali"], "Tungsten": ["tungston"], "Edvard Munch": ["edward munch"],
         }.items():
             for guess in guesses:
                 self.assertTrue(is_match(guess, clues[answer]), (guess, answer))
@@ -638,7 +639,8 @@ class Judging(unittest.TestCase):
             "1912": ["1913", "nineteen thirteen", "19"], "2": ["fifty two", "h2o", "3"], "8 minutes": ["8 seconds", "8 hours", "9 minutes"],
             "Voyager 1": ["voyager 2"], "Canada": ["panama"], "Ankara": ["accra", "asmara"], "Astana": ["asmara"], "Pangaea": ["panama"],
             "Antonym": ["synonym", "acronym"], "Q": ["letter l", "z", "queue up"], "Berlin": ["bern", "dublin"], "Bear": ["boar"],
-            "Uruguay": ["paraguay"], "Brasília": ["brazil"], "Australis": ["borealis"], "The Nile": ["nike"], "Titan": ["triton"],
+            "Uruguay": ["paraguay"], "Brasília": ["brazil"], "Australis": ["borealis"], "The Nile": ["nike"], "25th Amendment": ["24th amendment", "twenty-fourth amendment", "5th"],
+            "January 20": ["january 25th", "jan 6th", "21st"], "First Amendment": ["10th amendment", "second amendment", "third amendment"], "Titan": ["triton"],
         }.items():
             for guess in guesses:
                 self.assertFalse(is_match(guess, clues[answer]), (guess, answer))

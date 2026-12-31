@@ -147,6 +147,121 @@ D | This German mathematician linked every symmetry in physics to a conservation
 D | This bluish metal is the densest element found in nature | Osmium | Iridium; Platinum
 D | These misfolded proteins cause mad cow disease | Prions | - | Prion
 
+# Biology
+1 | It's short for deoxyribonucleic acid | DNA | RNA
+1 | Animals that eat only plants are called this | Herbivores | Omnivores; Carnivores; Omnivore; Carnivore | Herbivore
+1 | Animals that eat other animals are called this | Carnivores | Omnivores; Herbivores; Omnivore; Herbivore | Carnivore
+1 | This part of a plant soaks up water from the soil | Roots | - | Root
+1 | Fish use these to breathe underwater | Gills | - | Gill
+1 | An insect has this many legs | 6 | -
+1 | These animals have hair and feed their babies milk | Mammals | - | Mammal
+1 | Snakes, lizards and turtles belong to this group | Reptiles | - | Reptile
+1 | It's the slow change in living things over many generations | Evolution | Revolution
+1 | When the last member of a species dies, the species is this | Extinct | - | Extinction
+1 | Groundhogs do this to get through the winter | Hibernate | - | Hibernation; Hibernating
+1 | These colorful parts of a flower help it attract bees | Petals | - | Petal
+1 | Smaller than bacteria, this kind of germ causes the flu and COVID-19 | Virus | - | Viruses
+1 | It's how an animal blends in with what's around it | Camouflage | - | Camoflage
+1 | Trees that keep their leaves all year are called this | Evergreen | - | Evergreens
+1 | An animal that hunts other animals is called this | Predator | Prey | Predators
+1 | Count these inside a trunk to find out how old a tree was | Rings | - | Tree rings; Ring; Growth rings
+1 | Bees make honey from this sweet liquid found in flowers | Nectar | -
+1 | The natural home of a plant or an animal is called this | Habitat | Habit
+1 | Oaks grow from these nuts | Acorns | - | Acorn
+2 | It's the scientific study of plants | Botany | -
+2 | It's the scientific study of animals | Zoology | -
+2 | Mushrooms, molds and yeasts belong to this kingdom | Fungi | - | Fungus
+2 | Insects and crabs wear this hard skeleton on the outside | Exoskeleton | -
+2 | Frogs and salamanders belong to this group, at home in water and on land | Amphibians | - | Amphibian
+2 | It's an exact genetic copy of a living thing | Clone | - | Clones; Cloning
+2 | It's the big change that turns a tadpole into a frog | Metamorphosis | - | Metamorphasis
+2 | This part of a cell holds most of its DNA | Nucleus | -
+2 | Plant cells have this stiff outer layer, and animal cells don't | Cell wall | Cell membrane | Wall
+2 | Animals without a backbone are called this | Invertebrates | Vertebrates; Vertebrate | Invertebrate
+2 | Kangaroos and koalas belong to this group of mammals, known for their pouches | Marsupials | - | Marsupial
+2 | It's the scientific name for modern humans | Homo sapiens | Homo erectus; Homo habilis | Homosapiens; Sapiens
+2 | This sheep, born in 1996, was the first mammal cloned from an adult cell | Dolly | - | Dolly the sheep
+2 | It's a living thing that feeds on another one, called its host | Parasite | - | Parasites
+2 | Darwin's visit to these Pacific islands helped him work out his theory of evolution | Galápagos Islands | - | Galapagos
+2 | This plant snaps its leaves shut on insects | Venus flytrap | - | Venus fly trap; Flytrap; Fly trap
+2 | Bakers use this tiny fungus to make bread rise | Yeast | -
+2 | It's the thick layer of fat that keeps whales and seals warm | Blubber | -
+2 | Deer grow these on their heads and shed them every year | Antlers | Horns; Horn | Antler
+2 | It's when a seed begins to sprout | Germination | - | Germinate; Germinating
+3 | It's a close relationship between two different species, like clownfish and sea anemones | Symbiosis | - | Symbiotic; Symbiotic relationship
+3 | Your DNA is packed into these threadlike structures | Chromosomes | - | Chromosome
+3 | It's the jellylike fluid that fills a cell | Cytoplasm | - | Cytosol
+3 | Photosynthesis happens inside these green parts of a plant cell | Chloroplasts | Chlorophyll | Chloroplast
+3 | One cell splits into two identical cells in this process | Mitosis | Meiosis; Mitochondria
+3 | Yeast turns sugar into alcohol through this process | Fermentation | - | Fermenting
+3 | It's the ship that carried Charles Darwin around the world | HMS Beagle | - | Beagle
+3 | It takes two copies of this kind of gene for its trait to show | Recessive | Dominant | Recessive gene
+3 | These simple, plantlike organisms can turn a pond green, and seaweed is one kind | Algae | - | Alga
+3 | It's the complete set of an organism's genetic information | Genome | Gene
+3 | Spiders, scorpions and ticks belong to this class | Arachnids | - | Arachnid; Arachnida
+3 | Crabs, lobsters and shrimp belong to this group | Crustaceans | - | Crustacean
+3 | Snails, clams and octopuses belong to this group | Mollusks | - | Mollusk; Molluscs; Mollusc; Mollusca
+3 | A change in an organism's DNA is called this | Mutation | - | Mutations
+3 | Monkeys, apes, lemurs and humans belong to this order | Primates | - | Primate
+3 | These cells can turn into many other kinds of cells | Stem cells | Sex cells | Stem cell
+3 | Pregnant for around 22 months, this land animal has the longest gestation of any mammal | Elephant | - | Elephants; African elephant
+3 | These tiny shrimplike animals are the main food of many whales | Krill | -
+3 | Pines, firs and spruces belong to this group, named for the way they carry their seeds | Conifers | - | Conifer; Coniferous
+3 | It's the study of how living things interact with each other and their surroundings | Ecology | Biology; Geology
+4 | DNA's four bases are adenine, thymine, guanine and this | Cytosine | Cysteine; Cystine; Uracil
+4 | These tiny pores on a leaf let gases in and out | Stomata | - | Stoma; Stomates
+4 | This plant tissue carries water up from the roots | Xylem | Phloem
+4 | It's the gene-editing tool that won the 2020 Nobel Prize in Chemistry | CRISPR | - | CRISPR-Cas9; Crisper
+4 | A fertilized egg cell is called this | Zygote | Gamete
+4 | This crusty growth on rocks and trees is a partnership between a fungus and algae | Lichen | Moss | Lichens
+4 | Your hair and nails and a rhino's horn are made of this protein | Keratin | Carotene; Creatine; Chitin
+4 | Fireflies and deep-sea anglerfish make their own light, known by this word | Bioluminescence | - | Bioluminescent; Bioluminescense
+4 | Ants and moths send messages with these chemicals | Pheromones | Hormones | Pheromone
+4 | In classification, it comes between kingdom and class | Phylum | Order; Family | Phyla
+4 | In a scientific name like "Homo sapiens," the first word names this | Genus | Species; Genius
+4 | Cells taken from her in 1951 are still growing in labs around the world | Henrietta Lacks | - | Lacks; HeLa
+4 | Her 1962 book "Silent Spring" warned about pesticides | Rachel Carson | - | Carson
+4 | Unlike an annual, this kind of plant comes back year after year | Perennial | Annual; Biennial | Perennials
+4 | This international project finished mapping our DNA in 2003 | Human Genome Project | - | Human Genome; HGP
+4 | This tough material in plant cell walls is also what cotton is mostly made of | Cellulose | Cellulite
+4 | Insects, spiders and crabs all belong to this phylum, the largest in the animal kingdom | Arthropods | - | Arthropod; Arthropoda
+4 | Bacteria and sperm cells swim with this whiplike tail | Flagellum | - | Flagella; Flagellums
+4 | An organism's genes are its genotype. The traits you can see are this | Phenotype | Genotype
+4 | Instead of teeth, humpback whales have plates of this for filtering food | Baleen | - | Whalebone
+5 | This plant tissue carries sugars from the leaves to the rest of the plant | Phloem | Xylem
+5 | The platypus and the echidna belong to this group of egg-laying mammals | Monotremes | - | Monotreme
+5 | Insect shells and the cell walls of fungi are made of this | Chitin | Keratin
+5 | It's the molecule cells use as their energy currency, three letters for short | ATP | ADP | Adenosine triphosphate
+5 | This Dutch cloth merchant was the first person to see bacteria | Antonie van Leeuwenhoek | - | Leeuwenhoek; Anton van Leeuwenhoek; Van Leeuwenhoek; Leuwenhoek
+5 | He came up with natural selection on his own, and his paper was read alongside Darwin's in 1858 | Alfred Russel Wallace | - | Wallace; Alfred Wallace
+5 | This square grid shows the chances of offspring inheriting a trait | Punnett square | - | Punnett; Punnet square; Punett square
+5 | This part of the cell, named after an Italian, packages proteins for shipping | Golgi apparatus | - | Golgi; Golgi body; Golgi complex
+5 | Three DNA or RNA letters in a row that code for an amino acid are called this | Codon | - | Codons; Triplet
+5 | These single-celled organisms look like bacteria but form a domain of their own | Archaea | - | Archaebacteria; Archaeans
+5 | It's the bending of a plant toward the light | Phototropism | Photosynthesis; Geotropism
+5 | Bats and birds both grew wings separately, an example of this kind of evolution | Convergent evolution | Divergent; Divergent evolution | Convergent; Convergence
+5 | Plants with flowers belong to this group | Angiosperms | Gymnosperms; Gymnosperm | Angiosperm; Angiospermae
+5 | A sea otter is this kind of species, one its whole ecosystem depends on | Keystone species | - | Keystone
+5 | Sperm and egg cells are both this | Gametes | Zygote | Gamete; Sex cells; Germ cells; Haploid
+5 | The word describes animals that are active during the day | Diurnal | Nocturnal | Diurnality
+5 | These parts of a cell use enzymes to break down waste | Lysosomes | Ribosomes; Ribosome | Lysosome
+5 | It's the relationship in which one species benefits and the other isn't helped or harmed | Commensalism | Mutualism; Parasitism
+5 | This English scientist's 1665 book "Micrographia" showed a flea in giant detail | Robert Hooke | - | Hooke
+D | She argued that mitochondria were once free-living bacteria | Lynn Margulis | - | Margulis
+D | Often compared to the tips of shoelaces, these caps protect the ends of chromosomes | Telomeres | - | Telomere
+D | It's the word for the programmed death of a cell | Apoptosis | -
+D | This French naturalist thought giraffes got long necks by stretching for leaves | Jean-Baptiste Lamarck | - | Lamarck; Lamark
+D | This 375-million-year-old fish from the Canadian Arctic had fins with wrist-like bones | Tiktaalik | - | Tiktaalik roseae; Tiktalik
+D | This plant hormone makes stems bend toward light | Auxin | - | Auxins
+D | This Harvard biologist, the world's top expert on ants, wrote "Sociobiology" | E. O. Wilson | - | Wilson; Edward Wilson; Edward O. Wilson; Edward Osborne Wilson
+D | This English philosopher coined "survival of the fittest" | Herbert Spencer | - | Spencer
+D | These partnerships between fungi and plant roots connect many forest trees | Mycorrhizae | - | Mycorrhiza; Mycorrhizal; Mycorrhizal network; Mycorrhizas
+D | Life quickly became far more varied in this "explosion" about 539 million years ago | Cambrian | Precambrian | Cambrian explosion
+D | It's the first step in reading a gene, when DNA is copied into RNA | Transcription | Translation; Replication
+D | These viruses infect bacteria | Bacteriophages | - | Bacteriophage; Phage; Phages
+D | Inside chloroplasts, these flat green discs are stacked like coins | Thylakoids | - | Thylakoid; Grana; Granum
+D | This giant flower of Sumatra and Borneo smells like rotting meat and is the largest single bloom on Earth | Rafflesia | Titan arum | Rafflesia arnoldii; Rafflesia arnoldi
+
 # World Geography
 1 | It's the largest ocean on Earth | Pacific Ocean | Atlantic Ocean; Indian Ocean; Arctic Ocean | Pacific
 1 | The Sahara covers much of the northern part of this continent | Africa | Asia; Australia; South America
@@ -641,6 +756,122 @@ D | This Italian composer wrote the music for "The Good, the Bad and the Ugly" |
 D | In "Citizen Kane," the dying man whispers this word | Rosebud | -
 D | This Mexican director won an Oscar for "The Shape of Water" | Guillermo del Toro | Alfonso Cuarón | del Toro
 
+# Telugu Movies
+1 | "Naatu Naatu" is the big dance number in this 2022 film | RRR | - | R R R; Rise Roar Revolt; Triple R
+1 | He directed "RRR" and both "Baahubali" films | S. S. Rajamouli | - | Rajamouli
+1 | Prabhas climbs a giant waterfall in this 2015 epic | Baahubali: The Beginning | - | Baahubali; Bahubali; Baahubali 1; Bahubali the Beginning
+1 | He stabbed Baahubali in the back, and India waited two years to find out why | Kattappa | -
+1 | Allu Arjun plays a laborer who joins a smuggling ring in this 2021 hit | Pushpa: The Rise | - | Pushpa; Pushpa 1
+1 | This star plays the title role in the "Pushpa" films | Allu Arjun | - | Arjun
+1 | This star plays the title role in the "Baahubali" films | Prabhas | -
+1 | The Telugu film industry goes by this nickname | Tollywood | Bollywood; Kollywood; Mollywood
+1 | The Telugu film industry is centered in this city | Hyderabad | -
+1 | This star of "Khaidi" and "Indra" is called the Megastar | Chiranjeevi | - | Mega Star Chiranjeevi
+1 | This son of Chiranjeevi plays Alluri Sitarama Raju in "RRR" | Ram Charan | - | Ramcharan; Charan
+1 | He plays Komaram Bheem in "RRR" | Jr. NTR | Senior NTR; Sr NTR | NTR; Junior NTR; NTR Jr; N. T. Rama Rao Jr.; Tarak; Nandamuri Taraka Rama Rao Jr
+1 | This brother of Chiranjeevi, known as Power Star, went into politics | Pawan Kalyan | - | Pavan Kalyan; PSPK
+1 | He stars in "Pokiri," "Dookudu" and "Srimanthudu" | Mahesh Babu | -
+1 | She plays Srivalli in the "Pushpa" films | Rashmika Mandanna | - | Rashmika
+1 | She plays Devasena in the "Baahubali" films | Anushka Shetty | Anushka Sharma | Anushka; Sweety
+1 | He plays the villain Bhallaladeva in the "Baahubali" films | Rana Daggubati | - | Rana
+1 | Pushpa Raj makes his fortune smuggling this precious wood | Red sandalwood | - | Sandalwood; Red sanders; Red sandal; Sandal
+1 | Every January, big Telugu films race to come out for this harvest festival | Sankranti | - | Sankranthi; Makar Sankranti; Pongal; Makara Sankranti
+2 | A murdered man comes back as a housefly to get revenge in this 2012 film | Eega | - | Naan Ee; Makkhi
+2 | He plays a hot-tempered, heartbroken surgeon in "Arjun Reddy" | Vijay Deverakonda | - | Deverakonda; Vijay Devarakonda; Devarakonda
+2 | "Naatu Naatu" won this award in 2023, a first for a song from an Indian film | Oscar | Golden Globe; Grammy | Academy Award; Oscars; Best Original Song; Oscar for Best Original Song; Academy Award for Best Original Song
+2 | He composed the music for "RRR" and the "Baahubali" films | M. M. Keeravani | - | Keeravani; Keeravaani; M. M. Keeravaani; M. M. Kreem; Maragathamani
+2 | Baahubali and Bhallaladeva fight for the throne of this kingdom | Mahishmati | - | Mahishmathi; Maahishmati
+2 | Shahid Kapoor stars in this Hindi remake of "Arjun Reddy" | Kabir Singh | -
+2 | She plays the warrior Avantika in "Baahubali" | Tamannaah Bhatia | - | Tamannaah; Tamanna; Tamannah
+2 | She plays the queen mother Sivagami in the "Baahubali" films | Ramya Krishnan | - | Ramya Krishna
+2 | Prabhas, Amitabh Bachchan and Deepika Padukone star in this 2024 film set in a ruined future | Kalki 2898 AD | - | Kalki; Kalki 2898
+2 | Teja Sajja plays a small-time thief who gains the powers of a Hindu god in this 2024 film | Hanu-Man | - | Hanuman
+2 | Known as Natural Star, he's in "Jersey," "Dasara" and "Hi Nanna" | Nani | - | Natural Star Nani; Naveen Babu
+2 | In "Jersey," Nani's character goes back to this sport in his thirties | Cricket | -
+2 | Allu Arjun and Pooja Hegde dance to this song in "Ala Vaikunthapurramuloo" | Butta Bomma | - | Buttabomma
+2 | She dances to "Oo Antava" in "Pushpa: The Rise" | Samantha Ruth Prabhu | - | Samantha; Samantha Akkineni; Samantha Prabhu
+2 | The first "Pushpa" film is "The Rise." The second has this subtitle | The Rule | The Rise | Pushpa 2: The Rule
+2 | The second "Baahubali" film has this subtitle | The Conclusion | The Beginning
+2 | This father of Naga Chaitanya is a longtime host of "Bigg Boss" in Telugu | Nagarjuna | - | Akkineni Nagarjuna; Nagarjuna Akkineni
+2 | This Bollywood star plays Sita in "RRR" | Alia Bhatt | -
+2 | In English, the title "RRR" stands for "Rise," this word and "Revolt" | Roar | -
+2 | Pawan Kalyan plays a gangster named Ojas Gambheera in this 2025 film | They Call Him OG | - | OG; Call Him OG
+2 | Jr. NTR plays both a father and his son in this 2024 film set along the coast | Devara: Part 1 | Devadasu; Devadas | Devara; Devara 1
+3 | Before he was chief minister of Andhra Pradesh, he was famous for playing Krishna on screen | N. T. Rama Rao | Jr. NTR; Junior NTR; S. V. Ranga Rao; Ranga Rao; N. T. Rama Rao Jr. | NTR; Rama Rao; Senior NTR; Sr NTR; Nandamuri Taraka Rama Rao
+3 | This comedian holds a Guinness World Record for his number of screen credits | Brahmanandam | -
+3 | Nagarjuna plays a college student who takes on a gang in this 1989 film | Siva | - | Shiva
+3 | He made his directing debut with "Siva" and later made "Satya" | Ram Gopal Varma | - | RGV
+3 | Keerthy Suresh won a National Film Award for playing Savitri in this 2018 film | Mahanati | -
+3 | Mahesh Babu adopts a village in this 2015 film | Srimanthudu | - | Srimantudu
+3 | Ram Charan's character in "Rangasthalam" has trouble with this sense | Hearing | - | Sound; Hear
+3 | He directed "Arya," "Rangasthalam" and the "Pushpa" films | Sukumar | -
+3 | Known for his dialogue, he directed "Athadu" and "Ala Vaikunthapurramuloo" | Trivikram Srinivas | - | Trivikram
+3 | This composer of "Pushpa" goes by three initials | Devi Sri Prasad | - | DSP
+3 | Three generations of the Akkineni family act together in this 2014 film | Manam | -
+3 | This 2007 Sekhar Kammula film follows eight friends through engineering college | Happy Days | -
+3 | She plays the outspoken Bhanumathi in "Fidaa" | Sai Pallavi | -
+3 | Dulquer Salmaan plays an orphaned soldier who gets love letters from a stranger in this 2022 film | Sita Ramam | - | Seeta Ramam; Seetha Ramam; Sitaramam
+3 | Dulquer Salmaan plays a cash-strapped bank cashier in this 2024 film | Lucky Baskhar | - | Lucky Bhaskar; Lucky Baskar
+3 | Known as Mass Maharaja, he stars in "Kick" and "Vikramarkudu" | Ravi Teja | -
+3 | This son of N. T. Rama Rao stars in "Akhanda" and hosted the talk show "Unstoppable" | Nandamuri Balakrishna | - | Balakrishna; Balayya; NBK
+3 | Rama Naidu's son and Rana Daggubati's uncle, this star goes by "Victory" | Venkatesh | - | Venky; Daggubati Venkatesh; Venkatesh Daggubati; Victory Venkatesh
+3 | In 2017, this became the first Indian film to earn over 1,000 crore rupees | Baahubali 2: The Conclusion | Baahubali: The Beginning | Baahubali 2; Bahubali 2; Baahubali the Conclusion; Baahubali; Bahubali
+3 | Ram Charan is reborn 400 years after dying for a princess in this 2009 Rajamouli film | Magadheera | - | Magadhira
+3 | The "Naatu Naatu" dance was filmed outside the presidential palace of this country | Ukraine | -
+4 | An aging classical singer defends his music in this 1980 K. Viswanath film | Sankarabharanam | - | Shankarabharanam
+4 | He directed "Sankarabharanam," "Sagara Sangamam" and "Swathi Muthyam" | K. Viswanath | - | Viswanath; Vishwanath; K. Vishwanath; Kasinadhuni Viswanath
+4 | Kamal Haasan plays a gifted classical dancer who turns to alcohol in this 1983 film | Sagara Sangamam | - | Sagarasangamam
+4 | S. V. Ranga Rao plays the giant Ghatotkacha in this 1957 classic | Mayabazar | - | Maya Bazaar; Mayabazaar
+4 | She plays the goddess Indraja in "Jagadeka Veerudu Athiloka Sundari" | Sridevi | -
+4 | This 1989 love story with Nagarjuna is the only film Mani Ratnam has directed in Telugu | Geethanjali | - | Gitanjali; Geetanjali
+4 | Balakrishna rides a time machine in this 1991 film | Aditya 369 | - | Aditya
+4 | Genelia plays the cheerful Hasini in this 2006 film about a son with a controlling father | Bommarillu | - | Bommarilu
+4 | Venkatesh and Mahesh Babu play brothers in this 2013 family film | Seethamma Vakitlo Sirimalle Chettu | - | SVSC; Seethamma Vakitlo; Sitamma Vakitlo Sirimalle Chettu
+4 | Adivi Sesh plays a hero of the 2008 Mumbai attacks in this 2022 film | Major | -
+4 | He directed "Mahanati" and "Kalki 2898 AD" | Nag Ashwin | - | Ashwin
+4 | He directed "Arjun Reddy" and the 2023 Hindi hit "Animal" | Sandeep Reddy Vanga | - | Vanga; Sandeep Vanga; Sandeep Reddy
+4 | This lyricist shared the Oscar for "Naatu Naatu" | Chandrabose | - | Kanukuntla Subhash Chandrabose; Chandra Bose
+4 | Rajamouli's father, he wrote the stories for "Baahubali" and "Bajrangi Bhaijaan" | V. Vijayendra Prasad | - | Vijayendra Prasad; K. V. Vijayendra Prasad
+4 | A man is safe from his enemies only while he's inside their house in this 2010 Rajamouli comedy | Maryada Ramanna | - | Maryada Ramana
+4 | Akshay Kumar's "Rowdy Rathore" is a Hindi remake of this 2006 Rajamouli film | Vikramarkudu | -
+4 | Akkineni Nageswara Rao plays a heartbroken drinker in this 1953 film based on a Bengali novel | Devadasu | Devara | Devdas; Devadas
+4 | This father of Mahesh Babu acted in more than 350 films | Krishna | - | Superstar Krishna; Ghattamaneni Krishna
+4 | Vijay Deverakonda and Ritu Varma go into the food truck business in this 2016 film | Pelli Choopulu | - | Pellichoopulu; Pelli Chupulu
+4 | A grandfather's death brings a feuding Telangana family back together in this 2023 film | Balagam | -
+4 | Anushka Shetty plays this Kakatiya queen in a 2015 film | Rudhramadevi | - | Rudramadevi; Rudrama Devi; Rudhrama Devi; Rudrama
+4 | She starred in "Ammoru" and died in a plane crash in 2004 | Soundarya | - | Soundharya
+5 | This 2001 college film with Jr. NTR was the first one Rajamouli directed | Student No. 1 | - | Student Number 1; Student 1
+5 | College students play rugby against a gangster for their campus ground in this 2004 Rajamouli film | Sye | - | Sai; Saye
+5 | Andhra Pradesh's state film awards were named after this sacred bull | Nandi | - | Nandi Award; Nandi Awards
+5 | Love stories unfold in one Visakhapatnam neighborhood in this 2018 film with a cast of mostly non-actors | C/o Kancharapalem | - | Care of Kancharapalem; Kancharapalem
+5 | In 1974, the actor Krishna played this freedom fighter, the one Ram Charan later played in "RRR" | Alluri Sitarama Raju | - | Alluri Seetharama Raju; Sitarama Raju; Alluri
+5 | A cable operator played by Allu Arjun is one of five strangers whose lives cross in this 2010 film | Vedam | -
+5 | In 1986, this Kamal Haasan film became the first Telugu film India sent to the Oscars | Swathi Muthyam | - | Swati Mutyam; Swathi Mutyam
+5 | This man directed the time travel film "Aditya 369" and the silent comedy "Pushpaka Vimana" | Singeetam Srinivasa Rao | - | Singeetam; Singeetham Srinivasa Rao
+5 | This language was invented for the Kalakeya tribe in "Baahubali" | Kiliki | Kalki | Kilikili; Kilikki
+5 | He choreographed "Naatu Naatu" | Prem Rakshith | - | Rakshith
+5 | Keeravani's son, he sang "Naatu Naatu" with Rahul Sipligunj | Kaala Bhairava | - | Kala Bhairava; Bhairava
+5 | Allu Arjun's grandfather, he was one of Telugu cinema's best-loved comedians | Allu Ramalingaiah | - | Ramalingaiah; Ramalingayya; Allu Ramalingayya
+5 | Siddharth has to grow more grain than a farmer to marry his sister in this 2005 film | Nuvvostanante Nenoddantana | - | NVNV; Nuvvostanante; Nuvvu Vastanante Nenu Vaddantana; Nuvvosthanante Nenoddantana
+5 | Chiranjeevi returned to leading roles in this 2017 remake of the Tamil film "Kaththi" | Khaidi No. 150 | - | Khaidi Number 150; Khaidi 150
+5 | Balakrishna's 100th film is about this king of the Satavahana dynasty | Gautamiputra Satakarni | - | Satakarni; Gowthamiputra Satakarni
+5 | Four friends try to make a short film in Goa in this 2018 comedy by Tharun Bhascker | Ee Nagaraniki Emaindi | - | ENE; Ee Nagaraniki Emayindi
+5 | She won a National Film Award for playing a tough police officer in "Karthavyam" | Vijayashanti | - | Vijayashanthi; Vijaya Shanti
+5 | In "Agent Sai Srinivasa Athreya," the detective has his office in this Andhra Pradesh city | Nellore | -
+5 | A young man from near Guntur dreams of opening a hotel famous for its chutney in this 2020 film | Middle Class Melodies | -
+D | He's known as the father of Telugu cinema, and a state award is named after him | Raghupathi Venkaiah Naidu | - | Raghupathi Venkaiah; Venkaiah Naidu; Raghupathi Venkayya; Raghupathi
+D | It was the first Telugu film with sound | Bhakta Prahlada | - | Bhaktha Prahlada; Prahlada; Bhakta Prahladha
+D | N. T. Rama Rao directed this 1977 epic and played Karna, Duryodhana and Krishna in it | Daana Veera Soora Karna | - | DVSK; Dana Veera Sura Karna; Daana Veera Sura Karna
+D | A gardener's son faces a sorcerer to win a princess in this 1951 fantasy | Pathala Bhairavi | - | Patala Bhairavi
+D | This director of "Mutyala Muggu" was also a famous cartoonist and illustrator | Bapu | - | Baapu; Sattiraju Lakshminarayana
+D | This singer with a Guinness World Record for studio recordings sang in Telugu films for decades | P. Susheela | - | Susheela; Pulapaka Susheela; Suseela; P. Suseela
+D | This founder of Suresh Productions set a Guinness World Record for the most films produced by one person | D. Ramanaidu | - | Rama Naidu; D. Rama Naidu; Daggubati Ramanaidu; Ramanaidu
+D | Arjuna spends a year disguised as a dance teacher in this 1963 film with N. T. Rama Rao | Nartanasala | - | Narthanasala
+D | Two jobless strangers pose as a married couple to get teaching jobs in this 1955 comedy | Missamma | - | Missiamma
+D | This 1979 film about the peasant uprising against the Nizam's landlords marked Goutam Ghose's debut | Maa Bhoomi | - | Ma Bhoomi; Maa Bhumi; Mabhoomi
+D | This lyricist took his stage name from a 1986 K. Viswanath film he wrote the songs for | Sirivennela Seetharama Sastry | - | Sirivennela; Sirivennela Sitarama Sastry; Seetharama Sastry; Sitarama Sastri; Sirivennela Sitaramasastri
+D | He played Ghatotkacha in "Mayabazar" and won an acting award in Jakarta for "Nartanasala" | S. V. Ranga Rao | N. T. Rama Rao; Rama Rao | Ranga Rao; SVR; S V Rangarao; Rangarao
+
 # Binge-Worthy TV
 1 | Six pals hang out at a coffee shop called Central Perk in this sitcom | Friends | Seinfeld; How I Met Your Mother; Cheers
 1 | A chemistry teacher named Walter White starts cooking meth in this drama | Breaking Bad | Ozark; Weeds; Dexter
@@ -1084,6 +1315,254 @@ D | Portugal's dictator fell in this peaceful 1974 revolution, named after a flo
 D | This Berber traveler left Morocco in 1325 and covered about 73,000 miles | Ibn Battuta | - | Battuta
 D | This naval battle in 480 BC saw the Greeks trap the Persian fleet in a narrow strait | Salamis | Marathon; Thermopylae | Battle of Salamis
 D | The Peace of Augsburg, the Diet of Worms and Martin Luther all belong to this movement | Reformation | - | Protestant Reformation
+
+# US History
+1 | The Pilgrims settled at this Massachusetts spot, known for its rock | Plymouth | - | Plymouth Rock; Plymouth Colony
+1 | He was president during the Civil War | Abraham Lincoln | - | Lincoln; Abe Lincoln
+1 | Angry colonists dumped tea into this city's harbor in 1773 | Boston | -
+1 | There were this many original colonies | 13 | -
+1 | This cracked bell hangs in Philadelphia | Liberty Bell | -
+1 | The Declaration of Independence was adopted on this date in 1776 | July 4 | - | July Fourth; 4th of July; Fourth of July; 4 July; July 4 1776
+1 | The American flag has this many stars | 50 | -
+1 | After Rosa Parks was arrested, Black residents of Montgomery stopped riding these | Buses | - | Bus; City buses
+1 | Eleven southern states left the Union and formed this | Confederacy | - | Confederates; Confederate States; Confederate; The Confederate States of America
+1 | The September 11 attacks brought down the twin towers of this New York complex | World Trade Center | - | WTC; Trade Center
+1 | The United States bought Alaska from this country | Russia | - | Russian Empire
+1 | Banks failed and millions lost their jobs in this slump of the 1930s | Great Depression | - | Depression
+1 | The United States declared independence in this year | 1776 | -
+1 | His face is on the one-dollar bill | George Washington | - | Washington
+1 | The North and the South fought this war from 1861 to 1865 | Civil War | - | American Civil War
+1 | The 13 colonies won their freedom from Britain in this war | Revolutionary War | - | American Revolution; Revolution; American Revolutionary War; War of Independence; Revolutionary
+1 | Union soldiers in the Civil War wore blue, and Confederate soldiers wore this color | Gray | - | Grey
+1 | American colonists used this nickname for British soldiers, after the color of their uniforms | Redcoats | - | Red coats; Redcoat; Lobsterbacks
+1 | In a famous made-up story, young George Washington chops down this kind of tree | Cherry | - | Cherry tree
+1 | In 1959, these islands became the 50th state | Hawaii | Alaska | Hawaiian Islands
+2 | This president designed his own home, Monticello, and founded the University of Virginia | Thomas Jefferson | - | Jefferson
+2 | After guiding people along the Underground Railroad, she became a scout and spy for the Union army | Harriet Tubman | Truman | Tubman
+2 | This midnight rider was a Boston silversmith by trade | Paul Revere | - | Revere
+2 | In 1932, she became the first woman to fly solo across the Atlantic | Amelia Earhart | - | Earhart; Airhart
+2 | The Louisiana Purchase was a deal with this country | France | -
+2 | The first permanent English settlement in America was this Virginia colony | Jamestown | -
+2 | These two men led an expedition to the Pacific from 1804 to 1806 | Lewis and Clark | - | Meriwether Lewis and William Clark; Clark and Lewis
+2 | He commanded the Union armies and later became president | Ulysses S. Grant | - | Grant; Ulysses Grant
+2 | He was the Confederacy's most famous general | Robert E. Lee | - | Lee; Robert Lee; General Lee
+2 | This actor shot Abraham Lincoln | John Wilkes Booth | - | Booth; John Booth; Wilkes Booth
+2 | "Four score and seven years ago" are the first words of this speech | Gettysburg Address | - | Gettysburg
+2 | Nineteen people were hanged after trials for this in Salem in the 1690s | Witchcraft | - | Witches; Being witches; Being a witch; Witch
+2 | His signature is the biggest on the Declaration of Independence | John Hancock | - | Hancock
+2 | He was the first secretary of the treasury, and a hit musical tells his story | Alexander Hamilton | - | Hamilton
+2 | He killed Alexander Hamilton in a duel | Aaron Burr | - | Burr
+2 | He shot President Kennedy, according to the official investigation | Lee Harvey Oswald | - | Oswald; Lee Oswald
+2 | In 1927, he became the first person to fly solo across the Atlantic without stopping | Charles Lindbergh | - | Lindbergh; Lindberg
+2 | Daughter of Chief Powhatan, she's said to have saved John Smith's life | Pocahontas | - | Matoaka
+2 | Along with Elizabeth Cady Stanton, she led the fight for women's right to vote and was later put on a dollar coin | Susan B. Anthony | - | Anthony; Susan Anthony
+2 | Pioneers in covered wagons followed this 2,000-mile trail to the Northwest | Oregon Trail | - | Oregon
+2 | This Chicago gangster went to prison for not paying his taxes | Al Capone | - | Capone; Scarface; Alphonse Capone
+2 | This war, fought until 1975, is remembered on a black granite wall in Washington | Vietnam War | - | Vietnam
+2 | This 2005 hurricane flooded New Orleans | Katrina | - | Hurricane Katrina
+2 | British troops set this presidential home on fire in 1814 | White House | -
+3 | Named for a year, it's the nickname of the people who joined the California gold rush | Forty-niners | - | 49ers; 49er; Niners; Forty niner
+3 | In 1863, this order from Lincoln declared slaves in the rebel states free | Emancipation Proclamation | - | Emancipation
+3 | Lincoln was shot while watching a play in this theater | Ford's Theatre | - | Ford's Theater; Ford's; Ford; Ford Theatre
+3 | Thousands of Cherokee died on this forced march west in the 1830s | Trail of Tears | -
+3 | This general and president was nicknamed Old Hickory | Andrew Jackson | Andrew Johnson; Stonewall Jackson; Johnson | Jackson
+3 | From 1920 to 1933, this era made alcohol illegal | Prohibition | - | Prohibition era
+3 | It was FDR's plan to pull the country out of the Depression | New Deal | -
+3 | She was the star sharpshooter of Buffalo Bill's Wild West show | Annie Oakley | - | Oakley
+3 | This secret World War II project built the atomic bomb | Manhattan Project | - | Manhattan
+3 | He made the decision to drop the atomic bomb on Japan | Harry Truman | Trump; Tubman | Truman; Harry S. Truman
+3 | He commanded the D-Day landings and later became president | Dwight Eisenhower | - | Eisenhower; Ike; Dwight D. Eisenhower; Eisenhauer
+3 | With a flexed arm and a red bandana, she stood for women working in World War II factories | Rosie the Riveter | - | Rosie
+3 | The world came close to nuclear war during this 13-day standoff in 1962 | Cuban Missile Crisis | - | Missile Crisis; Cuban Crisis
+3 | This 1954 ruling said separate schools for Black and white children were unconstitutional | Brown v. Board of Education | - | Brown vs Board of Education; Brown v Board; Brown; Brown vs Board; Brown versus Board of Education
+3 | "Give me liberty or give me death!" is this Virginian's famous line | Patrick Henry | - | Henry
+3 | Washington's army spent a brutal winter at this Pennsylvania camp in 1777 | Valley Forge | -
+3 | This Virginian is called the father of the Constitution | James Madison | - | Madison
+3 | He wrote the words to "The Star-Spangled Banner" | Francis Scott Key | - | Key; Francis Key; Scott Key
+3 | Harriet Beecher Stowe's novel turned many Northerners against slavery | Uncle Tom's Cabin | -
+3 | This showman's Wild West show brought cowboys and sharpshooters to audiences around the world | Buffalo Bill | - | William Cody; Buffalo Bill Cody; Cody
+3 | This Union general burned his way across Georgia to the sea | William Tecumseh Sherman | - | Sherman; William Sherman; William T. Sherman
+3 | New York used to have this Dutch name | New Amsterdam | - | Nieuw Amsterdam; Amsterdam
+3 | He was the first and only president of the Confederacy | Jefferson Davis | - | Davis; Jeff Davis
+4 | Martin Luther King Jr. was assassinated in this city in 1968 | Memphis | -
+4 | The first shots of the Civil War were fired at this fort in South Carolina | Fort Sumter | Sumner | Sumter; Ft Sumter
+4 | Robert E. Lee surrendered to Grant in this Virginia village | Appomattox Court House | - | Appomattox; Appomattox Courthouse; Appomatox
+4 | This constitutional amendment ended slavery | 13th Amendment | Eleventh Amendment; Twelfth Amendment; Fourteenth Amendment; Fifteenth Amendment; Sixteenth Amendment; Seventeenth Amendment; Eighteenth Amendment; Nineteenth Amendment; Eleventh; Twelfth; Fourteenth; Fifteenth; Sixteenth; Seventeenth; Eighteenth; Nineteenth | 13th; Thirteenth; Thirteenth Amendment; Amendment 13
+4 | His pamphlet "Common Sense" argued for independence | Thomas Paine | Palin | Paine; Pain
+4 | Cornwallis surrendered at this Virginia town in 1781 | Yorktown | -
+4 | This French nobleman was only 19 when he became a general in Washington's army | Marquis de Lafayette | - | Lafayette; La Fayette; Marquis de La Fayette
+4 | This 1765 law made colonists pay tax on newspapers and legal papers | Stamp Act | - | Stamp
+4 | Settlers on this North Carolina island vanished, leaving the word "Croatoan" behind | Roanoke | - | Roanoke Island; Roanoke Colony
+4 | Before the Constitution, this document set up the national government | Articles of Confederation | - | Articles
+4 | It was the belief that the nation was meant to stretch all the way to the Pacific | Manifest Destiny | -
+4 | This secretary of state's purchase of Alaska was mocked as a "folly" | William Seward | - | Seward; William H. Seward
+4 | This abolitionist raided the armory at Harpers Ferry in 1859 | John Brown | - | Brown
+4 | In 1857, the Supreme Court ruled that this enslaved man couldn't sue for his freedom | Dred Scott | - | Scott
+4 | The Spanish-American War followed the explosion of this U.S. battleship in Havana harbor | USS Maine | - | Maine
+4 | Theodore Roosevelt led this volunteer cavalry in Cuba | Rough Riders | - | Rough Rider
+4 | George Custer's "last stand" was at this 1876 battle | Little Bighorn | - | Little Big Horn; Battle of the Little Bighorn; Bighorn
+4 | His novel "The Jungle" exposed Chicago's filthy meatpacking plants | Upton Sinclair | Sinclair Lewis | Sinclair
+4 | A Tennessee teacher was put on trial in 1925 for teaching this | Evolution | Revolution | Darwinism; Theory of evolution
+4 | This Wisconsin senator claimed that Communists had filled the government in the 1950s | Joseph McCarthy | Eugene McCarthy; McCartney | McCarthy; Joe McCarthy; Macarthy
+4 | The plane that dropped the atomic bomb on Hiroshima had this name | Enola Gay | Bockscar
+4 | These Black pilots of World War II trained in Alabama | Tuskegee Airmen | - | Tuskegee; Red Tails
+4 | Federal troops escorted nine Black students into a high school in this Arkansas city in 1957 | Little Rock | -
+4 | This policy of 1823 told Europe to stay out of the Americas | Monroe Doctrine | - | Monroe
+4 | This Pennsylvania power plant had a partial meltdown in 1979 | Three Mile Island | -
+5 | He is remembered as the first person killed in the Boston Massacre | Crispus Attucks | - | Attucks; Atticus
+5 | Massachusetts farmers in debt rose up in this 1786 rebellion | Shays' Rebellion | Whiskey Rebellion | Shays; Shays's Rebellion; Daniel Shays
+5 | This New York town hosted a landmark women's rights convention in 1848 | Seneca Falls | - | Seneca
+5 | It's the bloodiest single day in American history, fought in Maryland in 1862 | Antietam | - | Battle of Antietam; Sharpsburg
+5 | In 1856, a congressman beat this antislavery senator with a cane on the Senate floor | Charles Sumner | Sumter | Sumner
+5 | This president was shot in Buffalo, New York, in 1901 | William McKinley | - | McKinley
+5 | This president was shot at a Washington train station in 1881 | James Garfield | - | Garfield
+5 | This 1862 law gave settlers 160 acres if they would live on the land | Homestead Act | - | Homestead; Homestead Acts
+5 | She gave the speech remembered as "Ain't I a Woman?" | Sojourner Truth | - | Truth
+5 | This president, a man of few words, was nicknamed "Silent Cal" | Calvin Coolidge | - | Coolidge
+5 | In 1960, four Black students sat down at a Woolworth's lunch counter in this North Carolina city | Greensboro | - | Greensborough
+5 | The 1964 resolution that widened the Vietnam War was named after this gulf | Gulf of Tonkin | - | Tonkin; Tonkin Gulf
+5 | Daniel Ellsberg leaked these secret papers about the Vietnam War in 1971 | Pentagon Papers | - | Pentagon
+5 | U.S. troops killed hundreds of Lakota people at this South Dakota creek in 1890 | Wounded Knee | -
+5 | This couple was executed in 1953 for spying for the Soviet Union | Julius and Ethel Rosenberg | - | Rosenberg; The Rosenbergs; Ethel and Julius Rosenberg
+5 | This 1777 American victory in New York convinced France to join the war | Saratoga | - | Battle of Saratoga; Battles of Saratoga
+5 | This captured American spy is said to have regretted having "but one life to lose for my country" | Nathan Hale | - | Hale
+5 | This Mexican general led the attack on the Alamo | Santa Anna | - | Antonio López de Santa Anna; Santa Ana; General Santa Anna
+5 | The golden spike that finished the first transcontinental railroad was driven in this territory, now a state | Utah | - | Utah Territory; Promontory; Promontory Summit
+D | The United States bought parts of Arizona and New Mexico from Mexico in this 1853 deal | Gadsden Purchase | - | Gadsden; Gadsen Purchase
+D | Germany secretly offered Mexico a deal against the United States in this 1917 telegram | Zimmermann telegram | - | Zimmermann; Zimmerman telegram; Zimmerman; Zimmermann note
+D | A 1911 fire at this New York factory killed 146 garment workers | Triangle Shirtwaist Factory | - | Triangle Shirtwaist; Triangle; Triangle Waist Company; Triangle factory
+D | The 1848 treaty that ended the Mexican-American War was named after this place | Guadalupe Hidalgo | - | Treaty of Guadalupe Hidalgo; Guadalupe
+D | Her exposé of Standard Oil helped break up Rockefeller's company | Ida Tarbell | Ida B. Wells | Tarbell
+D | This journalist, born into slavery, led a campaign against lynching in the 1890s | Ida B. Wells | Ida Tarbell | Wells; Ida Wells; Ida B. Wells-Barnett
+D | In 1942, thousands of American and Filipino prisoners died on this forced march | Bataan Death March | - | Bataan; Bataan March
+D | Grant's capture of this Mississippi River city in July 1863 split the Confederacy in two | Vicksburg | - | Siege of Vicksburg
+D | He helped organize the 1963 March on Washington and taught Martin Luther King Jr. about nonviolence | Bayard Rustin | - | Rustin
+D | This director of the New Netherland colony is said to have bought Manhattan in 1626 | Peter Minuit | Peter Stuyvesant | Minuit
+D | This 1794 uprising in Pennsylvania was over a tax on liquor | Whiskey Rebellion | Shays' Rebellion | Whisky Rebellion; Whiskey; Whiskey Insurrection
+D | This Nez Perce leader said, "I will fight no more forever" | Chief Joseph | - | Joseph
+D | He was the lawyer for the Army who asked Joseph McCarthy, "Have you no sense of decency?" | Joseph Welch | Wells | Welch; Joseph N. Welch; Welsh
+D | This pirate helped Andrew Jackson defend New Orleans in 1815 | Jean Lafitte | - | Lafitte; Laffite
+
+# US Politics
+1 | The Senate and the House of Representatives make up this | Congress | - | U.S. Congress; United States Congress
+1 | The president's plane uses this call sign | Air Force One | -
+1 | A U.S. president's term lasts this many years | 4 | -
+1 | A donkey is the symbol of this party | Democratic Party | - | Democrats; Democratic; Democrat
+1 | An elephant is the symbol of this party | Republican Party | - | Republicans; Republican; GOP; Grand Old Party
+1 | The U.S. Senate has this many members | 100 | -
+1 | The president works in this rounded room of the White House | Oval Office | - | Oval
+1 | This person takes over if the president dies in office | Vice president | - | VP
+1 | It's the highest court in the country | Supreme Court | SOTU | U.S. Supreme Court; SCOTUS
+1 | This four-letter word means the president has rejected a bill | Veto | -
+1 | You have to be at least this old to vote in a presidential election | 18 | -
+1 | The president's wife traditionally goes by this title | First lady | -
+1 | Voters in each state elect one of these to lead the state's government | Governor | -
+1 | This official is elected to run a city | Mayor | -
+1 | Americans vote for president in this month | November | -
+1 | Congress meets in this domed building | Capitol | - | U.S. Capitol; The Capitol Building; United States Capitol; Capitol Hill
+1 | It's the big speech the president gives to Congress, usually early in the year | State of the Union | - | State of the Union Address; SOTU
+1 | "Yes We Can" was a slogan of his 2008 campaign for president | Barack Obama | - | Obama
+1 | "Make America Great Again" was the slogan of his 2016 campaign for president | Donald Trump | - | Trump
+1 | This agency collects federal income taxes | IRS | - | Internal Revenue Service
+1 | On modern election maps, this color marks the states won by Republicans | Red | -
+2 | A candidate needs this many electoral votes to become president | 270 | -
+2 | Instead of the popular vote, this system decides who becomes president | Electoral College | - | Electoral
+2 | You must be at least this old to be president | 35 | -
+2 | A U.S. senator's term lasts this many years | 6 | -
+2 | This leader of the House is next in line for the presidency after the vice president | Speaker of the House | - | Speaker; House Speaker
+2 | The heads of the executive departments, such as State and Treasury, make up this group | Cabinet | - | The president's cabinet
+2 | This amendment protects freedom of speech and religion | First Amendment | Second Amendment; Third Amendment; Fourth Amendment; Fifth Amendment; Sixth Amendment; Seventh Amendment; Eighth Amendment; Ninth Amendment; Tenth Amendment; Second; Third; Fourth; Fifth; Sixth; Seventh; Eighth; Ninth; Tenth | First; 1st Amendment; 1st; Amendment 1
+2 | This amendment is about the right to keep and bear arms | Second Amendment | First Amendment; Third Amendment; Fourth Amendment; Fifth Amendment; Sixth Amendment; Seventh Amendment; Eighth Amendment; Ninth Amendment; Tenth Amendment; First; Third; Fourth; Fifth; Sixth; Seventh; Eighth; Ninth; Tenth | Second; 2nd Amendment; 2nd; Amendment 2
+2 | Senators use this tactic, sometimes a very long speech, to hold up a vote | Filibuster | - | Filibustering
+2 | This Maryland mountain retreat is where presidents go to get away | Camp David | -
+2 | He was a Hollywood actor, then governor of California, then president | Ronald Reagan | - | Reagan
+2 | He was Barack Obama's vice president | Joe Biden | - | Biden
+2 | She won the popular vote in 2016 but lost the election | Hillary Clinton | Bill Clinton | Hillary; Clinton; Hillary Rodham Clinton; Hilary Clinton
+2 | Candidates spend the most time in these states, which could go to either party | Swing states | - | Swing; Battleground states; Battleground; Purple states; Swing state; Purple
+2 | He was president on September 11, 2001 | George W. Bush | George H. W. Bush; George Bush Sr; Bush Sr | Bush; George Bush; W; Dubya
+2 | He lost the 2000 election and later made "An Inconvenient Truth" | Al Gore | - | Gore
+2 | A break-in at this Washington office complex brought down Richard Nixon | Watergate | -
+2 | This Georgia peanut farmer became president in 1977 | Jimmy Carter | - | Carter
+2 | Fans called this Supreme Court justice "The Notorious R.B.G." | Ruth Bader Ginsburg | - | Ginsburg; RBG; Ruth Bader Ginsberg; Ginsberg
+2 | This 1973 Supreme Court ruling on abortion was overturned in 2022 | Roe v. Wade | - | Roe vs Wade; Roe versus Wade; Roe
+2 | This part of Congress votes on whether to confirm Supreme Court justices | Senate | House of Representatives | The U.S. Senate
+3 | This former pro wrestler was elected governor of Minnesota in 1998 | Jesse Ventura | - | Ventura
+3 | The Republican Party is also called the GOP, short for this | Grand Old Party | -
+3 | This state's caucuses kicked off the presidential race for decades | Iowa | Ohio; Idaho
+3 | By its own law, this state must hold the first presidential primary | New Hampshire | New Jersey; Vermont
+3 | It's the drawing of voting districts to favor one side | Gerrymandering | - | Gerrymander; Jerrymandering
+3 | In 1997, she became the first woman to be secretary of state | Madeleine Albright | - | Albright
+3 | In 2007, she became the first woman to be speaker of the House | Nancy Pelosi | - | Pelosi
+3 | This Alaska governor was John McCain's running mate in 2008 | Sarah Palin | Paine | Palin
+3 | This Arizona senator spent more than five years as a prisoner of war in Vietnam | John McCain | - | McCain; MacCain
+3 | He was governor of Massachusetts, a presidential nominee and a senator from Utah | Mitt Romney | - | Romney
+3 | This Texas billionaire won almost 19 percent of the vote as an independent in 1992 | Ross Perot | - | Perot
+3 | He was the first Black justice on the Supreme Court | Thurgood Marshall | - | Marshall
+3 | In 2009, she became the first Hispanic justice on the Supreme Court | Sonia Sotomayor | - | Sotomayor; Sotomayer
+3 | In 2022, she became the first Black woman on the Supreme Court | Ketanji Brown Jackson | - | Jackson; Brown Jackson; KBJ; Ketanji Jackson
+3 | In a presidential election, this many electoral votes are up for grabs in all | 538 | -
+3 | It's the day in the primaries when the most states vote at once | Super Tuesday | -
+3 | This animal nickname describes a leader who's about to leave office | Lame duck | - | Duck
+3 | A vice president can vote in the Senate only to break one of these | Tie | - | Ties; Tie vote; Tied vote
+3 | It takes this fraction of both chambers of Congress to override a veto | Two-thirds | Three-fourths; Three-fifths; 3/4; 3/5 | 2/3; 66 percent
+3 | This vice president accidentally shot a friend during a 2006 quail hunt | Dick Cheney | - | Cheney; Cheny
+3 | Presidents are inaugurated on this date in January | January 20 | - | Jan 20; 20; Twentieth
+3 | Presidents use this kind of order to direct the government without a vote in Congress | Executive order | - | Executive
+4 | He was never elected president or vice president, but he held both jobs | Gerald Ford | - | Ford
+4 | He was the first president to be impeached | Andrew Johnson | Lyndon Johnson; Andrew Jackson; Jackson | Johnson
+4 | "Marbury v. Madison" gave the courts this power to strike down laws | Judicial review | -
+4 | The Constitution has this many amendments | 27 | -
+4 | It takes this many senators to end a filibuster on most bills | 60 | -
+4 | It's the only state with a one-house legislature | Nebraska | Nevada
+4 | Along with Nebraska, this state can split its electoral votes | Maine | -
+4 | Before Donald Trump, he was the only president to win two terms that weren't back to back | Grover Cleveland | - | Cleveland
+4 | This Georgia congressman led the 1994 "Contract with America" | Newt Gingrich | - | Gingrich; Newt
+4 | In 1968, she became the first Black woman elected to Congress | Shirley Chisholm | - | Chisholm; Chisolm
+4 | In 1984, she became the first woman on a major party's presidential ticket | Geraldine Ferraro | - | Ferraro
+4 | This New Jersey senator spoke for just over 25 hours straight in 2025, a Senate record | Cory Booker | - | Booker
+4 | This 2010 Supreme Court ruling let corporations and unions spend freely on elections | Citizens United | - | Citizens United v. FEC; Citizens United vs FEC
+4 | The briefcase that lets the president order a nuclear strike has this sporty nickname | Football | - | Nuclear football
+4 | "Read my lips: no new taxes" was his 1988 promise | George H. W. Bush | George W. Bush | George Bush; Bush; George Bush Sr; Bush Sr
+4 | He was Richard Nixon's secretary of state and shared the 1973 Nobel Peace Prize | Henry Kissinger | - | Kissinger
+4 | Woodward's reporting partner on the Watergate story | Carl Bernstein | Leonard Bernstein; Einstein | Bernstein
+4 | Party leaders in Congress count on this person, named after a job in fox hunting, to round up votes | Whip | Whig; Whigs | Party whip; Whips; Majority whip; Minority whip
+4 | It's what the letters PAC stand for | Political action committee | - | Political action committees
+4 | Theodore Roosevelt's 1912 Progressive Party got this animal nickname | Bull Moose | - | Moose; Bull Moose Party
+4 | He ran for president in 2000 as the Green Party's nominee | Ralph Nader | - | Nader
+4 | If the president sits on a bill until Congress goes home, it's this kind of veto | Pocket veto | - | Pocket
+5 | This vice president resigned in 1973 while facing charges over bribes | Spiro Agnew | - | Agnew
+5 | In a 1988 debate, he was told, "Senator, you're no Jack Kennedy" | Dan Quayle | - | Quayle; Quail
+5 | Elected from Montana in 1916, she was the first woman in Congress | Jeannette Rankin | - | Rankin; Jeanette Rankin
+5 | The "Daisy" ad of 1964 was aimed at this Republican candidate | Barry Goldwater | - | Goldwater
+5 | This Democrat lost 49 states to Ronald Reagan in 1984 | Walter Mondale | George McGovern | Mondale
+5 | He was mocked for riding in a tank during his 1988 campaign for president | Michael Dukakis | - | Dukakis
+5 | It's the formal vote to end a filibuster | Cloture | Closure
+5 | This amendment says what happens when a president can't do the job | 25th Amendment | - | 25th; Amendment 25
+5 | This amendment keeps anyone from being elected president more than twice | 22nd Amendment | - | 22nd; Amendment 22
+5 | This Speaker of the House is remembered for the saying "All politics is local" | Tip O'Neill | - | O'Neill; Thomas O'Neill; Oneal; Tip O'Neal
+5 | William Henry Harrison and Zachary Taylor were elected from this party, gone by the 1860s | Whig Party | Whip; Whips | Whigs; Whig
+5 | This Hawaii senator lost his right arm fighting in Italy in World War II | Daniel Inouye | - | Inouye; Inoue
+5 | It's the minimum number of members who must be present for a chamber to do business | Quorum | -
+5 | After the vice president and the speaker, this senator is next in line for the presidency | President pro tempore | - | President pro tem; Pro tem; Pro tempore; President pro tempore of the Senate
+5 | The 1920s Teapot Dome scandal was about secret leases for this resource | Oil | - | Petroleum; Oil reserves
+5 | This segregationist governor of Alabama won five states as a third-party candidate in 1968 | George Wallace | - | Wallace
+5 | In 2005, he became the 17th chief justice of the United States | John Roberts | - | Roberts
+5 | This was Barack Obama's opponent in his 2004 race for the U.S. Senate | Alan Keyes | - | Keyes
+5 | It lets members of Congress send mail with a signature in place of a stamp | Franking | Franklin | Franking privilege; Frank; Franked mail
+D | FDR's labor secretary, she was the first woman in a president's Cabinet | Frances Perkins | - | Perkins
+D | He represented West Virginia for 51 years, longer than anyone else has been a senator | Robert Byrd | - | Byrd; Bird; Robert C. Byrd
+D | In 1870, this Mississippi minister became the first Black U.S. senator | Hiram Revels | - | Revels; Hiram Rhodes Revels
+D | This cartoonist made the elephant the symbol of the Republican Party | Thomas Nast | - | Nast
+D | This Wisconsin city calls itself the birthplace of the Republican Party | Ripon | -
+D | This Clinton strategist came up with "The economy, stupid" | James Carville | - | Carville
+D | This 1939 law limits the political activities of federal employees | Hatch Act | - | The Hatch Act of 1939; Hatch
+D | No Supreme Court justice has served longer than this man, who spent more than 36 years there | William O. Douglas | - | Douglas; William Douglas
+D | This South Dakota senator won only Massachusetts and Washington, D.C., in 1972 | George McGovern | Walter Mondale | McGovern
+D | This clause of the Constitution bars officials from taking gifts from foreign governments | Emoluments Clause | - | Emoluments; Foreign Emoluments Clause; Emolument
+D | This Texas congresswoman gave a famous speech on the Constitution during Nixon's impeachment hearings | Barbara Jordan | - | Jordan
+D | In 1948, a Chicago newspaper wrongly announced that this man had beaten Harry Truman | Thomas Dewey | - | Dewey; Thomas E. Dewey; Tom Dewey
+D | This word for a trade of votes between lawmakers sounds like a lumberjack sport | Logrolling | - | Log rolling
+D | This South Carolina senator spoke against a civil rights bill for more than 24 hours in 1957 | Strom Thurmond | - | Thurmond
 
 # Bookworms
 1 | He's "the boy who lived" and the hero of seven novels set around Hogwarts | Harry Potter | Percy Jackson; Frodo Baggins; Charlie Bucket | harry

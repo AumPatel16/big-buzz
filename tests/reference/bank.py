@@ -151,17 +151,21 @@ _ONES["fourty"] = 40
 _FILLER = re.compile(r"^(what|who|where)( is| are| was| were|s)\b ?")
 
 
+_ORDINALS = {w: i for i, w in enumerate("first second third fourth fifth sixth seventh eighth ninth".split(), 1)}
+
+
 def normalize(text):
     text = unicodedata.normalize("NFKD", str(text)).encode("ascii", "ignore").decode().lower()
     text = text.replace("&", " and ").replace("'", "")
     text = re.sub(r"(?<=\d),(?=\d)", "", text)
     text = re.sub(r"[^a-z0-9]+", " ", text).strip()
     text = _FILLER.sub("", text)
+    text = re.sub(r"\b(\d+)(st|nd|rd|th)\b", r"\1", text)  # "25th" is a number, so "24th" isn't a typo for it
     return " ".join(_numerals([w for w in text.split() if w not in ("the", "a", "an")]))
 
 
 def _numerals(words):
-    """Turns spelled-out numbers into digits: "fifty two" to 52, "nineteen twelve" to 1912."""
+    """Turns spelled-out numbers into digits: "fifty two" to 52, "nineteen twelve" to 1912, "twenty-fifth" to 25."""
     out, total = [], None
     for i, w in enumerate(words):
         if w in _ONES:
@@ -175,6 +179,8 @@ def _numerals(words):
             else:
                 out.append(str(total))
                 total = v
+        elif w in _ORDINALS and total is not None and 20 <= total < 100 and total % 10 == 0:
+            total += _ORDINALS[w]
         elif w in ("hundred", "thousand"):
             total = (total or 1) * (100 if w == "hundred" else 1000)
         elif not (w == "and" and total is not None and i + 1 < len(words) and words[i + 1] in _ONES):

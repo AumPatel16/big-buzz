@@ -97,13 +97,15 @@ class Bank {
 /* ---------- judging typed answers ---------- */
 const ONES = new Map('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' ').map((w, i) => [w, i]));
 'twenty thirty forty fifty sixty seventy eighty ninety'.split(' ').forEach((w, i) => ONES.set(w, 10 * (i + 2))); ONES.set('fourty', 40);
+const ORDINALS = new Map('first second third fourth fifth sixth seventh eighth ninth'.split(' ').map((w, i) => [w, i + 1]));
 
 function normalize(text) {
   text = String(text).normalize('NFKD').replace(/[^\x00-\x7f]/g, '').toLowerCase().replace(/&/g, ' and ').replace(/'/g, '')
-    .replace(/(\d),(?=\d)/g, '$1').replace(/[^a-z0-9]+/g, ' ').trim().replace(/^(what|who|where)( is| are| was| were|s)\b ?/, '');
+    .replace(/(\d),(?=\d)/g, '$1').replace(/[^a-z0-9]+/g, ' ').trim().replace(/^(what|who|where)( is| are| was| were|s)\b ?/, '')
+    .replace(/\b(\d+)(st|nd|rd|th)\b/g, '$1');      // "25th" is a number, so "24th" isn't a typo for it
   return numerals(text.split(/\s+/).filter(w => w && !['the', 'a', 'an'].includes(w))).join(' ');
 }
-/* Turns spelled-out numbers into digits: "fifty two" to 52, "nineteen twelve" to 1912. */
+/* Turns spelled-out numbers into digits: "fifty two" to 52, "nineteen twelve" to 1912, "twenty-fifth" to 25. */
 function numerals(words) {
   const out = []; let total = null;
   words.forEach((w, i) => {
@@ -113,7 +115,8 @@ function numerals(words) {
       else if (total >= 100 || (v < 10 && total >= 20 && total % 10 === 0)) total += v;
       else if (v >= 10) total = total * 100 + v;
       else { out.push(String(total)); total = v; }
-    } else if (w === 'hundred' || w === 'thousand') total = (total || 1) * (w === 'hundred' ? 100 : 1000);
+    } else if (ORDINALS.has(w) && total !== null && total >= 20 && total < 100 && total % 10 === 0) total += ORDINALS.get(w);
+    else if (w === 'hundred' || w === 'thousand') total = (total || 1) * (w === 'hundred' ? 100 : 1000);
     else if (!(w === 'and' && total !== null && i + 1 < words.length && ONES.has(words[i + 1]))) {
       if (total !== null) { out.push(String(total)); total = null; }
       out.push(w);
