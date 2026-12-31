@@ -1273,10 +1273,12 @@ D | This French blue cheese is aged in the caves of Mont Combalou | Roquefort | 
 D | This spice comes from the lacy red covering of the nutmeg seed | Mace | -
 D | Kopi luwak, a very expensive coffee, uses beans that have passed through this animal | Civet | - | palm civet; civet cat; asian palm civet
 D | This mother sauce is made from milk thickened with a butter and flour roux | Béchamel | Hollandaise; Velouté
-D | These crescent-shaped rolls came to Paris from this Austrian capital, where they were called kipferl | Vienna | -
+// was: These crescent-shaped rolls came to Paris from this Austrian capital, where they were called kipferl
+D | The croissant grew out of the kipferl, a crescent-shaped roll brought to Paris from this European capital | Vienna | -
 D | This Sardinian cheese is illegal to sell because it's full of live maggots | Casu marzu | - | Casu martzu
 D | Foie gras is the fattened liver of a duck or this bird | Goose | Chicken; Turkey
-D | This "holy trinity" of Cajun cooking is onion, bell pepper and this | Celery | Carrot; Garlic
+// was: This "holy trinity" of Cajun cooking is onion, bell pepper and this
+D | The "holy trinity" of Cajun cooking is onion, bell pepper and this vegetable | Celery | Carrot; Garlic
 
 # Sports Arena
 1 | A soccer team puts this many players on the field, including the goalkeeper | 11 | 9; 10; 12 | eleven
@@ -2016,7 +2018,8 @@ D | This trickster spider appears in the folktales of Ghana | Anansi | - | Anans
 4 | Geralt of Rivia hunts monsters for money, a job known by this name | Witcher | - | a witcher; the witcher
 4 | Valve runs this giant online store for PC games | Steam | -
 4 | In "Street Fighter," Ryu throws this ball of energy | Hadouken | - | hadoken; fireball; hadoukens
-4 | This hedgehog's two-tailed fox friend has this nickname | Tails | - | Miles Prower
+// was: This hedgehog's two-tailed fox friend has this nickname
+4 | Sonic's best friend, a fox who can fly, goes by this nickname | Tails | - | Miles Prower
 4 | This silent hero of "Half-Life" is a physicist with a crowbar | Gordon Freeman | - | Freeman
 4 | In this 2020 game, Prince Zagreus fights his way out of the underworld again and again | Hades | -
 4 | This cowboy epic by Rockstar stars Arthur Morgan | Red Dead Redemption 2 | - | Red Dead Redemption; Red Dead
@@ -2073,7 +2076,8 @@ D | This 1972 console by Magnavox was the first for the home | Odyssey | - | Mag
 3 | This Austrian painted "The Kiss" with gold leaf | Gustav Klimt | Egon Schiele | Klimt
 3 | This American splattered and dripped paint onto canvases on the floor | Jackson Pollock | - | Pollock
 3 | This technique paints on wet plaster | Fresco | -
-3 | This New York museum is known as MoMA. The M's stand for "museum" and this | Modern | - | Modern art
+// was: This New York museum is known as MoMA. The M's stand for "museum" and this
+3 | In MoMA, the New York museum, the first M stands for "Museum" and the second M stands for this | Modern | - | Modern art
 4 | Clocks melt across a desert landscape in "The Persistence of Memory" by this Spaniard | Salvador Dalí | Pablo Picasso; Joan Miró; Francisco Goya | dali
 4 | Claude Monet was a founder of this art movement | Impressionism | Cubism; Surrealism; Baroque | impressionist
 4 | She painted giant close-ups of flowers and desert skulls in New Mexico | Georgia O'Keeffe | - | O'Keeffe; okeefe; georgia okeefe
@@ -2326,7 +2330,8 @@ D | The study of the origin of names | Onomastics | Etymology
 4 | The Parthenon in Greece was built to honor this goddess | Athena | -
 4 | This civilization built the pyramid city of Chichén Itzá in Mexico | Maya | Aztec | mayans; mayan; mayas
 4 | This castle in Transylvania is sold to tourists as Dracula's | Bran | - | Bran Castle
-4 | This Washington, D.C., memorial wall lists more than 58,000 names from this war | Vietnam | Korean War | Vietnam War
+// was: This Washington, D.C., memorial wall lists more than 58,000 names from this war
+4 | A black wall in Washington, D.C., lists the names of more than 58,000 Americans who died in this war | Vietnam | Korean War | Vietnam War
 4 | This Beijing palace had 24 Ming and Qing emperors | Forbidden City | -
 4 | This Venice bridge is covered and leads to a prison | Bridge of Sighs | Rialto Bridge
 4 | This is Japan's highest mountain | Mount Fuji | - | Fuji
@@ -2350,7 +2355,8 @@ D | The study of the origin of names | Onomastics | Etymology
 5 | This medieval abbey on a rock off Normandy becomes an island at high tide | Mont-Saint-Michel | - | Mont St Michel
 5 | This hilltop fortress is where Jewish rebels held out against Rome | Masada | -
 5 | This Sri Lankan rock fortress has a gateway shaped like a lion's paws | Sigiriya | - | Lion Rock
-5 | This mud-brick Great Mosque stands in this Malian town | Djenné | Timbuktu; Bamako
+// was: This mud-brick Great Mosque stands in this Malian town
+5 | The Great Mosque, a huge building made of mud bricks, stands in this town in Mali | Djenné | Timbuktu; Bamako
 5 | This white castle in Japan is nicknamed the White Heron | Himeji | - | Himeji Castle
 5 | This palace in Lhasa was the winter home of the Dalai Lamas | Potala | - | Potala Palace
 5 | This three-level Roman aqueduct bridge stands in southern France | Pont du Gard | -
