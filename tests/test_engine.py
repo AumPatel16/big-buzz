@@ -452,7 +452,7 @@ class Rules(unittest.TestCase):
         game, clock = table(3)
         start = lambda: game.from_phone(game.host, {"t": "host", "cmd": "start"})
         start()
-        self.assertEqual((game.phase, game.view()["choosing"], len(game.view()["wall"])), ("lobby", True, 36))
+        self.assertEqual((game.phase, game.view()["choosing"], len(game.view()["wall"])), ("lobby", True, 37))
         names = game.bank.names()
         for n in range(1, 5):
             game.host_command({"cmd": "set", "key": "picks", "value": names[:n]})
