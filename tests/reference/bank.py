@@ -165,8 +165,15 @@ _FILLER = re.compile(r"^(what|who|where)( is| are| was| were|s)\b ?")
 _ORDINALS = {w: i for i, w in enumerate("first second third fourth fifth sixth seventh eighth ninth".split(), 1)}
 
 
+def _signs(text):
+    """Math: "−1", "-1" and "negative one" are the same answer, and none of them is 1. "2π" is "2 pi", not 2."""
+    text = re.sub("[\u2212\u2013]", "-", text).replace("π", " pi ")
+    text = re.sub(r"^\s*((?:what|who)(?:'s| is)\s+)?(negative|minus)\s+", "minus ", text, count=1, flags=re.I)
+    return re.sub(r"(^|=|^(?:what|who)(?:'s| is) )\s*-\s*(?=\d|(?:sine?|cos(?:ine)?|tan|sec) ?x?\b|(?:x|e|i|pi)\b)", r"\1 minus ", text, count=1, flags=re.I)
+
+
 def normalize(text):
-    text = unicodedata.normalize("NFKD", str(text)).encode("ascii", "ignore").decode().lower()
+    text = unicodedata.normalize("NFKD", _signs(str(text))).encode("ascii", "ignore").decode().lower()
     text = text.replace("&", " and ").replace("'", "")
     text = re.sub(r"\b(ab|a|b|o) ?([-+])\s*$", lambda m: m[1] + (" minus" if m[2] == "-" else " plus"), text)  # blood types
     text = re.sub(r"(?<=\d),(?=\d)", "", text)
@@ -364,7 +371,7 @@ def is_match(guess, clue):
     for t in targets:
         if t.isdigit():
             # "52 cards" is fine for 52, but not "8 seconds" for 8 minutes. A different number never is.
-            if numbers == [t] and len(words) <= 2 and all(w.isalpha() for w in words) and (
+            if numbers == [t] and "minus" not in words and not re.search(r"\d (pi|x|e|i|over)\b", g) and len(words) <= 2 and all(w.isalpha() for w in words) and (
                     not words or not units or any(_slips(" ".join(words), u) is not None for u in units)):
                 return True
             continue

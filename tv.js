@@ -20,10 +20,16 @@ const Voice = (() => {
     return voices[0];
   }
   const ready = () => on && Sound.on && Sound.ready && !!choose();
+  // Math symbols, in words. A clue that asks for a symbol's name must not say it.
+  const POWERS = { "²": " squared", "³": " cubed", "⁵": " to the fifth", "⁸": " to the eighth", "ⁿ": " to the power of n" };
+  const spoken = (text) => text.replace(/The [∫∂] sign/, "The sign on the screen").replace(", Σ,", "")
+    .replace(/f⁻¹/g, "f to the minus 1").replace(/[²³⁵⁸ⁿ]/g, (p) => POWERS[p]).replace(/\bsin(?= ?(x\b|squared|\())/g, "sine").replace(/\bcos(?= ?(x\b|squared|\())/g, "cosine").replace(/\btan x/g, "tangent x")
+    .replace(/(^| )−(?=[\dx])/g, "$1minus ").replace(/−/g, " minus ").replace(/×/g, " times ").replace(/÷/g, " divided by ").replace(/√/g, "the square root of ").replace(/∫/g, "the integral of ")
+    .replace(/\b(\d|e|x)\/([\dxn])\b/g, "$1 over $2").replace(/′/g, " prime").replace(/([a-z])π/g, "$1 pi").replace(/π/g, "pi").replace(/θ/g, " theta").replace(/σ/g, "sigma").replace(/λ/g, "lambda").replace(/\^x/g, " to the x");
   function say(text, done) {
     if (!ready()) return;
     synth.cancel();
-    current = new SpeechSynthesisUtterance(text.replace(/[“”"]/g, ""));
+    current = new SpeechSynthesisUtterance(spoken(text).replace(/[“”"]/g, ""));
     current.voice = choose();
     current.lang = current.voice.lang;
     current.rate = 1.02;

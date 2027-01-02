@@ -452,7 +452,7 @@ class Rules(unittest.TestCase):
         game, clock = table(3)
         start = lambda: game.from_phone(game.host, {"t": "host", "cmd": "start"})
         start()
-        self.assertEqual((game.phase, game.view()["choosing"], len(game.view()["wall"])), ("lobby", True, 37))
+        self.assertEqual((game.phase, game.view()["choosing"], len(game.view()["wall"])), ("lobby", True, 40))
         names = game.bank.names()
         for n in range(1, 5):
             game.host_command({"cmd": "set", "key": "picks", "value": names[:n]})
@@ -605,6 +605,22 @@ class Drawing(unittest.TestCase):
 
 
 class Judging(unittest.TestCase):
+    def test_signs_and_pi_count(self):
+        c = {"q": "It's i squared", "a": "−1", "accept": [], "wrong": ["1", "i"]}
+        for g in ("-1", "−1", "negative one", "Minus 1", "what is -1", "What's negative one"):
+            self.assertTrue(is_match(g, c), g)
+        for g in ("1", "one", "i"):
+            self.assertFalse(is_match(g, c), g)
+        c = {"q": "Solve for x", "a": "7", "accept": [], "wrong": []}
+        for g in ("7", "x = 7", "seven"):
+            self.assertTrue(is_match(g, c), g)
+        for g in ("-7", "x = -7", "negative seven", "7x", "7 x", "7 pi"):
+            self.assertFalse(is_match(g, c), g)
+        c = {"q": "A full circle in radians", "a": "2 pi", "accept": [], "wrong": ["Pi"]}
+        self.assertTrue(is_match("2π", c))
+        for g in ("2", "π"):
+            self.assertFalse(is_match(g, c), g)
+
     def test_every_clue_accepts_its_answer_and_rejects_the_decoys(self):
         bank = Bank(os.path.join(ROOT, "questions.txt"))
         clues = [c for lv in bank.categories.values() for cs in lv.values() for c in cs] + bank.finals

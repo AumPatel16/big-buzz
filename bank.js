@@ -105,8 +105,13 @@ const ONES = new Map('zero one two three four five six seven eight nine ten elev
 'twenty thirty forty fifty sixty seventy eighty ninety'.split(' ').forEach((w, i) => ONES.set(w, 10 * (i + 2))); ONES.set('fourty', 40);
 const ORDINALS = new Map('first second third fourth fifth sixth seventh eighth ninth'.split(' ').map((w, i) => [w, i + 1]));
 
+/* Math: "−1", "-1" and "negative one" are the same answer, and none of them is 1. "2π" is "2 pi", not 2. */
+function signs(text) {
+  return text.replace(/[\u2212\u2013]/g, '-').replace(/π/g, ' pi ').replace(/^\s*((?:what|who)(?:'s| is)\s+)?(negative|minus)\s+/i, 'minus ')
+    .replace(/(^|=|^(?:what|who)(?:'s| is) )\s*-\s*(?=\d|(?:sine?|cos(?:ine)?|tan|sec) ?x?\b|(?:x|e|i|pi)\b)/i, '$1 minus ');
+}
 function normalize(text) {
-  text = String(text).normalize('NFKD').replace(/[^\x00-\x7f]/g, '').toLowerCase().replace(/&/g, ' and ').replace(/'/g, '')
+  text = signs(String(text)).normalize('NFKD').replace(/[^\x00-\x7f]/g, '').toLowerCase().replace(/&/g, ' and ').replace(/'/g, '')
     .replace(/\b(ab|a|b|o) ?([-+])\s*$/, (_, type, sign) => type + (sign === '-' ? ' minus' : ' plus'))      // blood types
     .replace(/(\d),(?=\d)/g, '$1').replace(/[^a-z0-9]+/g, ' ').trim().replace(/^(what|who|where)( is| are| was| were|s)\b ?/, '')
     .replace(/\b(\d+)(st|nd|rd|th)\b/g, '$1');      // "25th" is a number, so "24th" isn't a typo for it
@@ -218,7 +223,7 @@ function isMatch(guess, c, known = new Set()) {
   for (const t of targets) {
     if (digit(t)) {
       // "52 cards" is fine for 52, but not "8 seconds" for 8 minutes. A different number never is.
-      if (numbers.length === 1 && numbers[0] === t && words.length <= 2 && words.every(w => /^[a-z]+$/.test(w)) && (!words.length || !units.length || units.some(u => slips(words.join(' '), u) !== null))) return true;
+      if (numbers.length === 1 && numbers[0] === t && !words.includes('minus') && !/\d (pi|x|e|i|over)\b/.test(g) && words.length <= 2 && words.every(w => /^[a-z]+$/.test(w)) && (!words.length || !units.length || units.some(u => slips(words.join(' '), u) !== null))) return true;
       continue;
     }
     if (t.length === 1 && g === 'letter ' + t) return true;
