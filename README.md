@@ -9,7 +9,7 @@ A trivia game show for the living room. The board goes on the TV, phones become 
 1. Open the address above on a computer and put that window on the TV. In Chrome, open the three-dot menu, then Cast, Save, and Share, then **Cast**. AirPlay or an HDMI cable works too.
 2. Click **Turn on sound and go full screen**.
 3. Everyone scans the code on the TV. Phones can be on any Wi-Fi or on cellular.
-4. The first phone to join is the host. The host taps **Pick categories**, chooses 5 of the 40, and starts.
+4. The first phone to join is the host. The host taps **Pick categories**, chooses 5 of the 41, and starts.
 
 **Keep the TV page open while you play.** The game runs in that page. It is saved in that browser as you go, so if the page closes, open the same address on the same computer and it carries on. That browser also remembers which clues you have seen, so new ones come first.
 

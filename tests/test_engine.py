@@ -452,7 +452,7 @@ class Rules(unittest.TestCase):
         game, clock = table(3)
         start = lambda: game.from_phone(game.host, {"t": "host", "cmd": "start"})
         start()
-        self.assertEqual((game.phase, game.view()["choosing"], len(game.view()["wall"])), ("lobby", True, 40))
+        self.assertEqual((game.phase, game.view()["choosing"], len(game.view()["wall"])), ("lobby", True, 41))
         names = game.bank.names()
         for n in range(1, 5):
             game.host_command({"cmd": "set", "key": "picks", "value": names[:n]})
@@ -605,6 +605,13 @@ class Drawing(unittest.TestCase):
 
 
 class Judging(unittest.TestCase):
+    def test_gods_count_with_lord_or_sri_in_front(self):
+        c = {"q": "He has a third eye", "a": "Shiva", "people": ["Shiva"], "accept": ["Shankar", "Mahadev"], "wrong": ["Vishnu", "Brahma"]}
+        for g in ("Shiva", "Lord Shiva", "Sri Shiva", "God Shiva", "Lord Shankar", "lord mahadev", "Siva"):
+            self.assertTrue(is_match(g, c), g)
+        for g in ("Lord Vishnu", "Sri Brahma", "Lord", "Sri"):
+            self.assertFalse(is_match(g, c), g)
+
     def test_signs_and_pi_count(self):
         c = {"q": "It's i squared", "a": "−1", "accept": [], "wrong": ["1", "i"]}
         for g in ("-1", "−1", "negative one", "Minus 1", "what is -1", "What's negative one"):

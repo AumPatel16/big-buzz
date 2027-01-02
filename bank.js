@@ -175,7 +175,7 @@ const LOOKALIKES = new Set(`austria australia iran iraq niger nigeria slovakia s
   synonym antonym acronym homonym inflation deflation stagflation boar bear beer goat boat latin`.split(/\s+/));
 
 /* ---------- people: the first name, the last name or the full name all count ---------- */
-const TITLES = new Set('king queen prince princess lady lord sir saint st santa mother doctor dr mr mrs ms miss professor captain colonel general president chief emperor mansa marquis'.split(' '));
+const TITLES = new Set('king queen prince princess lady lord sir saint st santa mother doctor dr mr mrs ms miss professor captain colonel general president chief emperor mansa marquis god goddess sri shri shree sree'.split(' '));
 const AFTER = new Set('jr sr junior senior great i ii iii iv v vi vii viii ix x xi xii xiii xiv xv xvi'.split(' '));
 const SMALL = new Set('of da de del della di van von der den al el la le bin ibn y do dos'.split(' '));
 const ROMAN = new Map('i ii iii iv v vi vii viii ix x xi xii xiii xiv xv xvi'.split(' ').map((r, i) => [r, String(i + 1)]));
@@ -205,6 +205,7 @@ function isPerson(g, c, wrong, known) {
   if (no) { const theirs = full.map(f => numbered(f.split(' '))).filter(Boolean); if (!theirs.includes(no)) return theirs.length ? false : null; }      // Henry VII isn't Henry VIII
   const parts = [...new Set(c.people.flatMap(shortNames))].filter(p => !wrong.includes(p) && !p.split(' ').every(w => given.has(w)) && !(p.includes(' ') && known.has(p) && !full.includes(p)));
   if (parts.some(p => tight(g) === tight(p) || tight(x) === tight(p) || sameName(x, p))) return true;
+  if (x !== g && !wrong.includes(x) && c.accept.some(t => tight(normalize(t)) === tight(x))) return true;      // "Lord Shankar" is as good as "Shankar"
   if (known.has('@' + x) && !full.includes(x)) return false;
   if (LOOKALIKES.has(x) || known.has(x) || /\d/.test(x)) return null;
   const others = [...wrong, ...wrong.flatMap(core)].filter(w => !parts.includes(w));

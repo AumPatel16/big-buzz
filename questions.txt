@@ -2129,6 +2129,224 @@ D | This Japanese sun goddess hid in a cave and made the world dark | Amaterasu 
 D | This weaver was turned into a spider by Athena | Arachne | Ariadne
 D | This trickster spider appears in the folktales of Ghana | Anansi | - | Ananse
 
+# Hindu Mythology
+1 | Before starting something new, many Hindus pray to this god with a round belly and a love of sweets | @Ganesha | Hanuman; Krishna; Kartikeya | Ganesh; Ganapati; Ganpati; Ganapathi; Vinayaka; Vinayak; Vinayakudu; Vighneshwara; Vigneshwara; Ganeshji; Gajanana
+1 | This monkey god is famous for his strength and his loyalty to Rama | @Hanuman | Sugriva; Vali; Lakshmana | Bajrangbali; Bajrang Bali; Anjaneya; Anjaneyulu; Maruti; Hanumanji; Hanumantha; Pavan Putra
+1 | She's the goddess of wealth and good luck | @Lakshmi | Saraswati; Parvati; Lakshmana; Durga | Laxmi; Mahalakshmi; Mahalaxmi; Laksmi; Lakshmi Mata; Laxmi Mata; Lakshmi Devi; Laxmi Devi; Laxmi Maa
+1 | Students pray to this goddess of learning and music | @Saraswati | Lakshmi; Parvati; Durga; Savitri | Sarasvati; Saraswathi; Sharada; Saraswati Mata; Saraswati Devi; Saraswathi Devi; Saraswati Maa
+1 | Often shown with blue skin, this playful god loves to play the flute | @Krishna | Vishnu; Rama; Shiva; Karna | Krishn; Krsna; Krushna; Govinda; Gopala; Gopal; Kanha; Kanhaiya; Shyam; Krishnaji; Krishnudu
+1 | This god has a third eye in the middle of his forehead | @Shiva | Vishnu; Brahma; Indra; Krishna; Shivaji; Sivaji; Jiva | Shiv; Siva; Shivji; Mahadev; Mahadeva; Shankar; Shankara; Mahesh; Maheshwara; Bholenath; Rudra; Sivudu; Shambhu; Eshwar; Ishwara
+1 | This god protects the universe, and Rama and Krishna are two of his avatars | @Vishnu | Shiva; Brahma; Indra; Naraka | Narayana; Narayan; Hari; Mahavishnu; Maha Vishnu; Visnu; Vishnudu
+1 | This four-headed god is known as the creator | @Brahma | Brahman; Brahmin; Vishnu; Shiva; Rama | Bramha; Brahmaji; Brahmadev; Brahma Dev; Brahmadeva; Brahmadevudu
+1 | Sita's husband, this prince of Ayodhya beat the demon king of Lanka | @Rama | Ravana; Krishna; Lakshmana; Brahma; Bharata; Radha; Balarama; Parashurama; Yama; Yamudu; Rahu; Rahuvu | Ram; Ramachandra; Ramchandra; Ramudu; Ramji; Raghava; Raghu Ram
+1 | She was Rama's wife, carried off to Lanka by a demon king | @Sita | Radha; Sati; Gita; Mandodari; Savitri; Sati Devi; Sati Mata; Geetha; Gitaji; Sesha | Seeta; Seetha; Sitha; Janaki; Vaidehi; Sita Mata; Sita Devi; Seeta Mata; Seetha Devi; Sitaji; Sita Maa
+1 | This demon king of Lanka had ten heads | @Ravana | Rama; Kumbhakarna; Vibhishana; Narakasura; Pavana; Pavan; Dushasana; Dushasan; Dusshasana; Dashahara | Ravan; Raavan; Raavana; Dashanan; Dashanana; Ravanasura; Ravanudu; Lankesh
+1 | This epic tells of a prince who rescues his wife from the demon king of Lanka | Ramayana | Mahabharata; Bhagavad Gita; Ravana; Raavan; Raavana | Ramayan; Ramayanam; Ramayanamu
+1 | Krishna teaches Arjuna on a battlefield in this sacred text | Bhagavad Gita | Mahabharata; Bhagavata Purana; Ramayana | Gita; Geeta; Geetha; Gitaji; Bhagwad Gita; Bhagvad Gita; Bhagavadgita; Bhagavath Gita; Bhagavad Geeta; Bhagavad Geetha; Bhagwat Gita; Bhagwat Geeta
+1 | Krishna grew up herding this animal, which is sacred to Hindus | Cow | Goat; Sheep; Horse | Cows; Cattle; Calf; Calves
+1 | Shiva carries this weapon with three points | Trident | Sword; Bow; Mace; Trimurti; Tridev; Tridevs | Trishul; Trishula; Trishulam; Trisul
+1 | Ganesha rides on this tiny animal | Mouse | Rabbit; Squirrel | Rat; Mice; Mooshak; Mushak; Mushika; Mooshika; Mushika Vahana
+1 | Krishna wears a feather from this colorful bird on his head | Peacock | Parrot; Swan; Eagle | Peafowl; Mor; Mayura
+1 | Shiva wears this kind of animal around his neck | Snake | Lizard | Cobra; Serpent; Naga; Nag; Vasuki; King cobra
+1 | Many prayers and mantras begin with this short sacred sound | Om | - | Aum; Ohm; Omkar; Omkara; Omkaram
+1 | Lakshmi sits or stands on this flower | Lotus | Rose; Lily; Jasmine; Marigold | Kamal; Padma; Lotus flower; Kamalam
+1 | This holy river is said to flow down from Shiva's hair | Ganges | Yamuna; Saraswati; Indus; Godavari; Ganesh | Ganga; Ganges River; River Ganga
+1 | In English, a mandir, the place where Hindus worship, is called this | Temple | Mosque; Church; Monastery | Hindu temple; Temples
+1 | Many Hindus say this festival marks the day Rama came home to Ayodhya | Diwali | Holi; Dussehra; Navaratri; Rama Navami; Devaki; Dewaki | Deepavali; Divali; Deepawali; Dipawali; Deewali
+1 | As a boy, Krishna loved to steal this dairy treat | Butter | Milk; Cheese; Ice cream | Makhan; Makkhan; Maakhan; White butter; Curd; Yogurt; Dahi; Venna
+1 | It's the idea that what you do, good or bad, comes back to you | Karma | Dharma; Karna; Kama; Moksha | Karm
+1 | This word for a god who comes to Earth in another form is also the title of a James Cameron movie | Avatar | - | Avatara; Avtar; Avatars; Avataram
+1 | Rama's army of monkeys built one of these across the sea to Lanka | Bridge | Boat; Tunnel | Setu; Rama Setu; Ram Setu; Adam's Bridge; Causeway
+2 | Krishna drove the chariot of this great archer in the Mahabharata war | @Arjuna | Karna; Bhima; Abhimanyu; Nakula; Yudhishthira; Pritha | Arjun; Arjunudu; Partha; Parth
+2 | This very strong Pandava brother was famous for his appetite and his mace | @Bhima | Bhishma; Arjuna; Nakula; Sahadeva; Yudhishthira; Duryodhana; Bheeshma; Bheeshmudu; Bhishmudu | Bheem; Bhim; Bheema; Bhimasena; Bheemudu; Bhimudu; Vrikodara
+2 | In the Mahabharata, there are this many Pandava brothers | 5 | 6; 100; 4; 3; 7
+2 | In the Mahabharata, there are this many Kaurava brothers | 100 | 5; 101; 99; 1000
+2 | She was married to all of the Pandava brothers | @Draupadi | Kunti; Gandhari; Subhadra; Madri | Panchali; Droupadi; Dropadi; Drupadi; Yajnaseni; Droupathi; Draupathi
+2 | This epic, one of the longest poems ever written, tells of cousins who go to war over a kingdom | Mahabharata | Ramayana; Bhagavad Gita | Mahabharat; Mahabharatha; Mahabharatham; Maha Bharat; Mahabharatam
+2 | She's Shiva's wife and Ganesha's mother | @Parvati | Lakshmi; Saraswati; Sita; Sati | Parvathi; Parwati; Gauri; Gowri; Uma; Durga; Shakti; Parvati Mata; Parvati Devi; Parvathi Devi; Parvati Maa
+2 | This warrior goddess rides a lion and killed the buffalo demon Mahishasura | @Durga | Kali; Lakshmi; Saraswati; Devaki; Devki; Shabari; Shabri | Parvati; Ambika; Amba; Ambe; Ambe Maa; Shakti; Devi; Durga Mata; Durga Maa; Durga Devi; Maa Durga; Chamundeshwari; Chamundi; Mahishasuramardini
+2 | This fierce goddess sticks out her tongue and wears a necklace of skulls | @Kali | Kalki; Durga; Kaliya; Lakshmi; Vali; Vaali; Bali; Baali; Mahabali; Maha Bali | Kaali; Mahakali; Maha Kali; Kalika; Bhadrakali; Chamunda; Kali Mata; Kali Maa; Maa Kali; Kalika Mata
+2 | This loyal brother followed Rama into the forest | @Lakshmana | Lakshmi; Bharata; Shatrughna; Ravana; Hanuman; Laxmi; Makhan; Makkhan | Laxman; Lakshman; Laxmana; Lakshmanudu; Lakshamana; Lakhan; Laxmanji
+2 | This giant brother of Ravana slept for six months at a time | @Kumbhakarna | Vibhishana; Karna; Indrajit | Kumbhakaran; Kumbhkaran; Kumbhkarna; Kumbakarna; Kumbhakarnudu; Kumbhakarnan
+2 | Rama was sent away to the forest for this many years | 14 | 12; 13; 10; 15
+2 | Vishnu rides on this giant bird, part man and part eagle | @Garuda | Jatayu; Airavata; Nandi | Garud; Garutmantha; Garuthmantha; Garudan
+2 | Shiva rides this bull, and statues of him sit outside many temples | @Nandi | Nandini; Airavata; Garuda | Nandhi; Nandikeshwara; Nandeeswara; Nandeeshwara; Nandishwara
+2 | Rama won Sita's hand when he broke this weapon of Shiva's | Bow | Arrow; Sword; Trident; Axe | Dhanush; Dhanushya; Shiva's bow; Pinaka; Shiva Dhanush; Shiva Dhanusha; Bow and arrow
+2 | Hanuman burned down Lanka with the fire on this part of his body | Tail | Hand; Head; Foot
+2 | Hanuman carried a whole one of these through the sky to bring back a healing herb | Mountain | Tree; Bridge; Temple | Mountains; Hill; Dronagiri; Mountain top; Mountaintop
+2 | Vishnu's first avatar took the shape of this animal | Fish | Turtle; Boar; Tortoise; Lion | Matsya; Matsyavatar; Matsya Avatar
+2 | There are this many Vedas | 4 | 3; 5; 18; 6
+2 | Hinduism's oldest sacred texts are known by this name, which means "knowledge" | Vedas | Puranas; Upanishads; Sutras | Veda; Ved; Vedam; Vedamulu; Vedalu
+2 | Rama was born in this city | Ayodhya | Mathura; Mithila; Lanka; Dwarka; Varanasi | Ayodhaya; Ayodya
+2 | Many Hindu families grow this sacred plant, also called holy basil, at home | Tulsi | Neem; Bilva | Tulasi; Thulasi; Tulsi plant; Tulassi
+2 | This festival honoring Durga lasts nine nights | Navaratri | Diwali; Holi; Maha Shivaratri; Shivaratri | Navratri; Navarathri; Nauratri; Navratra; Durga Puja; Durga Pooja; Navaratra; Navaratrulu
+2 | Giant figures of Ravana are burned on this festival | Dussehra | Diwali; Holi; Navaratri; Dashanan; Dashanana | Dasara; Dasera; Dashera; Dussera; Dushera; Vijayadashami; Vijaya Dashami; Vijayadasami; Dashahara
+2 | Saraswati is often shown riding this graceful white bird | Swan | Dove; Crane; Duck; Heron; Kansa; Kamsa; Kans | Goose; Hamsa; Hansa; Hans
+2 | This king of the gods throws thunderbolts and rides a white elephant | @Indra | Indrajit; Varuna; Vayu; Vishnu; Shiva | Indrudu; Devendra; Indhra; Indradev; Indra Dev; Devraj Indra; Devendrudu
+2 | Shiva wears a crescent one of these in his hair | Moon | Sun; Star | Half moon; Crescent moon; Chandra
+2 | She was Krishna's great love, and the two are often worshipped together | @Radha | Rukmini; Rama; Sita; Yashoda; Satyabhama; Radheya; Karna | Radharani; Radhika; Radhe; Radha Rani; Radhaji
+2 | Families bring home clay statues of an elephant-headed god for this festival | Ganesh Chaturthi | Diwali; Dussehra; Janmashtami; Holi | Ganesha Chaturthi; Vinayaka Chaturthi; Vinayak Chaturthi; Vinayaka Chavithi; Ganesh Chavithi; Ganeshotsav; Ganpati; Vinayagar Chaturthi; Ganesh Festival; Ganesh Utsav
+2 | It's the name for a Hindu act of worship with flowers, lamps and incense | Puja | Yajna; Aarti; Yoga | Pooja; Pujas; Poojas
+2 | Hindus often break this hard brown fruit open as an offering to a god | Coconut | Mango; Walnut; Pineapple | Nariyal; Coconuts; Kobbari
+2 | Food that has been offered to a god and then shared goes by this name | Prasad | Prahlad; Prahlada | Prasada; Prasadam; Prashad; Prasadham; Prashadam
+3 | Born wearing golden armor, he was secretly the oldest brother of the Pandavas | @Karna | Krishna; Duryodhana; Arjuna; Kumbhakarna; Yudhishthira; Radha; Radhe; Radhika; Karma | Karn; Karnudu; Karnan; Radheya
+3 | The oldest of the Kauravas, he refused to share the kingdom with his cousins | @Duryodhana | Dushasana; Yudhishthira; Dhritarashtra; Karna | Duryodhan; Suyodhana; Duryodhanudu; Dhuryodhana; Duryodana
+3 | This king, the oldest of the Pandavas, was known for always telling the truth | @Yudhishthira | Duryodhana; Karna; Bhima; Arjuna; Harishchandra | Yudhisthira; Yudhishtira; Yudhishthir; Yudhisthir; Yudhishtir; Dharmaraja; Dharmaraj; Dharmaraju; Dharma Raja; Dharmaputra
+3 | This old warrior of the Mahabharata lay dying on a bed of arrows | @Bhishma | Bhima; Drona; Karna; Vibhishana; Bheema; Bheemudu; Bhimudu | Bheeshma; Bhisma; Bheeshmudu; Bhishmudu; Devavrata; Pitamah; Bhishma Pitamah; Bheeshma Pitamaha
+3 | He taught archery to Arjuna, his favorite student | @Drona | Kripa; Kripacharya; Parashurama; Vishwamitra; Draupadi | Dronacharya; Dronacharyudu; Dhrona; Guru Drona; Guru Dronacharya
+3 | She was the mother of Arjuna, Bhima and Yudhishthira | @Kunti | Madri; Gandhari; Draupadi; Kaikeyi; Partha | Kunthi; Pritha; Kunti Devi; Kuntidevi; Kunthi Devi; Kunti Mata
+3 | This queen blindfolded herself because her husband was blind | @Gandhari | Kunti; Draupadi; Mandodari; Gandhi; Gandiva | Gandhaari; Gaandhari; Gandari
+3 | The great war of the Mahabharata was fought at this place | Kurukshetra | Hastinapura; Indraprastha; Ayodhya; Panipat | Kurukshetram; Kuruksetra
+3 | Tradition says he was a robber before he became a sage and wrote the Ramayana | @Valmiki | Vyasa; Tulsidas; Kalidasa; Vishwamitra | Valmeeki; Vaalmiki; Maharishi Valmiki; Valmiki Maharshi; Maharshi Valmiki
+3 | Tradition says this sage composed the Mahabharata | @Vyasa | Valmiki; Tulsidas; Vishwamitra; Narada | Vyas; Ved Vyas; Ved Vyasa; Veda Vyasa; Vedavyasa; Vyasudu; Krishna Dvaipayana; Maharshi Vyasa; Maharishi Ved Vyas
+3 | Ganesha is said to have broken off one of these to write down the Mahabharata | Tusk | Finger; Horn | Tusks; Tooth; Teeth
+3 | This avatar of Vishnu was half man and half lion | @Narasimha | Vamana; Varaha; Hayagriva; Rama | Narsimha; Narsingh; Narasingha; Narasimhudu; Nrisimha; Nrusimha; Narasimha Swamy; Narsimha Swamy; Narasimhan
+3 | Vishnu became this animal and lifted the Earth out of the ocean with his tusks | Boar | Elephant; Fish; Turtle; Lion; Walrus | Wild boar; Pig; Hog; Varaha; Varaha Avatar
+3 | Vishnu became this animal to carry a mountain on his back while the gods churned the ocean | Turtle | Fish; Boar; Elephant; Whale; Snake | Tortoise; Kurma; Koorma; Sea turtle; Kurma Avatar
+3 | This avatar of Vishnu is still to come, and will ride a white horse | @Kalki | Kali; Krishna; Buddha; Hayagriva | Kalkin; Kalki Avatar; Kalki Avataram
+3 | This demoness tried to burn a boy in a fire, but she went up in flames instead | @Holika | Putana; Shurpanakha; Holi; Hidimbi | Holika Dahan
+3 | This cruel king tried to kill his nephew Krishna | @Kansa | Ravana; Karna; Shakuni; Jarasandha; Krishna; Kanha; Hamsa | Kamsa; Kans; Kamsudu; Kamsan; Kansa Mama; Kamsa Mama
+3 | She raised Krishna as her own son | @Yashoda | Devaki; Radha; Kausalya; Yashodhara; Rohini | Yashodha; Yasoda; Yasodha; Yashoda Maiya; Yashoda Mata
+3 | Ganesha's brother, this god of war rides a peacock | @Kartikeya | Indra; Krishna; Hanuman; Ayyappa; Shikhandi; Sikandi; Kubera; Kuvera; Kaikeyi; Kaikeya | Karthikeya; Karthik; Kartik; Murugan; Muruga; Skanda; Subrahmanya; Subramanya; Subramaniam; Subrahmanyam; Subramanyam; Kumaraswamy; Kumaraswami; Kumara; Shanmukha; Shanmuga
+3 | He's the god of fire | @Agni | Surya; Indra; Vayu | Agnidev; Agni Dev; Agnideva; Agni Deva; Agnidevudu
+3 | This god of the wind is Hanuman's father | @Vayu | Varuna; Indra; Agni; Yama; Ravana; Ravan; Raavan; Raavana; Maruti; Varun Dev; Purana | Vaayu; Vayudev; Vayu Dev; Vayudeva; Vayudevudu; Pavana; Pavan; Pawan; Pavan Dev; Pawan Dev; Marut
+3 | This god of death rides a buffalo | @Yama | Shiva; Rama; Yamuna; Kala Bhairava; Bhima; Ramudu; Ramu | Yamraj; Yamaraj; Yamaraja; Yamudu; Yamadharmaraja; Yamadharmaraju; Yama Dharmaraja; Dharmaraja
+3 | This sun god rides across the sky in a chariot pulled by seven horses | @Surya | Soma; Indra; Agni; Varuna; Sugriva; Savitri; Savithri | Suryadev; Surya Dev; Suryadeva; Surya Narayana; Suryudu; Suryanarayana; Aditya; Suraj; Sooraj; Ravi; Savitr
+3 | This brave old bird died trying to save Sita from Ravana | @Jatayu | Garuda; Sampati | Jataayu; Jatayuvu; Jatayus
+3 | Hanuman gave Sita this piece of jewelry to prove that Rama had sent him | Ring | Necklace; Bracelet; Earring; Crown; King | Rama's ring; Finger ring; Signet ring
+3 | Shiva makes his home on this sacred mountain in Tibet | Mount Kailash | Mount Everest; Mount Meru; Mandara; Kaliya; Kalia | Kailash; Kailasa; Kailas; Kailasam; Kailash Parvat; Mount Kailasa; Mount Kailas
+3 | Shiva's throat turned this color after he drank a deadly poison | Blue | Green; Black; Red; Purple | Dark blue; Neela; Neel
+3 | The gods and demons churned the ocean to get this drink of immortality | Amrita | Soma; Halahala; Poison; Milk | Amrit; Amrut; Amruta; Amrutha; Amritam; Amrutam; Amrutham; Nectar; Nectar of immortality; Elixir of life; Elixir; Ambrosia
+3 | This uncle of the Kauravas cheated the Pandavas in a gambling match | @Shakuni | Kansa; Duryodhana; Shalya; Dushasana; Shakti; Sakti; Sakthi; Shakthi | Sakuni; Shakuni Mama; Sakuni Mama; Mama Shakuni
+3 | Yudhishthira lost his whole kingdom in a game played with these | Dice | Cards; Marbles | Die; Loaded dice
+3 | Krishna saved Draupadi by making this piece of clothing endless | Sari | Dhoti; Shawl | Saree; Saris; Sarees; Cheera; Her sari; Her saree
+3 | It's the spinning disc that Vishnu throws at his enemies | Chakra | Trishul; Mace; Vajra; Conch | Sudarshana Chakra; Sudarshan Chakra; Sudarshana; Sudarshan; Chakram; Discus; Sudarshana Chakram
+3 | Millions of pilgrims visit the hill temple of this form of Vishnu at Tirumala | @Venkateswara | Ayyappa; Jagannath; Murugan | Balaji; Venkateshwara; Venkatesh; Venkatesa; Venkateswara Swamy; Venkateswara Swami; Venkateshwara Swamy; Srinivasa; Tirupati Balaji; Venkatachalapati; Govinda; Venkanna; Tirupati
+3 | Krishna was born in this city | Mathura | Vrindavan; Gokul; Dwarka; Madurai; Ayodhya; Manthara; Mandhara; Manthra; Mandhra | Madhura; Muttra
+3 | It's the oldest of the Vedas | Rigveda | Samaveda; Yajurveda; Atharvaveda | Rig Veda; Rg Veda; Rig; Rigved; Rig Ved; Rugveda; Rug Veda
+3 | Tulsidas is said to have written this 40-verse hymn to the monkey god | Hanuman Chalisa | Ramcharitmanas; Gayatri Mantra | Chalisa; Chaleesa; Hanuman Chaleesa
+3 | This word means a person's duty, or the right way to live | Dharma | Karma; Drama; Moksha | Dharm; Dharmam; Dhamma
+3 | A string of Hindu prayer beads usually has this many beads | 108 | 100; 54; 109; 101; 18
+3 | Saraswati plays this large stringed instrument | Veena | Sitar; Venu; Tabla; Guitar; Tanpura | Vina; Beena; Saraswati Veena
+3 | This festival celebrates Krishna's birthday | Janmashtami | Holi; Rama Navami; Diwali; Ganesh Chaturthi | Krishna Janmashtami; Krishnashtami; Krishna Ashtami; Krishna Jayanthi; Krishna Jayanti; Gokulashtami; Gokul Ashtami; Janmastami; Sri Krishna Janmashtami
+3 | Many Hindus stay awake all night for this festival of Shiva | Maha Shivaratri | Navaratri; Diwali; Navratri | Shivaratri; Shivratri; Sivaratri; Maha Shivratri; Mahashivratri; Mahashivaratri; Maha Sivaratri; Shivarathri; Mahasivaratri
+3 | Worshippers wave lamps in circles in front of a god in this ritual | Aarti | Puja; Yajna; Homa | Arti; Arati; Aarthi; Aarathi; Arathi; Harathi; Haarathi; Harati; Mangala Harathi; Deeparadhana
+3 | In a famous tale, Lakshmana drew this on the ground to keep Sita safe | Line | Square; Map | Circle; Rekha; Lakshmana Rekha; Lakshman Rekha; Laxman Rekha; Laxmana Rekha; Boundary
+3 | Shiva is often worshipped in the form of this smooth, rounded stone | Lingam | King | Linga; Shivling; Shivaling; Shivalinga; Shivalingam; Shiva Linga; Shiva Lingam; Sivalingam; Sivalinga; Ling
+3 | Often called the largest gathering of people on Earth, this Hindu pilgrimage includes a bath in a holy river | Kumbh Mela | - | Kumbha Mela; Kumbhamela; Maha Kumbh Mela; Maha Kumbha Mela; Maha Kumbh; Kumbh; Kumbha
+3 | This holy city on the Ganges is also called Kashi | Varanasi | Haridwar; Rishikesh; Prayagraj; Allahabad; Ayodhya | Banaras; Benares; Benaras; Baranasi; Varnasi
+4 | This blind king was the father of the Kauravas | @Dhritarashtra | Pandu; Vidura; Duryodhana; Dasharatha | Dhritharashtra; Dhrutarashtra; Dhrutharashtra; Dhrtarastra; Dritarashtra; Dhritarashtr; Dhrutharashtrudu; Dhritrashtra
+4 | The Bhagavad Gita has this many chapters, and the Kurukshetra war lasted the same number of days | 18 | 14; 12; 16; 19; 17; 20
+4 | This dwarf avatar of Vishnu covered the whole universe in just a few steps | @Vamana | Varaha; Narasimha; Varuna; Vimana; Viman; Vimanam; Varunudu; Varaha Avatar | Vaman; Waman; Vamanudu; Trivikrama; Upendra; Vamana Avatar
+4 | This avatar of Vishnu is a warrior sage who carries an axe | @Parashurama | Rama; Balarama; Vishwamitra | Parasurama; Parashuram; Parasuram; Parshuram; Parasuramudu; Bhargava
+4 | This boy kept praying to Vishnu even though his father, a demon king, tried to kill him for it | @Prahlada | Dhruva; Markandeya; Hiranyakashipu; Abhimanyu; Prasad; Prasada; Prashad | Prahlad; Prahalad; Prahalada; Prahladudu; Bhakta Prahlada; Bhakt Prahlad
+4 | She gave birth to Krishna in a prison cell | @Devaki | Yashoda; Kunti; Draupadi; Rohini; Diwali; Deewali; Divali | Devki; Dewaki; Devaki Devi; Devaki Mata
+4 | Krishna's older brother, he carries a plow | @Balarama | Parashurama; Rama; Sudama; Arjuna | Balram; Balaram; Baladeva; Baldev; Balaramudu; Balabhadra; Haladhara
+4 | This poor childhood friend brought Krishna a gift of flattened rice | @Sudama | Subhadra; Balarama; Vidura; Arjuna | Sudhama; Kuchela; Kuchelan; Kucheludu; Sudamudu
+4 | Krishna ruled from this city by the sea | Dwarka | Mathura; Vrindavan; Hastinapura; Ayodhya; Puri | Dwaraka; Dvaraka; Dvarka; Dwarika
+4 | Krishna held up this hill on one finger to shelter his village from a storm | Govardhan | Mandara; Mount Meru; Mount Kailash | Govardhana; Goverdhan; Goverdhana; Govardhan Hill; Govardhana Hill; Mount Govardhan; Govardhan Parvat; Govardhanagiri; Giriraj
+4 | This god rules over the oceans | @Varuna | Vayu; Aruna; Indra; Vamana; Surya; Vayu Dev; Vayudev; Vamanudu | Varun; Varunudu; Varun Dev; Varuna Dev; Varunadev; Samudra
+4 | This brother of Ravana left him to join Rama's side | @Vibhishana | Kumbhakarna; Bhishma; Lakshmana; Indrajit | Vibhishan; Vibheeshana; Vibheeshan; Vibhisana; Bibhishan; Bibhishana; Vibhishanudu; Vibheeshanudu
+4 | This monkey king sent his army to help Rama search for Sita | @Sugriva | Vali; Angada; Hayagriva; Hanuman; Surya; Suryudu | Sugreeva; Sugriv; Sugreev; Sugreevudu; Sugrivudu
+4 | Lakshmana cut off the nose of this sister of Ravana | @Shurpanakha | Mandodari; Holika; Putana; Tataka | Surpanakha; Shoorpanakha; Soorpanakha; Surpanaka; Shurpanaka; Shurpnakha; Surpnakha; Surpanakka
+4 | This queen used her two promised wishes to send Rama into exile | @Kaikeyi | Kausalya; Sumitra; Manthara; Kaikesi | Kaikeya; Kaikai; Kaikayi; Kaikeyee; Kaikeyi Mata
+4 | This king of Ayodhya died of grief after sending Rama, his son, away | @Dasharatha | Janaka; Dhritarashtra; Bharata; Bhagiratha | Dasaratha; Dashrath; Dasharath; Dasarath; Dashratha; Dasarathudu; Dasaradha; Dasharatha Maharaj
+4 | Sita's twin sons were Kusha and this brother | @Lava | Bharata; Nakula; Kusha; Vali; Ravana; Ravan; Raavan; Pavan | Luv; Lav; Lavudu; Lavan
+4 | This king found Sita as a baby while he was plowing a field | @Janaka | Dasharatha; Kansa; Drupada; Janaki | Janak; Janakudu; Janaka Maharaju; Raja Janak; Maharaja Janaka
+4 | Shiva goes by this name as the lord of the dance | @Nataraja | Mahadeva; Kartikeya; Nandi; Narada; Narad; Naarad; Naraka | Natraj; Nataraj; Natraja; Natarajan; Natarajar; Nataraju; Natarajudu
+4 | Vishnu sleeps on the coils of this giant snake with many heads | @Shesha | Vasuki; Kaliya; Takshaka; Ananga; Sita; Seetha | Sesha; Adishesha; Adi Shesha; Adisesha; Adi Sesha; Ananta; Anantha; Ananta Shesha; Sheshnag; Shesh Nag; Sheshanaga; Seshanaga; Sesh Nag; Adiseshudu
+4 | This clever wife talked the god of death into giving her husband back | @Savitri | Sita; Sati; Damayanti; Anasuya; Saraswati | Savithri; Sati Savitri; Sati Savithri; Savitri Devi; Savitri Satyavan
+4 | This wandering sage, known for chanting "Narayana, Narayana," carries news between the gods | @Narada | Narayana; Nakula; Agastya; Vyasa; Naraka; Nataraja; Nataraj; Natraj; Natraja | Narad; Narada Muni; Narad Muni; Naradudu; Naarad; Naradamuni
+4 | Arjuna's young son, he was trapped and killed inside a spinning battle formation | @Abhimanyu | Ghatotkacha; Ashwatthama; Arjuna; Lava | Abimanyu; Abhimanyudu; Abhimanyou
+4 | He dragged Draupadi into court and tried to pull off her sari | @Dushasana | Duryodhana; Karna; Shakuni; Duhshala | Dushasan; Duhshasana; Duhsasana; Dussasana; Dushyasana; Dushshasana; Dusshasana; Dussasan; Dussasanudu
+4 | Indra's white elephant has this name | Airavata | Gajendra; Ashwatthama; Kamadhenu; Nandi | Airavat; Airavatam; Airavatham; Airawat; Airawata; Iravat; Iravatam; Iravatham
+4 | Once a king, this sage took the young Rama into the forest to fight demons | @Vishwamitra | Vashistha; Agastya; Valmiki; Narada; Vishwakarma | Vishvamitra; Viswamitra; Viswamithra; Viswamitrudu; Visvamitra; Vishwamithra
+4 | This god guards the treasure of the gods and once ruled Lanka | @Kubera | Ravana; Indra; Lakshmi; Vibhishana | Kuber; Kuberudu; Kuvera; Kubera Dev; Kuber Dev
+4 | This god of love shoots arrows made of flowers | @Kamadeva | Kamadhenu; Krishna; Kartikeya; Karma; Kansa; Kamsa; Ananta; Anantha | Kama; Kamdev; Kamadev; Kaamdev; Kama Deva; Manmatha; Manmadha; Manmathudu; Madan; Madana; Ananga
+4 | The English word "juggernaut" comes from the name of this god of Puri | @Jagannath | Balarama; Venkateswara; Ayyappa | Jagannatha; Jaganath; Jagannadha; Jagganath; Jaggannath; Jagannathudu
+4 | Pilgrims take a vow lasting 41 days before visiting the temple of this god at Sabarimala | @Ayyappa | Kartikeya; Murugan; Venkateswara; Ganesha; Sita; Seetha; Sitha; Sati; Sathi; Shesha; Sesha; Satya | Ayyappan; Ayappa; Ayyapa; Ayappan; Sastha; Dharma Sastha; Dharmasastha; Manikanta; Manikandan; Ayyappa Swamy; Ayyappa Swami
+4 | Krishna spent his boyhood in this forest, now a holy town near Mathura | Vrindavan | Dwarka; Govardhan; Ayodhya; Gokul | Brindavan; Brindavanam; Brundavan; Brundavanam; Vrindavana; Vrundavan; Brindaban
+4 | Tales of the gods fill the eighteen great books with this name, which means "ancient" | Puranas | Vedas; Upanishads; Sutras; Smritis; Puja; Pujas; Putana; Putna; Pavana | Purana; Puran; Purans; Puranam; Puranalu; Mahapuranas; Mahapurana; Maha Puranas
+4 | These texts at the end of the Vedas explore questions about the soul | Upanishads | Puranas; Brahmanas; Aranyakas; Sutras | Upanishad; Upanisads; Upanisad; Vedanta; Upanishats
+4 | Many Hindus chant these words to the sun god, from the Rigveda, every morning | Gayatri Mantra | Hanuman Chalisa; Mahamrityunjaya Mantra; Surya Namaskar | Gayatri; Gayathri; Gayathri Mantra; Gayatri Mantram; Gayathri Mantram; Savitri Mantra
+4 | This poet retold the story of Rama in the "Ramcharitmanas" | @Tulsidas | Valmiki; Kabir; Surdas; Kalidasa; Vyasa; Ravidas | Tulasidas; Thulasidas; Tulsidasa; Tulasidasa; Tulsi Das; Goswami Tulsidas
+4 | Hindu tradition says we live in this dark age, the last of four | Kali Yuga | Satya Yuga; Treta Yuga; Dvapara Yuga; Kalki; Kaliya; Kaliyudu | Kaliyuga; Kali; Kalyug; Kalyuga; Kaliyug; Kali Yug; Kaliyugam; Kali Yugam
+4 | It's the freedom that comes when the cycle of birth and death ends | Moksha | Karma; Dharma; Samsara | Moksh; Moksham; Mukti; Mukthi; Nirvana; Liberation
+4 | Brahma, Vishnu and Shiva together go by this name | Trimurti | Tridevi; Trishul | Trimurthi; Trimurtis; Trimoorti; Trimurthulu; Thrimurthulu; Trinity; Hindu Trinity; Tridev; Tridevs
+4 | This old woman tasted berries one by one so she could give Rama the sweet ones | @Shabari | Ahalya; Manthara; Anasuya; Savitri | Sabari; Shabri; Sabri; Shabari Mata
+4 | Hanuman flew north to find this herb and save Lakshmana's life | Sanjeevani | Tulsi; Soma; Ashwagandha; Sanjaya | Sanjivani; Sanjeevini; Sanjivini; Sanjeevi; Sanjivi; Sanjeevani Booti; Sanjivani Booti; Sanjeevani Buti; Mrita Sanjivani
+4 | Shiva beats this small drum shaped like an hourglass | Damaru | Tabla; Dhol; Mridangam; Dholak | Damru; Damroo; Dumroo; Dumru; Damarukam; Damarugam; Damaruka
+4 | These prayer beads are said to have come from Shiva's tears | Rudraksha | Tulsi; Pearls; Sandalwood | Rudraksh; Rudrakshas; Rudraksham; Rudrakshalu; Rudraksha Mala; Rudraksh Mala
+4 | Krishna's father carried him across this river on the night he was born | Yamuna | Ganges; Ganga; Sarayu; Saraswati; Yama; Yamudu | Jamuna; Yamuna River; Yamunaji
+4 | The Pandavas and the Kauravas fought for the throne of this city | Hastinapura | Indraprastha; Ayodhya; Kurukshetra; Dwarka | Hastinapur; Hasthinapura; Hasthinapur; Hastinapuram; Hasthinapuram; Hastina
+4 | This princess ran away with Krishna to escape a wedding to Shishupala | @Rukmini | Radha; Satyabhama; Subhadra; Draupadi | Rukmani; Rukhmini; Rukmini Devi; Rukminidevi
+4 | This demoness tried to kill the baby Krishna with poisoned milk | @Putana | Holika; Shurpanakha; Tataka; Hidimbi; Purana; Puran; Puranam; Puranas; Purans; Pavana | Pootana; Putna; Poothana; Puthana; Pootna
+4 | The young Krishna danced on the heads of this poisonous river snake | @Kaliya | Vasuki; Shesha; Kali; Takshaka; Kalki; Kali Yuga; Kaliyuga; Kalika; Kali Maa | Kaaliya; Kalia; Kalinga; Kalingan; Kaliya Nag; Kaliya Naag; Kaliyudu; Kaleeya
+4 | Shiva's first wife, she was later reborn as Parvati | @Sati | Sita; Savitri; Durga; Saraswati; Shakti; Sakti; Sakthi; Sita Devi; Sita Mata | Sathi; Satee; Dakshayani; Sati Devi; Sati Mata; Sati Dakshayani
+4 | This name for the energy of the goddess also means "power" | Shakti | Bhakti; Sati; Shanti; Mukti; Shakuni; Sakuni; Sastha | Sakti; Shakthi; Sakthi; Adi Shakti; Adishakti; Aadi Shakti; Adi Parashakti; Parashakti
+4 | Many Hindus count this founder of another religion as an avatar of Vishnu | @Buddha | Mahavira; Guru Nanak; Jesus; Kalki | Gautama Buddha; Gautam Buddha; Gautama; Siddhartha; Siddhartha Gautama
+4 | In Kerala, Onam marks the yearly return of this generous demon king | @Mahabali | Vali; Ravana; Banasura; Baahubali; Kali; Mahakali; Maha Kali; Maa Kali | Bali; Maveli; Mahabali Chakravarti; Bali Chakravarti; Bali Chakravarthi; Maha Bali
+4 | This festival celebrates the birth of the prince who married Sita | Rama Navami | Janmashtami; Diwali; Dussehra; Hanuman Jayanti; Navami | Ram Navami; Ramnavami; Ramanavami; Sri Rama Navami; Shri Ram Navami; Sri Ram Navami; Sreerama Navami; Srirama Navami
+4 | Drona asked this self-taught archer to cut off his own thumb | @Ekalavya | Karna; Arjuna; Abhimanyu | Eklavya; Ekalavyudu; Ekalavyan; Eklavia; Ekalavia
+5 | Hidden behind a tree, Rama shot this monkey king while he was fighting his brother | @Vali | Sugriva; Angada; Mahabali; Nala; Kali; Kaali | Bali; Vaali; Baali; Valin; Balin
+5 | This servant talked Queen Kaikeyi into sending Rama away | @Manthara | Trijata; Shabari; Mandara; Mandodari | Mandhara; Manthra; Mantara; Mandhra; Mandthara
+5 | Ravana kept Sita prisoner in a garden named for this tree, which shares its name with a great emperor | Ashoka | Banyan; Neem; Mango; Peepal | Ashok; Asoka; Ashoka tree; Ashoka Vatika; Ashok Vatika; Ashokavanam; Ashoka Vanam
+5 | The gods and demons wrapped this snake king around a mountain and used him as a rope | @Vasuki | Shesha; Kaliya; Takshaka; Ananta | Vaasuki; Basuki; Vasuki Nag; Vasuki Naga; Vasuki Naag
+5 | This half-demon son of Bhima fought for the Pandavas and was killed by Karna | @Ghatotkacha | Abhimanyu; Hidimba; Barbarika; Iravan | Ghatotkach; Ghatothkacha; Ghatotkachudu; Ghatothkachudu; Ghatotkaca; Gatotkacha; Gatotkaca; Ghatokacha
+5 | Given special sight, he described the whole Kurukshetra war to a blind king | @Sanjaya | Vidura; Sanjeevani; Vyasa; Krishna | Sanjay; Sanjayudu
+5 | Bhima killed an elephant that had the same name as this son of Drona | @Ashwatthama | Abhimanyu; Airavata; Dushasana | Ashwathama; Ashwathamma; Ashwathaama; Ashvatthama; Asvatthama; Aswatthama; Aswathama; Aswathamma; Ashwathhama
+5 | Arjuna's famous bow had this name | Gandiva | Pinaka; Sharanga; Vijaya; Gandhari; Kodanda | Gandeeva; Gandeevam; Gaandeevam; Gandeev; Gandiv; Gaandiva; Gandivam; Ghandiva; Gandivamu
+5 | Indra's thunderbolt weapon has this name | Vajra | Chakra; Trishul; Gandiva; Pinaka | Vajrayudha; Vajrayudham; Vajrayudh; Vajram; Vajra Ayudha
+5 | This sacred cow of plenty can grant any wish | @Kamadhenu | Nandini; Nandi; Kamadeva | Surabhi; Kamdhenu; Kamadenu; Kaamdhenu; Kaamadhenu; Kamadhenuvu
+5 | These beautiful dancers entertain the gods in Indra's heaven | Apsaras | Gandharvas; Gopis; Asuras; Yakshas; Devis | Apsara; Apsarasas; Apsarasalu; Apsarases; Apsarasa; Nymphs; Celestial nymphs
+5 | This heavenly dancer distracted the sage Vishwamitra and became Shakuntala's mother | @Menaka | Urvashi; Rambha; Tilottama; Manasa | Menka; Maneka; Meneka; Menakha
+5 | The builder of the gods, he made many of their palaces and weapons | @Vishwakarma | Mayasura; Brahma; Vishwamitra; Kubera | Vishvakarma; Viswakarma; Visvakarma; Vishwakarman; Vishvakarman; Tvashtar; Viswakarmudu
+5 | This doctor of the gods rose out of the churning ocean with the pot of nectar | @Dhanvantari | Vishwakarma; Mohini; Ashvins; Charaka | Dhanwantari; Danvantari; Dhanvanthari; Dhanvantri; Dhanwantri; Dhanvantary
+5 | This Veda is made up mostly of melodies and chants | Samaveda | Rigveda; Yajurveda; Atharvaveda | Sama Veda; Sama; Samved; Sam Veda; Saam Veda; Samaved; Saamaveda
+5 | Tulsidas wrote this retelling of the Ramayana in the Awadhi language | Ramcharitmanas | Ramayana; Hanuman Chalisa; Kamba Ramayanam; Ramayan | Ramcharitramanas; Ram Charit Manas; Ramcharit Manas; Ramacharitamanasa; Ramcharitmanasa; Ramacharitmanas; Ramacharitamanas; Ramcharitamanas; Tulsi Ramayan; Tulsi Ramayana
+5 | The Bhagavad Gita is traditionally said to have this many verses | 700 | 100; 108; 1000; 800; 500; 600
+5 | In Hindu thought, it's the word for a person's true self, or soul | Atman | Brahman; Karma; Brahma; Dharma | Atma; Aatma; Aatman; Athma; Aathma; Jiva; Jeeva; Jivatma; Jivatman; Jeevatma; Atman Jiva
+5 | Vishnu took this form of an enchanting woman to trick the demons | @Mohini | Rohini; Menaka; Urvashi; Devaki | Jaganmohini; Mohini Avatar; Mohini Avataram; Mohini Avatara
+5 | This goddess of food shares her name with a huge mountain in Nepal | @Annapurna | Lakshmi; Parvati; Arundhati | Annapoorna; Annapurneshwari; Annapoorneshwari; Annapurneswari; Annapoorni; Annapurna Devi; Annapurna Mata; Annapoorna Devi
+5 | This golden mountain stands at the center of the universe | Mount Meru | Mount Kailash; Mandara; Govardhan; Mount Everest | Meru; Sumeru; Mahameru; Mount Sumeru; Meru Parvat; Sumeru Parvat
+5 | This wise bear king reminded Hanuman of his forgotten powers | @Jambavan | Sugriva; Angada; Jatayu; Jamadagni | Jambavantha; Jambavanta; Jambavant; Jamvant; Jamwant; Jambavat; Jambavantudu; Jambavanthudu; Jambuvan; Jambuvantha; Jambhavan
+5 | This son of Ravana got his name by defeating the king of the gods | @Indrajit | Indra; Kumbhakarna; Vibhishana | Indrajeet; Indrajith; Indrajithu; Meghnad; Meghanad; Meghanada; Meghnath; Meghanath; Meghanadha; Meghanadudu
+5 | Ravana's queen, she urged him to give Sita back | @Mandodari | Shurpanakha; Trijata; Gandhari; Kaikesi; Manthara | Mandodri; Mandodhari; Mandothari; Mandodaree
+5 | Rama flew home from Lanka in this flying palace | Pushpaka Vimana | Garuda; Airavata; Vamana; Vaman; Veena; Vina | Pushpaka; Pushpak; Pushpaka Viman; Pushpak Viman; Pushpak Vimana; Pushpaka Vimanam; Vimana; Viman; Vimanam
+5 | Worshippers offer leaves from this tree to Shiva | Bilva | Banyan; Neem; Mango; Tulsi; Peepal | Bel; Bael; Bilwa; Bilvam; Vilvam; Vilva; Maredu; Bili; Bel Patra; Belpatra; Bilva Patra; Bili Patra; Bilipatra; Bilvapatra; Wood apple; Bilva Patram
+5 | Anyone whose head this demon touched turned to ash, until he was tricked into touching his own | @Bhasmasura | Narakasura; Mahishasura; Ravana; Banasura | Bhasmasur; Basmasura; Bhasmasurudu; Bhasmaasura; Vrikasura
+5 | No man or beast could kill this demon king, by day or by night, indoors or outdoors | @Hiranyakashipu | Hiranyaksha; Ravana; Prahlada; Mahishasura | Hiranyakasipu; Hiranyakashyap; Hiranyakashyapu; Hiranya Kashyap; Hiranya Kashipu; Hiranyakashyapa; Hiranyakasipudu; Hiranyakashap; Hiranyakashyipu
+5 | The severed head of this demon is said to cause eclipses by swallowing the Sun | @Rahu | Ketu; Ravana; Shani; Rama; Ramudu | Raahu; Rahuvu; Svarbhanu; Swarbhanu; Rahu and Ketu; Rahu Ketu
+5 | This river goddess was the mother of Bhishma | @Ganga | Yamuna; Satyavati; Saraswati; Kunti; Ganesh | Ganges; Ganga Devi; Ganga Mata; Ganga Maa; Ganga Maiya; Gangamma
+5 | The Pandavas built this dazzling capital, said to have stood where Delhi is now | Indraprastha | Hastinapura; Dwarka; Ayodhya; Kurukshetra | Indraprasth; Indraprastham; Indraprashta; Indraprashtha; Indraprasta
+5 | Krishna's sister, she married Arjuna | @Subhadra | Draupadi; Rukmini; Uttara; Balabhadra; Sudama | Subadra; Subhadhra; Subadhra; Subhadra Devi
+5 | In South India, Diwali celebrates Krishna's victory over this demon | @Narakasura | Mahishasura; Bhasmasura; Kansa; Ravana; Banasura; Narada; Narad; Natraja | Naraka; Narakasur; Narkasur; Narkasura; Narakaasura; Narakasurudu; Bhaumasura
+5 | Krishna brought back a tree from Indra's heaven to please this proud wife | @Satyabhama | Rukmini; Radha; Subhadra; Jambavati; Bhima; Bheema | Satyabama; Sathyabhama; Satyabhaama; Bhama; Satya; Sathyabama
+5 | The youngest Pandavas were twins, Sahadeva and this brother | @Nakula | Bhima; Arjuna; Lava; Kusha; Nala; Naludu | Nakul; Nakuludu; Nakulan
+D | This king's years of prayer brought the Ganges down from heaven | @Bhagiratha | Harishchandra; Dasharatha; Sagara; Jahnu | Bhagirath; Bhageeratha; Bhageerath; Bhagirathudu; Bhageerathudu; Bhagirath Maharaj
+D | Fated to die at sixteen, this boy clung to a statue of Shiva and was saved from the god of death | @Markandeya | Prahlada; Dhruva; Nachiketa; Abhimanyu | Markandey; Markandeyudu; Markanda; Markandaya; Markhandeya; Markendeya
+D | Abhimanyu knew how to get into this battle formation but not how to get out | Chakravyuha | - | Chakravyuh; Chakravyuham; Chakra Vyuha; Chakra Vyuham; Padmavyuha; Padmavyuham; Padmavyuh; Chakravuha
+D | This forest demoness married Bhima and became the mother of Ghatotkacha | @Hidimbi | Draupadi; Holika; Putana | Hidimba; Hadimba; Hidambi; Hidambaa; Hidimbaa
+D | This wise half-brother of the blind king Dhritarashtra was his adviser | @Vidura | Pandu; Sanjaya; Bhishma; Shakuni | Vidur; Vidurudu; Vidhura; Mahatma Vidura; Mahatma Vidur
+D | Bhishma refused to fight this warrior, who was Princess Amba in a past life | @Shikhandi | Dhrishtadyumna; Arjuna; Shakuni; Satyaki; Skanda | Shikandi; Sikhandi; Sikandi; Shikhandini; Shikhandin; Shikhandhi
+D | Krishna's conch shell has this name | Panchajanya | Devadatta; Gandiva; Sudarshana; Paundra | Panchjanya; Paanchajanya; Panchajanyam; Panchajanyamu; Paanchajanyam
+D | These twin horsemen are the doctors of the gods | Ashvins | Lava and Kusha; Nakula and Sahadeva; Dhanvantari | Ashwins; Aswins; Asvins; Ashwini; Ashvini; Ashwini Kumaras; Ashvini Kumaras; Aswini Kumaras; Ashwini Kumar; Ashwini Kumars; Ashwini Devatas; Aswini Devatalu; Ashwini Devatalu; Ashwini twins; Nasatyas
+D | This Veda is known for its spells and charms | Atharvaveda | Rigveda; Samaveda; Yajurveda; Ayurveda | Atharva Veda; Atharva; Atharvana Veda; Atharvanaveda; Atharvana; Atharvaved; Atharva Ved; Atharv Ved; Atharvan Veda
+D | The life of Krishna fills the tenth book of this text | Bhagavata Purana | Bhagavad Gita; Mahabharata; Vishnu Purana; Harivamsa; Gita | Bhagavatam; Bhagavatham; Bhagavata; Bhagwat; Bhagwat Puran; Bhagwat Purana; Bhagavat Purana; Bhagavatha Purana; Srimad Bhagavatam; Shrimad Bhagavatam; Srimad Bhagavata; Shrimad Bhagavat; Shrimad Bhagwat; Srimad Bhagavata Purana; Bhagvat
+D | Rama is said to have lived in this age, the second of the four | Treta Yuga | Satya Yuga; Dvapara Yuga; Kali Yuga; Krita Yuga | Treta; Tretha; Tretayuga; Treta Yug; Tretayug; Tretha Yuga; Thretha Yuga; Tretayugam; Treta Yugam
+D | Just one letter longer than the name of the creator god, it's the word for the ultimate reality behind everything | Brahman | Brahma; Atman; Brahmin; Brahmana | Parabrahman; Para Brahman; Parabrahma; Param Brahman; Nirguna Brahman
+D | In this form, Shiva is half man and half woman | Ardhanarishvara | Nataraja; Mohini; Narasimha; Harihara | Ardhanarishwara; Ardhanarishwar; Ardhnarishwar; Ardhanari; Ardhanarisvara; Ardhanariswara; Ardhanariswar; Ardhanareeswara; Ardhanareeswar; Ardhanareeshwara; Ardhanareeshwar; Ardhanareeswarar
+D | This form of Vishnu has the head of a horse | @Hayagriva | Kalki; Varaha; Narasimha; Sugriva | Hayagreeva; Hayagreev; Hayagriv; Haygriva; Hayagrivar; Hayagreevudu; Hayavadana; Hayashirsha
+D | Often shown with three heads, this sage is seen as Brahma, Vishnu and Shiva in one | @Dattatreya | Brahma; Trimurti; Durvasa | Datta; Dattatraya; Dattatrey; Dattatreyudu; Dattaatreya; Dattathreya; Guru Datta; Gurudatta
+D | The gods and demons used this mountain as the rod to churn the ocean | Mandara | Mount Meru; Mount Kailash; Govardhan; Manthara | Mount Mandara; Mandhara; Mandar; Mandarachala; Mandarachal; Mandrachal; Mandaragiri; Mandara Parvat; Mandar Parvat; Mandara Parvata; Mandara Parvatam
+D | This monkey, a gifted engineer, led the building of the bridge to Lanka | @Nala | Angada; Sugriva; Hanuman; Vali; Jambavan; Nakula; Nakuludu | Nal; Naludu; Neela; Nila; Neel; Nal Neel; Nala Neela; Nal and Neel; Nala and Neela
+D | This sister of Sita stayed behind in Ayodhya when her husband Lakshmana went into exile | @Urmila | Mandavi; Shrutakirti; Sumitra; Kausalya | Oormila; Urmilla; Urmela; Urmila Devi
+D | This demon turned himself into a golden deer to fool Sita | @Maricha | Ravana; Subahu; Indrajit; Khara | Mareecha; Marich; Mareech; Mareechudu; Maareecha; Maarich; Marichudu
+D | This part of the Ramayana follows Hanuman's trip to Lanka | Sundara Kanda | Yuddha Kanda; Bala Kanda; Aranya Kanda; Ayodhya Kanda; Kishkindha Kanda; Lanka Kanda; Uttara Kanda | Sundarakanda; Sundar Kand; Sundarkand; Sunder Kand; Sunderkand; Sundara Kandam; Sundarakandam; Sundara Kaanda; Sundarakaanda; Sundara; Sundar
+D | Ayodhya stands on the banks of this river | Sarayu | Ganges; Yamuna; Saraswati; Godavari; Surya | Saryu; Sarju; Sarayu River; Saryu River; Ghaghara; Ghagra
+D | Sati's father, he insulted Shiva by leaving him out of a great sacrifice | @Daksha | Himavat; Janaka; Drupada; Dasharatha | Daksh; Dakshudu; Dakshan; Daksha Prajapati; Daksh Prajapati; Prajapati Daksha; Prajapati
+D | A warrior pose in yoga is named after this fierce fighter, created by an angry Shiva | @Virabhadra | Kartikeya; Hanuman; Bhairava; Balabhadra; Parashurama | Veerabhadra; Virbhadra; Veerbhadra; Veera Bhadra; Veerabhadrudu; Veerabhadra Swamy; Virabhadrasana; Veerabhadrasana
+
 # Press Start: Video Games
 1 | Mine it, craft it, and run from the Creepers in this blocky game | Minecraft | Roblox; Terraria; Fortnite
 1 | This red-capped plumber has been Nintendo's star since the 1980s | Mario | Luigi; Wario; Toad | super mario
@@ -3696,3 +3914,4 @@ F | Philosophers | He wrote "I think, therefore I am" | @René Descartes | - | D
 F | Volcanoes | This volcano on Sicily is one of the most active in the world | Mount Etna | Vesuvius; Stromboli | Etna
 F | Poets | He wrote "The Road Not Taken" | @Robert Frost | - | Frost
 F | Currency | This country's currency is called the zloty | Poland | -
+F | Hindu Mythology | A hero of the Ramayana, this god also rides on the flag of Arjuna's chariot in the Mahabharata | @Hanuman | Krishna; Garuda; Rama; Indra | Anjaneya; Bajrangbali; Maruti; Hanumanji; Anjaneyulu; Hanumantha

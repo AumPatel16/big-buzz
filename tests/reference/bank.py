@@ -269,7 +269,7 @@ _LOOKALIKES = set("""
 # ---------- people: the first name, the last name or the full name all count ----------
 
 _TITLES = set("king queen prince princess lady lord sir saint st santa mother doctor dr mr mrs ms miss professor captain "
-              "colonel general president chief emperor mansa marquis".split())
+              "colonel general president chief emperor mansa marquis god goddess sri shri shree sree".split())
 _ROMAN = {r: str(i) for i, r in enumerate("i ii iii iv v vi vii viii ix x xi xii xiii xiv xv xvi".split(), 1)}
 _AFTER = {"jr", "sr", "junior", "senior", "great"} | set(_ROMAN)
 _SMALL = set("of da de del della di van von der den al el la le bin ibn y do dos".split())
@@ -335,6 +335,8 @@ def _is_person(g, clue, wrong, known):
              if p not in wrong and not all(w in given for w in p.split()) and not (" " in p and p in known and p not in full)}
     if any(y.replace(" ", "") == p.replace(" ", "") for p in parts for y in (g, x)) or any(_same_name(x, p) for p in parts):
         return True
+    if x != g and x not in wrong and any(x.replace(" ", "") == normalize(t).replace(" ", "") for t in clue["accept"]):
+        return True  # "Lord Shankar" is as good as "Shankar"
     if "@" + x in known and x not in full:
         return False
     if x in _LOOKALIKES or x in known or re.search(r"\d", x):
